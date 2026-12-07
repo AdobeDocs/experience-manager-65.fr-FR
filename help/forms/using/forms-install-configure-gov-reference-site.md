@@ -243,8 +243,8 @@ Cette section contient des détails et des instructions sur la configuration clo
 
 **Références :**
 
-1. [Configuration de ® Dynamics OData](/help/forms/using/ms-dynamics-odata-configuration.md)
-1. [Configuration de ® Dynamics pour AEM Forms](https://experienceleague.adobe.com/docs/experience-manager-learn/forms/adaptive-forms/using-ms-dynamics-with-aem-forms.html?lang=fr)
+1. [Configuration de Microsoft® Dynamics OData](/help/forms/using/ms-dynamics-odata-configuration.md)
+1. [Configuration de Microsoft® Dynamics pour AEM Forms](https://experienceleague.adobe.com/docs/experience-manager-learn/forms/adaptive-forms/using-ms-dynamics-with-aem-forms.html?lang=fr)
 
 #### Service cloud OData de MS® Dynamics {#ms-dynamics-odata-cloud-service}
 
@@ -502,7 +502,7 @@ Consultez les informations suivantes avant de lire d’autres instructions :
 
 #### Créer une configuration IMS - Partie 1 {#creating-ims-config}
 
-Pour configurer le service afin qu’il communique correctement avec l’outil de conversion de formulaires, les utilisateurs et les utilisatrices doivent configurer le service Identity Management System (IMS) pour pouvoir s’enregistrer auprès d’Adobe I/O.
+Pour configurer le service afin qu’il communique correctement avec l’outil de conversion de formulaires, les utilisateurs et les utilisatrices doivent configurer le système de gestion des identités (IMS) Adobe pour pouvoir s’enregistrer auprès d’Adobe I/O.
 
 1. Accédez à https://&lt;serveur_aem>:&lt;port> > Cliquez sur Experience Adobe
 Responsable en haut à gauche > Outils > Sécurité > Configuration Adobe IMS.
@@ -793,7 +793,7 @@ Si les utilisateurs et utilisatrices souhaitent l’exporter, ils peuvent clique
 ### Thème Ultramarine {#ultramarine-theme}
 
 Le thème Ultramarine, accessible au public et géré par Adobe, est intégré dans
-`we-gov-forms.pkg.all-<version>.zip` fichier ZIP installable. Une fois ce package installé à l’aide de CRX.
+Fichier ZIP installable `we-gov-forms.pkg.all-<version>.zip`. Une fois ce package installé à l’aide de CRX.
 
 Gestionnaire de modules, vous pouvez accéder au thème Ultramarine dans AEM Forms en sélectionnant **Forms** > **Thèmes** > **Thèmes de référence** > **Accessible à Ultramarine**.
 
