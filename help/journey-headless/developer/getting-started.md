@@ -183,7 +183,7 @@ Les rôles de chaque projet individuel varient, mais les plus importants à pren
 
 #### Administrateur {#administrator}
 
-L’administrateur est responsable de l’installation et de la configuration de base de votre système. Par exemple, l’administrateur configure votre organisation dans le système de gestion des utilisateurs d’Adobe, désigné sous le nom d’IMS (Identity Management System). L’administrateur ou administratrice est le premier utilisateur de l’organisation à recevoir une invitation d’Adobe par e-mail, une fois votre organisation créée dans l’IMS. L’administrateur ou administratrice a la possibilité de se connecter à l’IMS et d’ajouter des utilisateurs ou utilisatrices correspondant à d’autres personas.
+L’administrateur est responsable de l’installation et de la configuration de base de votre système. Par exemple, l’administrateur configure votre organisation dans le système de gestion des utilisateurs d’Adobe, désigné sous le nom du système de gestion des identités (IMS) Adobe. L’administrateur ou administratrice est le premier utilisateur de l’organisation à recevoir une invitation d’Adobe par e-mail, une fois votre organisation créée dans l’IMS. L’administrateur ou administratrice a la possibilité de se connecter à l’IMS et d’ajouter des utilisateurs ou utilisatrices correspondant à d’autres personas.
 
 Une fois les personnes configurées par l’administrateur ou l’administratrice, elles disposent des autorisations nécessaires pour accéder à toutes les ressources d’AEM et peuvent ainsi accomplir leur travail de contributeurs pour la diffusion de l’application d’expérience à l’aide d’AEM découplé.
 
@@ -217,7 +217,7 @@ La hiérarchie des dossiers peut répondre à deux préoccupations majeures conc
 * [Traduction](#translation) : AEM gère la traduction du contenu en conservant des copies du contenu dans des dossiers spécifiques pour les paramètres régionaux.
 * Organisation : les dossiers servent à définir une hiérarchie de contenu nécessaire à la prise en charge des besoins de traduction, mais aussi à gérer logiquement les fragments de contenu.
 
-AEM offre une structure de contenu flexible, car une hiérarchie peut être arbitrairement volumineuse. Toutefois, il est important de comprendre que toute modification de la structure des dossiers peut avoir des conséquences inattendues sur les requêtes existantes qui [dépendent du chemin d’accès au contenu](#developer). Une hiérarchie bien définie, établie avec clarté à l’avance, peut donc être utile pour les personnes chargées de la création de votre contenu.
+AEM offre une structure de contenu flexible, car une hiérarchie peut être arbitrairement volumineuse. Toutefois, il est important de comprendre que toute modification de la structure des dossiers peut avoir des conséquences inattendues sur les requêtes existantes qui [dépendent du chemin d’accès au contenu.](#developer) Une hiérarchie bien définie, établie avec clarté à l’avance, peut donc être utile pour les personnes chargées de la création de votre contenu.
 
 Les dossiers peuvent également être limités de manière à n’autoriser que certains types de contenu (en fonction des modèles de fragment de contenu). Il est recommandé de toujours spécifier explicitement les modèles autorisés pour tous les dossiers de la hiérarchie. Spécification du contenu autorisé pour un dossier donné :
 

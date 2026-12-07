@@ -1,6 +1,6 @@
 ---
-title: Authentification Adobe IMS et prise en charge de la [!DNL Admin Console] pour Adobe Experience Manager Managed Services
-description: Découvrez comment utiliser le [!DNL Admin Console] dans Adobe Experience Manager.
+title: Authentification Adobe IMS et prise en charge de [!DNL Admin Console] pour Adobe Experience Manager Managed Services
+description: Découvrez comment utiliser [!DNL Admin Console] dans Adobe Experience Manager.
 contentOwner: sarchiz
 products: SG_EXPERIENCEMANAGER/6.5/SITES
 topic-tags: Security

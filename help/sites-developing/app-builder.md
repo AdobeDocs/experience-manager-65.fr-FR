@@ -1,17 +1,15 @@
 ---
-title: Extension d’ [!DNL Adobe Experience Manager]  6.5 à l’aide d’Adobe Developer App Builder.
-description: Extension d’ [!DNL Adobe Experience Manager]  6.5 à l’aide d’Adobe Developer App Builder.
+title: Extension de [!DNL Adobe Experience Manager] 6.5 à l’aide d’Adobe Developer App Builder.
+description: Extension de [!DNL Adobe Experience Manager] 6.5 à l’aide d’Adobe Developer App Builder.
 exl-id: 8221c2db-82d4-43df-ad38-e8e7831541ac
 solution: Experience Manager, Experience Manager Sites
 feature: Developing
 role: Developer
 source-git-commit: f96b178ae84b4b930b59e36d4994970682c53dbd
-workflow-type: ht
-source-wordcount: '477'
-ht-degree: 100%
-
+workflow-type: tm+mt
+source-wordcount: '528'
+ht-degree: 93%
 ---
-
 # Extension d’[!DNL Adobe Experience Manager] à l’aide d’Adobe Developer App Builder {#extend-using-app-builder}
 
 ## Présentation d’App Builder pour AEM {#project-appbuilder}
@@ -28,7 +26,7 @@ L’App Builder permet aux clients d’étendre facilement les capacités d’A
 
 >[!NOTE]
 >
->Pour les clientes et clients AEM as a Cloud Service qui souhaitent utiliser le créateur d’applications, accédez à [Extension d’Adobe Experience Manager as a Cloud Service à l’aide du créateur d’applications d’Adobe Developer](https://experienceleague.adobe.com/docs/experience-manager-65/developing/extending-aem/app-builder.html?lang=fr).
+>Les clientes et clients AEM as a Cloud Service qui souhaitent utiliser App Builder peuvent accéder à [Extension d’Adobe Experience Manager as a Cloud Service à l’aide d’Adobe Developer App Builder](https://experienceleague.adobe.com/docs/experience-manager-65/developing/extending-aem/app-builder.html?lang=fr).
 
 ## Architecture {#architecture}
 
@@ -39,7 +37,7 @@ Au lieu d’une solution prête à l’emploi, Adobe Developer App Builder fou
 * Services : Exécution d’E/S pour l’hébergement de l’infrastructure sur notre plateforme sans serveur Adobe et événements d’E/S pour les intégrations basées sur des événements. Adobe fournit également une prise en charge prête à l’emploi pour le stockage des données et des fichiers.
 * Adobe Experience Cloud : les développeurs peuvent soumettre des extensions et des intégrations à publier dans leur organisation Experience Cloud. Les administrateurs système peuvent ensuite examiner, gérer et approuver ces extensions. Une fois la publication effectuée, vos extensions et outils App Builder personnalisés se trouvent aux côtés d’autres applications Adobe Experience Cloud.
 
-Le diagramme suivant illustre la manière dont une application standard créée sur le créateur d’applications tire parti de ces fonctionnalités :
+Le diagramme suivant illustre la manière dont une application standard créée sur App Builder tire parti de ces fonctionnalités :
 
 ![Architecture](assets/appbuilder-architecture.jpg)
 
@@ -47,20 +45,20 @@ Pour plus d’informations sur l’architecture de l’App Builder, reportez-vo
 
 ## Prise en main de l’App Builder {#additional-resources}
 
-Pour vous aider à prendre en main le créateur d’applications, nous avons créé une série de documents pour prendre un bon départ :
+Pour vous aider à prendre en main App Builder, nous avons créé une série de documents pour prendre un bon départ :
 
-* [Prise en main de l’App Builder](https://developer.adobe.com/app-builder/docs/get_started/)
+* [Prise en main d’App Builder](https://developer.adobe.com/app-builder/docs/get_started/)
 
 ## Poursuivre l’apprentissage avec la documentation {#appbuilder-documentation}
 
 L’App Builder fournit des vidéos et de la documentation à l’intention des développeurs, notamment des guides et une documentation de référence pour vous aider à commencer à développer vos propres applications personnalisées :
 
-* [Documentation de l’App Builder](https://developer.adobe.com/app-builder/docs/overview/)
-* [Vidéos sur l’App Builder](https://www.youtube.com/playlist?list=PLcVEYUqU7VRfDij-Jbjyw8S8EzW073F_o)
+* [Documentation App Builder](https://developer.adobe.com/app-builder/docs/overview/)
+* [Vidéos App Builder](https://www.youtube.com/playlist?list=PLcVEYUqU7VRfDij-Jbjyw8S8EzW073F_o)
 
 ## Essayez un des exemples d’application. {#appbuilder-codesamples}
 
 Prêts à développer ? Adobe propose de nombreux exemples d’applications pour vous aider à démarrer rapidement :
 
-* [Laboratoires de code du créateur d’applications sur le site web d’Adobe Developer](https://developer.adobe.com/app-builder/docs/resources/)
+* [App Builder Code Labs sur le site web d’Adobe Developer](https://developer.adobe.com/app-builder/docs/resources/)
 

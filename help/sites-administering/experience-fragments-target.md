@@ -46,7 +46,7 @@ Les fragments d’expérience AEM peuvent être exportés vers l’espace de tra
 
 >[!NOTE]
 >
->Les espaces de travail Adobe Target n’existent pas dans Adobe Target lui-même. Ils sont définis et gérés dans Adobe IMS (Identity Management System), puis sélectionnés pour une utilisation dans toutes les solutions à l’aide de la console Adobe Developer.
+>Les espaces de travail Adobe Target n’existent pas dans Adobe Target lui-même. Ils sont définis et gérés dans le système de gestion des identités (IMS) Adobe, puis sélectionnés pour une utilisation dans toutes les solutions à l’aide de la console Adobe Developer.
 
 >[!NOTE]
 >
