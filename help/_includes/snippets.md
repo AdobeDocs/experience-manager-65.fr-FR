@@ -10,7 +10,7 @@ ht-degree: 91%
 
 >[!IMPORTANT]
 >
->L’éditeur de SPA [ a été abandonné pour les nouveaux projets.](/help/sites-developing/spa-editor-deprecation.md) Il est toujours pris en charge par Adobe pour les projets existants, mais ne doit pas être utilisé pour de nouveaux projets. Les éditeurs privilégiés pour la gestion du contenu découplé dans AEM sont désormais les suivants :
+>L’éditeur de SPA [&#x200B; a été abandonné pour les nouveaux projets.](/help/sites-developing/spa-editor-deprecation.md) Il est toujours pris en charge par Adobe pour les projets existants, mais ne doit pas être utilisé pour de nouveaux projets. Les éditeurs privilégiés pour la gestion du contenu découplé dans AEM sont désormais les suivants :
 >
 >* L’[éditeur universel](/help/sites-developing/universal-editor/introduction.md) pour modifier visuellement du contenu découplé.
 >* L’[éditeur de fragment de contenu](/help/sites-developing/universal-editor/introduction.md) pour la modification du contenu découplé à partir des formulaires.
