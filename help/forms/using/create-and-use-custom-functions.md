@@ -73,17 +73,17 @@ Balises `jsdoc` prises en charge :
 Syntaxe : `@private`
 Une fonction privée n’est pas incluse comme fonction personnalisée.
 
-* **Name**
+* **Nom**
 Syntaxe : `@name funcName <Function Name>`
-Vous pouvez également `,` utiliser : `@function funcName <Function Name>` **ou** `@func` `funcName <Function Name>`.
+Vous pouvez également utiliser `,` : `@function funcName <Function Name>` **ou** `@func` `funcName <Function Name>`.
   `funcName` est le nom de la fonction (les espaces ne sont pas autorisés).
   `<Function Name>` est le nom d’affichage de la fonction.
 
-* **Member**
+* **Membre**
 Syntaxe : `@memberof namespace`
 Associe un espace de noms à la fonction.
 
-* **Paramètre**
+* Paramètre **&#x200B;**
 Syntaxe : `@param {type} name <Parameter Description>`
 Vous pouvez également utiliser : `@argument` `{type} name <Parameter Description>` **ou** `@arg` `{type}` `name <Parameter Description>`.
 Affiche les paramètres utilisés par la fonction. Une fonction peut comporter plusieurs balises de paramètre, une balise pour chaque paramètre dans l’ordre d’occurrence.
@@ -96,9 +96,9 @@ Affiche les paramètres utilisés par la fonction. Une fonction peut comporter p
 
   La portée est utilisée pour faire référence aux champs d’un formulaire adaptatif. Lorsqu’un formulaire utilise le chargement différé, vous pouvez utiliser `scope` pour accéder à ses champs. Vous pouvez accéder aux champs lorsque les champs sont chargés ou si les champs sont marqués comme généraux.
 
-  Tous les autres types de paramètre sont classés dans l’une des catégories ci-dessus. Ils sont tous pris en charge. Assurez-vous que vous sélectionnez l’un des types ci-dessus. Les types ne sont pas sensibles à la casse. Les espaces ne sont pas autorisés dans le paramètre `name`. `<Parameter Descrption>` `<parameter>  can have multiple words. </parameter>`
+  Tous les autres types de paramètre sont classés dans l’une des catégories ci-dessus. Ils sont tous pris en charge. Assurez-vous que vous sélectionnez l’un des types ci-dessus. Les types ne respectent pas la casse. Les espaces ne sont pas autorisés dans le paramètre `name`. `<Parameter Descrption>` `<parameter>  can have multiple words. </parameter>`
 
-* **Type de retour**
+* **Type de valeur renvoyée**
 Syntaxe : `@return {type}`
 Vous pouvez également utiliser `@returns {type}`.
 Ajoute des informations sur la fonction, telles que son objectif.

@@ -152,7 +152,7 @@ les schémas de recherche suivants la trouvent (ainsi que toute autre image corr
 
 * `name:*nmv*`
 * `name:AD*`
-La correspondance de caractères n’est *pas* sensible à la casse.
+La correspondance de caractères ne respecte *pas* la casse.
 
 * `name:ad?nm??is.*`
 Vous pouvez utiliser un nombre indéfini de caractères génériques dans une requête.
@@ -190,7 +190,7 @@ D’autres [relations interpages sont visibles dans la console Sites web](/help/
 
 ## Journal d’audit {#audit-log}
 
-Le **Journal d’audit** est accessible à partir de l’onglet **Informations** du sidekick. Il répertorie les actions récentes ayant eu lieu sur la page active ; par exemple :
+Le **journal d’audit** est accessible à partir de l’onglet **Informations** du sidekick. Il répertorie les actions récentes ayant eu lieu sur la page active ; par exemple :
 
 ![chlimage_1-118](assets/chlimage_1-118.png)
 

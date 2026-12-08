@@ -43,7 +43,7 @@ Ces instructions décrivent comment se connecter au serveur MySQL et établir la
 
 ## Installation de MySQL {#installing-mysql}
 
-[MySQL](https://dev.mysql.com/downloads/mysql/) doit être téléchargé et installé en suivant les instructions du système d’exploitation cible.
+[MySQL](https://dev.mysql.com/downloads/mysql/) doit être téléchargé et installé en suivant les instructions du système d&#39;exploitation cible.
 
 ### Noms de tables en minuscules {#lower-case-table-names}
 
@@ -51,8 +51,8 @@ Comme SQL ne respecte pas la casse, pour les systèmes d’exploitation qui resp
 
 Par exemple, pour spécifier tous les noms de table en minuscules sur un système d&#39;exploitation Linux :
 
-* Modifier le `/etc/my.cnf` de fichier
-* Dans la section `[mysqld]` , ajoutez la ligne suivante :
+* Modifier le fichier `/etc/my.cnf`
+* Dans la section `[mysqld]`, ajoutez la ligne suivante :
 
   `lower_case_table_names = 1`
 
@@ -66,12 +66,12 @@ Modifiez MySQL pour avoir UTF8 comme jeu de caractères :
 
 Remplacez la base de données MySQL par défaut par UTF8 :
 
-* Modifier le `/etc/my.cnf` de fichier
-* Dans la section `[client]` , ajoutez la ligne suivante :
+* Modifier le fichier `/etc/my.cnf`
+* Dans la section `[client]`, ajoutez la ligne suivante :
 
   `default-character-set=utf8`
 
-* Dans la section `[mysqld]` , ajoutez la ligne suivante :
+* Dans la section `[mysqld]`, ajoutez la ligne suivante :
 
   `character-set-server=utf8`
 
@@ -89,28 +89,28 @@ Lorsque MySQL Workbench est lancé pour la première fois, à moins qu’il ne s
 
 ### Nouveaux paramètres de connexion {#new-connection-settings}
 
-1. Sélectionnez l’icône `+` située à droite de `MySQL Connections`.
-1. Dans la `Setup New Connection` de dialogue, saisissez les valeurs appropriées à votre plateforme
+1. Select de l’icône `+` située à droite de `MySQL Connections`.
+1. Dans la boîte de dialogue `Setup New Connection`, saisissez les valeurs appropriées à votre plateforme
 
    À des fins de démonstration, avec l’instance AEM de création et MySQL sur le même serveur :
 
-   * Nom de la connexion : `Communities`
-   * Méthode de connexion : `Standard (TCP/IP)`
-   * Nom d’hôte : `127.0.0.1`
+   * Nom De La Connexion : `Communities`
+   * Méthode De Connexion : `Standard (TCP/IP)`
+   * Nom d&#39;hôte : `127.0.0.1`
    * Nom d’utilisateur : `root`.
    * Mot de passe : `no password by default`.
    * Schéma Par Défaut : `leave blank`
 
-1. Sélectionnez `Test Connection` pour vérifier la connexion au service MySQL en cours d’exécution
+1. Select `Test Connection` pour vérifier la connexion au service MySQL en cours d’exécution
 
-**Remarques** :
+**Notes** :
 
 * Le port par défaut est `3306`
-* Le Nom de connexion choisi est saisi comme nom de la source de données dans [configuration OSGi JDBC](#configurejdbcconnections)
+* Le nom de connexion choisi est saisi comme nom de la source de données dans la [configuration OSGi JDBC](#configurejdbcconnections)
 
 #### Nouvelle connexion aux communautés {#new-communities-connection}
 
-![connexion-communauté](assets/community-connection.png)
+![connexion-à-la-communauté](assets/community-connection.png)
 
 ## Configuration de la base de données {#database-setup}
 
@@ -124,19 +124,19 @@ Le script SQL est obtenu à partir du référentiel AEM :
 
 1. Accéder à CRXDE Lite
 
-   * Par exemple, [&#128279;](http://localhost:4502/crx/de)
+   * Par exemple, [http://localhost:4502/crx/de](http://localhost:4502/crx/de)
 
-1. Sélectionnez le dossier /libs/social/config/datastore/dsrp/schema .
+1. Select du dossier /libs/social/config/datastore/dsrp/schema
 1. Télécharger `init-schema.sql`
 
    ![database-schema-crxde](assets/database-schema-crxde.png)
 
 Une méthode pour télécharger le schéma consiste à :
 
-* Sélectionnez le nœud `jcr:content` pour le fichier sql
+* Select du nœud `jcr:content` pour le fichier sql
 * Notez que la valeur de la propriété `jcr:data` est un lien d’affichage
 
-* Sélectionnez le lien Afficher pour enregistrer les données dans un fichier local
+* Select du lien afficher pour enregistrer les données dans un fichier local
 
 ### Créer la base de données DSRP {#create-the-dsrp-database}
 
@@ -149,13 +149,13 @@ Si le nom de la base de données est modifié dans le script, veillez également
 Dans MySQL Workbench
 
 * Dans le menu déroulant Fichier , sélectionnez l’option **[!UICONTROL Ouvrir le script SQL]**
-* Sélectionner le script de `init_schema.sql` téléchargé
+* Select du script `init_schema.sql` téléchargé
 
-![select-sql-script &#x200B;](assets/select-sql-script.png)
+![sql-script](assets/select-sql-script.png)
 
 #### Etape 2 : exécuter le script SQL {#step-execute-sql-script}
 
-Dans la fenêtre Workbench du fichier ouvert à l’étape 1, sélectionnez le `lightening (flash) icon` d’exécution du script.
+Dans la fenêtre Workbench du fichier ouvert à l’étape 1, sélectionnez `lightening (flash) icon` pour exécuter le script.
 
 Dans l’image suivante, le fichier `init_schema.sql` est prêt à être exécuté :
 
@@ -163,13 +163,13 @@ Dans l’image suivante, le fichier `init_schema.sql` est prêt à être exécut
 
 #### Actualiser {#refresh}
 
-Une fois le script exécuté, il faut actualiser la section `SCHEMAS` du `Navigator` pour voir la nouvelle base de données. Utilisez l’icône d’actualisation à droite de « SCHÉMAS » :
+Une fois le script exécuté, il est nécessaire d&#39;actualiser la section `SCHEMAS` de `Navigator` pour afficher la nouvelle base de données. Utilisez l’icône d’actualisation à droite de « SCHÉMAS » :
 
 ![refresh-schema](assets/refresh-schema.png)
 
 ## Configurer la connexion JDBC {#configure-jdbc-connection}
 
-La configuration OSGi du **Pool de connexions JDBC Day Commons** configure le pilote JDBC MySQL.
+La configuration OSGi du **pool de connexions JDBC Day Commons** configure le pilote JDBC MySQL.
 
 Toutes les instances AEM de publication et de création doivent pointer vers le même serveur MySQL.
 
@@ -177,12 +177,12 @@ Lorsque MySQL s’exécute sur un serveur différent d’AEM, le nom d’hôte d
 
 * Sur chaque instance AEM de création et de publication.
 * Connecté avec des droits d&#39;administrateur.
-* Accédez à la [&#x200B; console web &#x200B;](../../help/sites-deploying/configuring-osgi.md).
+* Accédez à la [console web](../../help/sites-deploying/configuring-osgi.md).
 
-  * Par exemple, [&#128279;](http://localhost:4502/system/console/configMgr)
+  * Par exemple, [http://localhost:4502/system/console/configMgr](http://localhost:4502/system/console/configMgr)
 
 * Localiser le `Day Commons JDBC Connections Pool`
-* Sélectionnez l’icône `+` pour créer une configuration de connexion.
+* Select de l’icône `+` pour créer une configuration de connexion.
 
   ![configure-jdbc-connection](assets/configure-jdbc-connection.png)
 
@@ -193,7 +193,7 @@ Lorsque MySQL s’exécute sur un serveur différent d’AEM, le nom d’hôte d
 
     Spécifiez server à la place de localhost si le serveur MySQL n’est pas identique à « this » AEM server *communities* est le nom de base de données (schéma) par défaut.
 
-  * **[!UICONTROL Nom d’utilisateur]** : `root`
+  * **[!UICONTROL Nom D&#39;Utilisateur]** : `root`
 
     Ou saisissez le Nom d’utilisateur configuré pour le serveur MySQL, s’il n’est pas « root ».
 
@@ -203,6 +203,6 @@ Lorsque MySQL s’exécute sur un serveur différent d’AEM, le nom d’hôte d
 
     Sinon, saisissez le mot de passe configuré pour le nom d’utilisateur MySQL.
 
-  * **[!UICONTROL Nom de la source de données]** : nom renseigné pour la [connexion MySQL](#new-connection-settings), par exemple &#39;communities&#39;.
+  * **[!UICONTROL Nom de la source de données]** : nom saisi pour la [connexion MySQL](#new-connection-settings), par exemple « communities ».
 
 * Sélectionnez **[!UICONTROL Enregistrer]**.
