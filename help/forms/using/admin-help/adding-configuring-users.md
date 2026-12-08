@@ -98,7 +98,7 @@ Pour plus d’informations sur les calendriers professionnels, notamment sur la 
 
 Limitez la longueur du nom à moins de 53 caractères. Un nom court contribue à réduire les problèmes d’affichage de la clé de calendrier professionnel dans les pages Gestion des processus de la console d’administration.
 
-**ID utilisateur :**(obligatoire) ID que l’utilisateur utilise pour se connecter. L’ID utilisateur n’est pas sensible à la casse et doit être unique pour tout le domaine.
+**ID utilisateur :**(obligatoire) ID que l’utilisateur utilise pour se connecter. L’ID utilisateur ne respecte pas la casse et doit être unique pour tout le domaine.
 
 Dans les domaines d’entreprise, utilisez un attribut non-DN comme ID utilisateur, car le DN d’un utilisateur ou d’une utilisatrice peut changer si l’utilisateur ou l&#39;utilisatrice évolue au sein de l’entreprise. Ce paramètre dépend du serveur d’annuaire. La valeur est `objectGUID` pour Active Directory 2003, `nsuniqueID` pour Sun™ One et `guid` pour eDirectory.
 
@@ -183,7 +183,7 @@ Si un utilisateur ou une utilisatrice ne disposant pas des autorisations AEM For
 * Solution Correspondence Management
 * Espace de travail AEM Forms
 
-  ***remarque &#x200B;**: le Workspace Flex est obsolète pour la version d’AEM forms.*
+  ***remarque **: le Workspace Flex est obsolète pour la version d&#39;AEM forms.*
 
 * gestionnaire de formulaires
 * Rapports de workflow

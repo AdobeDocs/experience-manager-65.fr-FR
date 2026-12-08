@@ -35,11 +35,11 @@ Les principaux aspects de la notation et des badges sont les suivants :
 
 * [Attribuez des badges](#assign-and-revoke-badges) pour identifier le rôle d’un membre dans la communauté.
 
-* [Attribution de badges de base](#enable-scoring) aux membres pour les encourager à participer (quantité de contenu créé).
+* [Attribution de base de badges](#enable-scoring) aux membres pour encourager leur participation (quantité de contenu créé).
 
 * [Attribution avancée de badges](/help/communities/advanced.md) pour identifier les membres en tant qu&#39;experts (qualité du contenu créé).
 
-**Notez** l’attribution de badges n’est [pas activée par défaut](/help/communities/implementing-scoring.md#main-pars-text-237875536).
+**Notez** que l&#39;attribution de badges n&#39;est [pas activée par défaut](/help/communities/implementing-scoring.md#main-pars-text-237875536).
 
 >[!CAUTION]
 >
@@ -59,13 +59,13 @@ Les badges sont différenciés dans le contenu créé par l’utilisateur, qu’
 
 ### Interface utilisateur de gestion des badges {#badge-management-ui}
 
-La console Communautés [Badges](/help/communities/badges.md) permet d’ajouter des badges personnalisés qui peuvent être affichés pour un membre lorsqu’ils sont gagnés (attribués) ou lorsqu’il assume un rôle spécifique dans la communauté (attribué).
+La console [Badges des communautés](/help/communities/badges.md) vous permet d’ajouter des badges personnalisés qui peuvent être affichés pour un membre lorsqu’ils sont gagnés (attribués) ou lorsqu’il assume un rôle spécifique dans la communauté (attribué).
 
 ### Badges attribués {#assigned-badges}
 
 Les badges basés sur les rôles sont attribués par un administrateur aux membres de la communauté en fonction de leur rôle dans la communauté.
 
-Les badges attribués sont stockés dans le [SRP](/help/communities/srp.md) sélectionné et ne sont pas directement accessibles. Jusqu’à ce qu’une interface utilisateur graphique soit disponible, le seul moyen d’attribuer des badges basés sur les rôles est de le faire avec du code ou cURL. Pour obtenir des instructions sur cURL, consultez la section intitulée [&#x200B; Attribuer et révoquer des badges &#x200B;](#assign-and-revoke-badges).
+Les badges attribués sont stockés dans le [SRP](/help/communities/srp.md) sélectionné et ne sont pas directement accessibles. Jusqu’à ce qu’une interface utilisateur graphique soit disponible, le seul moyen d’attribuer des badges basés sur les rôles est de le faire avec du code ou cURL. Pour obtenir des instructions sur cURL, consultez la section intitulée [Attribuer et révoquer des badges](#assign-and-revoke-badges).
 
 Cette version comprend trois badges basés sur les rôles :
 
@@ -78,7 +78,7 @@ Cette version comprend trois badges basés sur les rôles :
 * **membre privilégié**
   `/libs/settings/community/badging/images/privileged-member/jcr:content/privileged-member.png`
 
-  ![assigned-badges](assets/assigned-badges.png)
+  ![badges-attribués](assets/assigned-badges.png)
 
 ### Badges attribués {#awarded-badges}
 
@@ -86,7 +86,7 @@ Les badges basés sur la récompense sont attribués par le service de notation 
 
 Pour que les badges apparaissent comme une récompense pour l’activité, deux choses doivent se produire :
 
-* Le badge doit être [activé](#enableforcomponent) pour le composant de fonction.
+* Le badge doit être [activé](#enableforcomponent) pour le composant de fonctionnalité.
 * Les règles de score et de badge doivent être [appliquées](#applytopage) à la page (ou à l’ancêtre) sur laquelle le composant est placé.
 
 Cette version comprend trois badges basés sur la récompense :
@@ -110,7 +110,7 @@ Cette version comprend trois badges basés sur la récompense :
 
 ### Badges personnalisés {#custom-badges}
 
-Les badges personnalisés peuvent être installés à l’aide de la console [Badges](/help/communities/badges.md) et être attribués ou spécifiés dans des règles de badge.
+Les badges personnalisés peuvent être installés à l’aide de la console [Badges](/help/communities/badges.md) et attribués ou spécifiés dans les règles de badge.
 
 Une fois installés à partir de la console Badges , les badges personnalisés sont automatiquement répliqués dans l’environnement de publication.
 
@@ -118,17 +118,17 @@ Une fois installés à partir de la console Badges , les badges personnalisés s
 
 La notation n’est pas activée par défaut. Les étapes de base pour configurer et activer la notation et l’attribution de badges sont les suivantes :
 
-* Identifiez les règles pour les points d’apprentissage ([règles de notation](#scoring-rules)).
-* Pour les points accumulés par règle de score, attribuez [badges](#badges) ([règles de badges](#badging-rules)).
+* Identifiez les règles pour les points gagnés ([règles de notation](#scoring-rules)).
+* Pour les points accumulés par règle de score, attribuez [badges](#badges) ([règles de badge](#badging-rules)).
 
 * [Appliquez les règles de score et de badge à un site communautaire](#apply-rules-to-content).
-* [Activer la création de badges pour les fonctionnalités de la communauté](#enable-badges-for-component).
+* [Activer les badges pour les fonctionnalités de la communauté](#enable-badges-for-component).
 
-Consultez la section [Test rapide](#quick-test) pour activer la notation pour un site communautaire à l’aide des règles de notation et de badge par défaut pour les forums et les commentaires.
+Consultez la section [Test rapide](#quick-test) pour activer la notation d’un site communautaire à l’aide des règles de notation et de badge par défaut pour les forums et les commentaires.
 
 ### Application de règles au contenu {#apply-rules-to-content}
 
-Pour activer la notation et les badges, ajoutez les propriétés `scoringRules` et `badgingRules` à n’importe quel nœud de l’arborescence de contenu du site.
+Pour activer la notation et les badges, ajoutez les propriétés `scoringRules` et `badgingRules` à n’importe quel nœud de l’arborescence de contenu pour le site.
 
 Si le site est déjà publié, après avoir appliqué toutes les règles et activé les composants, republiez le site.
 
@@ -143,17 +143,17 @@ Si le nœud est de type `cq:Page` (recommandé), ajoutez les propriétés à son
 
 >[!NOTE]
 >
->Si une règle de notation semble n’avoir aucun effet sur l’attribution de badges, assurez-vous que la règle de notation n’a pas été bloquée par la propriété scoringRules de la règle de notation. Reportez-vous à la section intitulée [&#x200B; Règles de badge &#x200B;](#badging-rules).
+>Si une règle de notation semble n’avoir aucun effet sur l’attribution de badges, assurez-vous que la règle de notation n’a pas été bloquée par la propriété scoringRules de la règle de notation. Consultez la section intitulée [Règles de badge](#badging-rules).
 
 ### Activer les badges pour le composant {#enable-badges-for-component}
 
-Les règles de score et de badge sont en vigueur uniquement pour les instances de composants qui ont activé le badge en modifiant la configuration du composant en [mode création](/help/communities/author-communities.md).
+Les règles de score et de badge sont en vigueur uniquement pour les instances de composants qui ont activé le badge en modifiant la configuration du composant en [mode de création](/help/communities/author-communities.md).
 
-Une propriété booléenne, `allowBadges`, active/désactive l’affichage des badges pour une instance de composant. Vous pouvez la configurer dans la [boîte de dialogue de modification de composant](/help/communities/author-communities.md) pour les composants de forum, QnA et de commentaire à l’aide d’une case à cocher intitulée **Afficher les badges**.
+Une propriété booléenne, `allowBadges`, active/désactive l’affichage des badges pour une instance de composant. Il est configurable dans la boîte de dialogue de modification des composants [](/help/communities/author-communities.md) pour les composants de forum, QnA et de commentaire par le biais d’une case à cocher intitulée **Badges d’affichage**.
 
 #### Exemple : allowBadges pour l’instance du composant Forum {#example-allowbadges-for-forum-component-instance}
 
-![enable-badges-component](assets/enable-badges-component.png)
+![activer-le-composant-badges](assets/enable-badges-component.png)
 
 >[!NOTE]
 >
@@ -169,7 +169,7 @@ Les règles de score sont héritées, mais ne s’additionnent pas. Par exemple�
 
 * Si page2 contient la règle de score2 et que page1 ancêtre contient la règle de score1.
 * Une action sur un composant page2 appelle à la fois règle1 et règle2.
-* Si les deux règles contiennent des sous-règles applicables pour la même `topic/verb` :
+* Si les deux règles contiennent des sous-règles applicables pour le même `topic/verb` :
 
   * Seule la sous-règle de règle 2 affecte le score.
   * Les scores des deux sous-règles ne sont pas ajoutés.
@@ -186,7 +186,7 @@ Les scores sont stockés dans SRP.
 >
 >Les noms des règles de score doivent être globalement uniques et ne doivent pas se terminer par le même nom.
 >
->Exemple de ce qu *il ne faut pas* :
+>Exemple de ce que *ne doit pas* faire :
 >
 >/libs/settings/community/scoring/rules/site1/forums-scoring
 >/libs/settings/community/scoring/rules/site2/forums-scoring
@@ -205,7 +205,7 @@ Par défaut, les points sont attribués au membre qui effectue l’action, sauf 
 
 Chaque sous-règle peut être incluse dans une ou plusieurs règles de notation.
 
-Le nom de la sous-règle suit généralement le modèle d’utilisation d’un *objet*, *objet* et *verbe*. Par exemple :
+Le nom de la sous-règle suit généralement le modèle d’utilisation d’un *objet*, d’un *objet* et d’un *verbe*. Par exemple :
 
 * member-comment-create
 * member-receive-vote
@@ -230,7 +230,7 @@ Les sous-règles sont des nœuds de type `cq:Page` avec des propriétés sur son
      <li>il peut y avoir plusieurs propriétés de verbe, mais pas de doublons</li>
      <li>la valeur est le score à appliquer à cet événement</li>
      <li>la valeur peut être positive ou négative</li>
-     <li>Une liste des verbes pris en charge dans cette version se trouve dans la section <a href="#topics-and-verbs">Sujets et verbes</a></li>
+     <li>une liste des verbes pris en charge dans cette version se trouve dans la section <a href="#topics-and-verbs">Sujets et verbes</a></li>
     </ul> </td>
   </tr>
   <tr>
@@ -240,7 +240,7 @@ Les sous-règles sont des nœuds de type `cq:Page` avec des propriétés sur son
     <ul>
      <li>facultatif ; limite la sous-règle aux composants de communauté identifiés par des rubriques d’événement</li>
      <li>si spécifié : la valeur est une chaîne à plusieurs valeurs de rubriques d’événement</li>
-     <li>Pour obtenir la liste des rubriques de cette version, reportez-vous à la section <a href="#topics-and-verbs">Rubriques et verbes</a></li>
+     <li>une liste des rubriques de cette version se trouve dans la section <a href="#topics-and-verbs">Rubriques et verbes</a></li>
      <li>la valeur par défaut est d’appliquer à toutes les rubriques associées aux verbes</li>
     </ul> </td>
   </tr>
@@ -267,7 +267,7 @@ Les sous-règles sont des nœuds de type `cq:Page` avec des propriétés sur son
       </ul> </li>
      <li>si « avancé », spécifie le moteur de notation en fonction de la qualité et de la quantité
       <ul>
-       <li>nécessite un <a href="/help/communities/advanced.md"> package supplémentaire </a></li>
+       <li>nécessite un <a href="/help/communities/advanced.md">package supplémentaire</a></li>
       </ul> </li>
      <li>la valeur par défaut est « de base »</li>
     </ul> </td>
@@ -277,7 +277,7 @@ Les sous-règles sont des nœuds de type `cq:Page` avec des propriétés sur son
 
 ### Règles et sous-règles de notation incluses {#included-scoring-rules-and-sub-rules}
 
-Cette version comprend deux règles de notation pour la [fonction Forum](/help/communities/functions.md#forum-function) (une pour chacun des composants Forum et Commentaires de la fonction Forum) :
+Cette version comprend deux règles de notation pour la [fonction Forum](/help/communities/functions.md#forum-function) (une pour les composants Forum et Commentaires de la fonction Forum) :
 
 1. /libs/settings/community/scoring/rules/comments-scoring
 
@@ -299,9 +299,9 @@ Cette version comprend deux règles de notation pour la [fonction Forum](/help/c
 
 * Les nœuds `rules` et `sub-rules` sont de type cq:Page.
 
-* `subRules` est un attribut de type chaîne[] sur le nœud `jcr:content` de la règle.
+* `subRules` est un attribut de type chaîne [] sur le nœud `jcr:content` de la règle.
 
-* `sub-rules` peuvent être partagées entre différentes règles de notation.
+* `sub-rules` peut être partagé entre différentes règles de notation.
 * `rules` doit se trouver dans un emplacement de référentiel avec des autorisations en lecture pour tout le monde.
 
   * Les noms des règles doivent être uniques, quel que soit l’emplacement.
@@ -319,7 +319,7 @@ Les règles de badge lient les règles de score aux badges en spécifiant :
 
 Les règles de badge sont des nœuds de type `cq:Page` avec des propriétés sur son nœud `jcr:content` qui corrélent les règles de score aux scores et aux badges.
 
-Les règles relatives aux badges se composent d’une propriété `thresholds` obligatoire qui consiste en une liste ordonnée de scores mappés aux badges. Les scores doivent être classés par ordre croissant. Par exemple :
+Les règles pour les badges se composent d’une propriété `thresholds` obligatoire qui est une liste ordonnée de scores mappés aux badges. Les scores doivent être classés par ordre croissant. Par exemple :
 
 * `1|/libs/settings/community/badging/images/bronze-badge/jcr:content/bronze.png`
 
@@ -335,13 +335,13 @@ Les règles relatives aux badges se composent d’une propriété `thresholds` o
 
 Les règles de badge sont associées à des règles de score, qui déterminent la façon dont les points s’accumulent. Consultez la section intitulée [Appliquer des règles au contenu](#apply-rules-to-content).
 
-La propriété `scoringRules` d’une règle de badge limite simplement les règles de score pouvant être associées à cette règle de badge spécifique.
+La propriété `scoringRules` d’une règle de badge limite simplement les règles de score qui peuvent être associées à cette règle de badge spécifique.
 
 >[!NOTE]
 >
 >Bonne pratique : créez des images de badge uniques à chaque site AEM.
 
-![badging-rule-configuration](assets/badging-rule-configuration.png)
+![configuration-de-règles-de-badge](assets/badging-rule-configuration.png)
 
 <table>
  <tbody>
@@ -353,17 +353,17 @@ La propriété `scoringRules` d’une règle de badge limite simplement les règ
   <tr>
    <td>seuils</td>
    <td>Chaîne</td>
-   <td><em>(obligatoire)</em> Chaîne à plusieurs valeurs de la forme 'nombre|chemin'
+   <td><em>(obligatoire)</em> Chaîne à plusieurs valeurs de la forme « nombre|chemin »
     <ul>
      <li>nombre = score</li>
      <li>| = le graphique linéaire vertical (U+007C)</li>
      <li>path = chemin complet vers la ressource image de badge</li>
-    </ul> Les chaînes doivent être classées de sorte que les nombres prennent de plus en plus de valeur et qu’aucun espace vide n’apparaisse entre le nombre et le chemin d’accès.<br /> Exemple d’entrée :<br /> <code>80|/libs/settings/community/badging/images/gold-badge/jcr:content/gold.png</code></td>
+    </ul> Les chaînes doivent être classées de sorte que les nombres augmentent en valeur et qu'aucun espace vide ne doit apparaître entre le nombre et le chemin.<br /> Exemple d’entrée :<br /> <code>80|/libs/settings/community/badging/images/gold-badge/jcr:content/gold.png</code></td>
   </tr>
   <tr>
    <td>badgingType</td>
    <td>Chaîne</td>
-   <td><em>(facultatif) </em> identifie le moteur de notation comme étant « de base » ou « avancé ». Si vous souhaitez utiliser le moteur de notation avancé, reportez-vous à la section <a href="/help/communities/advanced.md"> Notation avancée et badges</a>. La valeur par défaut est « de base ».</td>
+   <td><em>(facultatif)</em> Identifie le moteur de notation comme étant « de base » ou « avancé ». Si vous souhaitez utiliser le moteur de notation avancé, consultez <a href="/help/communities/advanced.md">Notation avancée et badges</a>. La valeur par défaut est « de base ».</td>
   </tr>
   <tr>
    <td>scoringRules</td>
@@ -398,15 +398,15 @@ Les badges peuvent être attribués aux membres à l’aide de la console [membr
 
 Les commandes cURL suivantes indiquent ce qui est nécessaire pour une requête HTTP d’attribution et de révocation de badges. Le format de base est :
 
-cURL -i -X POST -H *header* -u *signin* -F *operation* -F *badge* *member-profile-url*
+cURL -i -X POST -H *en-tête* -u *connexion* -F *opération* -F *badge* *url-profil-membre*
 
-*header* = « Accepter :application/json »
+*en-tête* = « Accepter:application/json »
 en-tête personnalisé à transmettre au serveur (obligatoire)
 
-*signin* = administrator-id:password
+*connexion* = administrator-id:password
 par exemple, admin:admin
 
-*operation* = « :operation=social:assignBadge » OU « :operation=social:deleteBadge »
+*opération* = « :operation=social:assignBadge » OU « :operation=social:deleteBadge »
 
 *badge* = « badgeContentPath=*badge-image-file* »
 
@@ -418,10 +418,10 @@ par exemple, https://&lt;server>:&lt;port>/home/users/community/riley/profile.so
 
 >[!NOTE]
 >
->Le *member-profile-url* :
+>*member-profile-url* :
 >
->* Peut faire référence à une instance de création si le [service de tunnel](/help/communities/users.md#tunnel-service) est activé.
->* Peut être un nom obscur et aléatoire (voir [&#x200B; Liste de contrôle de sécurité](/help/sites-administering/security-checklist.md#verify-that-you-are-not-disclosing-personally-identifiable-information-in-the-users-home-path) concernant l’ID autorisable.
+>* Peut faire référence à une instance de création si le [service Tunnel](/help/communities/users.md#tunnel-service) est activé.
+>* Peut être un nom obscur et aléatoire. Consultez la [liste de contrôle de sécurité](/help/sites-administering/security-checklist.md#verify-that-you-are-not-disclosing-personally-identifiable-information-in-the-users-home-path) concernant l’ID autorisable.
 
 ### Exemples : {#examples}
 
@@ -449,15 +449,15 @@ Des règles de score et de badge peuvent être créées pour les composants pers
 
 Lorsque les membres interagissent avec les fonctionnalités des communautés, des événements sont envoyés pour déclencher des écouteurs asynchrones, tels que des notifications et des scores.
 
-L’instance SocialEvent d’un composant enregistre les événements comme des `actions` qui se produisent pour un `topic`. SocialEvent inclut une méthode pour renvoyer un `verb` associé à l’action. Il existe une relation *n-1* entre `actions` et `verbs`.
+L’instance SocialEvent d’un composant enregistre les événements en tant que `actions` qui se produisent pour un `topic`. SocialEvent inclut une méthode pour renvoyer un `verb` associé à l’action. Il existe une relation *n-1* entre `actions` et `verbs`.
 
-Pour les composants de communautés diffusés, les tableaux suivants décrivent les `verbs` définis pour chaque `topic` disponible pour être utilisé dans les [sous-règles de notation](#scoring-sub-rules).
+Pour les composants de Communities diffusés, les tableaux suivants décrivent les `verbs` définis pour chaque `topic` disponible pour être utilisé dans les [sous-règles de notation](#scoring-sub-rules).
 
 >[!NOTE]
 >
->Une nouvelle propriété booléenne, `allowBadges`, active/désactive l’affichage des badges pour une instance de composant. Vous pouvez le configurer dans les boîtes de dialogue de modification de composant [mises à jour](/help/communities/author-communities.md) via une case à cocher intitulée **Afficher les badges**.
+>Une nouvelle propriété booléenne, `allowBadges`, active/désactive l’affichage des badges pour une instance de composant. Il est configurable dans les [boîtes de dialogue de modification des composants](/help/communities/author-communities.md) mises à jour via une case à cocher intitulée **Badges d’affichage**.
 
-Composant **[Calendrier](/help/communities/calendar.md)**
+**[Composant Calendrier](/help/communities/calendar.md)**
 SocialEvent `topic`= com/adobe/cq/social/calendar
 
 | **Verbe** | **Description** |
@@ -467,7 +467,7 @@ SocialEvent `topic`= com/adobe/cq/social/calendar
 | MISE À JOUR | l’événement ou le commentaire de calendrier du membre est modifié |
 | SUPPRIMER | l&#39;événement ou le commentaire de calendrier du membre est supprimé |
 
-Composant **[Comments](/help/communities/comments.md)**
+Composant **[Commentaires](/help/communities/comments.md)**
 SocialEvent `topic`= com/adobe/cq/social/comment
 
 | **Verbe** | **Description** |
@@ -477,7 +477,7 @@ SocialEvent `topic`= com/adobe/cq/social/comment
 | MISE À JOUR | le commentaire du membre est modifié |
 | SUPPRIMER | le commentaire du membre est supprimé |
 
-**[composant Bibliothèque de fichiers](/help/communities/file-library.md)**
+**[Composant De Bibliothèque De Fichiers](/help/communities/file-library.md)**
 SocialEvent `topic`= com/adobe/cq/social/fileLibrary
 
 | **Verbe** | **Description** |
@@ -487,7 +487,7 @@ SocialEvent `topic`= com/adobe/cq/social/fileLibrary
 | MISE À JOUR | Le membre met à jour un dossier ou un fichier |
 | SUPPRIMER | Le membre supprime un dossier ou un fichier |
 
-Composant **[Forum](/help/communities/forum.md)**
+**[Composant Forum](/help/communities/forum.md)**
 SocialEvent `topic`= com/adobe/cq/social/forum
 
 | **Verbe** | **Description** |
@@ -497,7 +497,7 @@ SocialEvent `topic`= com/adobe/cq/social/forum
 | MISE À JOUR | la rubrique ou la réponse du forum du membre est modifiée |
 | SUPPRIMER | le sujet du forum du membre ou la réponse est supprimé |
 
-Composant **[Journal](/help/communities/blog-feature.md)**
+**[Composant Journal](/help/communities/blog-feature.md)**
 SocialEvent `topic`= com/adobe/cq/social/journal
 
 | **Verbe** | **Description** |
@@ -507,15 +507,15 @@ SocialEvent `topic`= com/adobe/cq/social/journal
 | MISE À JOUR | l’article de blog ou le commentaire du membre est modifié |
 | SUPPRIMER | l’article de blog ou le commentaire du membre est supprimé |
 
-Composant **[QnA](/help/communities/working-with-qna.md)**
-SocialEvent `topic` = com/adobe/cq/social/qna
+**[Composant QnA](/help/communities/working-with-qna.md)**
+Événement social `topic` = com/adobe/cq/social/qna
 
 | **Verbe** | **Description** |
 |---|---|
 | POST | Le membre crée une question QnA. |
 | AJOUTER | Le membre crée une réponse QnA. |
 | MISE À JOUR | La question ou réponse QnA du membre est modifiée |
-| SÉLECTIONNER | réponse du membre sélectionnée |
+| SELECT | réponse du membre sélectionnée |
 | DÉSÉLECTIONNER | la réponse du membre est désélectionnée |
 | SUPPRIMER | La question ou la réponse QnA du membre est supprimée |
 
@@ -528,7 +528,7 @@ SocialEvent `topic`= com/adobe/cq/social/review
 | MISE À JOUR | la révision du membre est modifiée |
 | SUPPRIMER | l&#39;évaluation du membre est supprimée |
 
-Composant **[Évaluation](/help/communities/rating.md)**
+**[Composant d’évaluation](/help/communities/rating.md)**
 SocialEvent `topic`= com/adobe/cq/social/tally/rating
 
 | **Verbe** | **Description** |
@@ -536,7 +536,7 @@ SocialEvent `topic`= com/adobe/cq/social/tally/rating
 | AJOUTER UNE ÉVALUATION | le contenu du membre a été amélioré |
 | SUPPRIMER LA NOTE | le contenu du membre a été rétrogradé |
 
-**[Composante de vote](/help/communities/voting.md)**
+**[Composant De Vote](/help/communities/voting.md)**
 SocialEvent `topic`= com/adobe/cq/social/tally/votes
 
 | **Verbe** | **Description** |
@@ -558,9 +558,9 @@ SocialEvent `topic`= com/adobe/cq/social/modation
 
 ### Événements de composant personnalisés {#custom-component-events}
 
-Pour un composant personnalisé, un événement social est instancié afin d’enregistrer les événements du composant en tant que `actions` qui se produisent pour un `topic`.
+Pour un composant personnalisé, un événement social est instancié pour enregistrer les événements du composant en tant que `actions` qui se produisent pour un `topic`.
 
-Pour prendre en charge la notation, l’événement social doit remplacer la méthode `getVerb()` afin qu’un `verb` approprié soit renvoyé pour chaque `action`. Les `verb` renvoyées pour une action peuvent être celles qui sont couramment utilisées (par exemple, `POST`) ou celles qui sont spécialisées pour le composant (par exemple, `ADD RATING`). Il existe une relation *n-1* entre `actions` et `verbs`.
+Pour prendre en charge la notation, SocialEvent doit remplacer la méthode `getVerb()` afin qu&#39;un `verb` approprié soit renvoyé pour chaque `action`. Le `verb` renvoyé pour une action peut être un élément couramment utilisé (par exemple, `POST`) ou un élément spécialisé pour le composant (par exemple, `ADD RATING`). Il existe une relation *n-1* entre `actions` et `verbs`.
 
 ## Résolution des problèmes {#troubleshooting}
 
@@ -568,7 +568,7 @@ Pour prendre en charge la notation, l’événement social doit remplacer la mé
 
 Si des règles de score et de badge ont été appliquées au contenu du site web, mais que des badges ne sont pas attribués pour une activité, assurez-vous que les badges ont été activés pour l’instance de ce composant.
 
-Voir [Activation des badges pour le composant](#enable-badges-for-component).
+Voir [Activer les badges pour le composant](#enable-badges-for-component).
 
 ### La règle de notation est sans effet {#scoring-rule-has-no-effect}
 
@@ -584,7 +584,7 @@ Si la fonctionnalité ne fonctionne pas comme prévu, assurez-vous que les donn�
 
 ## Test rapide {#quick-test}
 
-Il est possible d’essayer rapidement de marquer et de badger à l’aide du site [Tutoriel de prise en main](/help/communities/getting-started.md) (engage) :
+Il est possible d’essayer rapidement de marquer et de badger à l’aide du [Tutoriel de prise en main](/help/communities/getting-started.md) (engage) site :
 
 * Accédez à CRXDE Lite en mode de création.
 * Accédez à la page de base :
@@ -595,10 +595,10 @@ Il est possible d’essayer rapidement de marquer et de badger à l’aide du si
 
   * **Nom** : `badgingRules`
   * **Type** : `String`
-  * Sélectionner **Multi**
-  * Sélectionnez **Ajouter**
+  * Select **Multi**
+  * Select **Ajouter**
   * Enter `/libs/settings/community/badging/rules/forums-badging`
-  * Sélectionner **+**
+  * Select **+**
   * Enter `/libs/settings/community/badging/rules/comments-badging`
   * Sélectionnez **OK**.
 
@@ -606,10 +606,10 @@ Il est possible d’essayer rapidement de marquer et de badger à l’aide du si
 
   * **Nom** : `scoringRules`
   * **Type** : `String`
-  * Sélectionner **Multi**
-  * Sélectionnez **Ajouter**
+  * Select **Multi**
+  * Select **Ajouter**
   * Enter `/libs/settings/community/scoring/rules/forums-scoring`
-  * Sélectionner **+**
+  * Select **+**
   * Enter `/libs/settings/community/scoring/rules/comments-scoring`
   * Sélectionnez **OK**.
 
@@ -630,7 +630,7 @@ Ensuite, assurez-vous que les composants forum et commentaires permettent l’af
   * **Type** : `Boolean`
   * **Valeur** : `true`
 
-![test-forum-component](assets/test-forum-component.png)
+![composant-test-forum](assets/test-forum-component.png)
 
 Ensuite, [republiez](/help/communities/sites-console.md#publishing-the-site) le site de la communauté.
 
@@ -643,16 +643,16 @@ Enfin,
 
   * Déconnectez-vous et connectez-vous en tant que membre différent de la communauté (par exemple : aaron.mcdonald@mailinator.com/password).
 
-* Sélectionnez le forum.
+* Select sur le forum.
 
 Cela devrait permettre au membre de la communauté de gagner un badge en bronze visible avec sa publication sur le forum, car le premier seuil de la règle de badge des premiers forums est un score de 1.
 
-![bronzebadge](assets/bronzebadge.png)
+![badge bronze](assets/bronzebadge.png)
 
 ## Informations supplémentaires {#additional-information}
 
-Vous trouverez plus d’informations à ce sujet sur la page [Notions fondamentales sur la notation et les badges](/help/communities/configure-scoring.md) destinée aux développeurs.
+Vous trouverez plus d’informations sur la page [Notions fondamentales sur la notation et les badges](/help/communities/configure-scoring.md) pour les développeurs.
 
 Pour plus d’informations sur le moteur de notation avancé, voir [Notation avancée et pastilles](/help/communities/advanced.md).
 
-Le tableau des scores configurable [composant](/help/communities/enabling-leaderboard.md) et [fonction](/help/communities/functions.md#leaderboard-function) simplifie l’affichage des membres et de leurs scores sur un site communautaire.
+Le composant [Tableau des scores](/help/communities/enabling-leaderboard.md) et la [fonction](/help/communities/functions.md#leaderboard-function) configurables simplifient l’affichage des membres et de leurs scores sur un site communautaire.

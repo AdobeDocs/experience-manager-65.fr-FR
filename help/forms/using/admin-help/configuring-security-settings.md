@@ -74,10 +74,10 @@ Assurez-vous que le niveau de compatibilité est cohérent avec celui du PDF pou
 
 **Chiffrer tout le contenu du document :** chiffre le document et ses métadonnées. Lorsque cette option est sélectionnée, les moteurs de recherche n’ont pas accès aux métadonnées du document.
 
-**Chiffrer Tout Le Contenu Du Document À L’Exception Des Métadonnées (Acrobat
-6 et versions ultérieures (compatible) :** chiffre le contenu d’un document tout en permettant aux moteurs de recherche d’accéder aux métadonnées du document. Cette option n’est disponible que si l’option Compatibilité est définie sur Acrobat 6.0 ou version ultérieure, Acrobat 7.0 ou version ultérieure, ou Acrobat 9.0 ou version ultérieure.
+**Chiffrer Tout Le Contenu Du Document Sauf Les Métadonnées (Acrobat
+Compatible avec la version 6 et ultérieures) :** chiffre le contenu d’un document tout en permettant aux moteurs de recherche d’accéder aux métadonnées du document. Cette option n’est disponible que si l’option Compatibilité est définie sur Acrobat 6.0 ou version ultérieure, Acrobat 7.0 ou version ultérieure, ou Acrobat 9.0 ou version ultérieure.
 
-**Chiffrer Uniquement Les Pièces Jointes (Acrobat 7 Et Versions Ultérieures)
+**Chiffrer Uniquement Les Pièces Jointes (Acrobat 7 Et Versions Ultérieures
 Compatible) :** les utilisateurs peuvent ouvrir le document sans mot de passe, mais ils doivent saisir un mot de passe pour ouvrir les pièces jointes. Cette option n’est disponible que si l’option Compatibilité est définie sur Acrobat 7.0 ou version ultérieure, ou Acrobat 9.0 ou version ultérieure.
 
 Ces paramètres permettent de configurer la protection par mot de passe :
@@ -100,7 +100,7 @@ Ces paramètres permettent de configurer la protection par mot de passe :
 
 Ces options permettent de configurer les autorisations :
 
-**Utilisez Un Mot De Passe Pour Restreindre L’Impression Et La Modification De
+**Utilisez Un Mot De Passe Pour Restreindre L&#39;Impression Et La Modification De
 Le document et ses paramètres de sécurité :** permet de restreindre les autorisations.
 
 **Mot de passe d’accès aux droits :** empêche les utilisateurs d’imprimer et de modifier. Les utilisateurs et utilisatrices ne peuvent pas modifier ces paramètres de sécurité à moins de saisir le mot de passe que vous avez spécifié. Vous ne pouvez pas utiliser le même mot de passe que celui utilisé pour l’ouverture du document. Lorsque vous définissez un mot de passe d’autorisation, seules les personnes qui saisissent ce mot de passe peuvent modifier les paramètres de sécurité. Si le document PDF a les deux types de mots de passe, il suffit de saisir l’un ou l’autre pour l’ouvrir. Toutefois, un utilisateur ou une utilisatrice a besoin du mot de passe d’accès aux droits pour définir ou modifier les fonctionnalités à accès restreint. Si le document PDF ne dispose que d’un mot de passe d’accès aux droits ou si une personne ouvre le document à l’aide du mot de passe d’ouverture du document, le prompt de saisie du mot de passe s’affiche dès que la personne tente de modifier les paramètres de protection.
@@ -124,18 +124,18 @@ Le document et ses paramètres de sécurité :** permet de restreindre les autor
 **Remplir Des Champs De Formulaire Et Signer Une Signature Existante
 Champs :** permet aux utilisateurs de remplir des formulaires et d’ajouter des signatures numériques. Toutefois, les utilisateurs et utilisatrices ne peuvent pas ajouter de commentaires ni créer de champs de formulaire. Cette option n’est disponible que si un niveau de chiffrement élevé (Acrobat 5.0, 6.0, 7.0 ou 9.0) est sélectionné.
 
-**Commentaires, Remplissage De Champs De Formulaire Et Signature D’Existants
+**Commenter, Remplir Des Champs De Formulaire Et Signer Un Existant
 Champs de signature :** permet aux utilisateurs de remplir des formulaires et d’ajouter des commentaires et des signatures numériques.
 
 **Mise En Page, Retouche, Remplissage De Champs De Formulaire Et Signature
-Champs de signature existants :** permet aux utilisateurs d’insérer, de faire pivoter ou de supprimer des pages, ainsi que de créer des signets ou des images miniatures, de remplir des formulaires et d’ajouter des signatures numériques. Cette option ne permet pas aux utilisateurs et aux utilisatrices de créer des champs de formulaire. Cette option est uniquement disponible si un niveau de chiffrement faible (Acrobat 3.0) est sélectionné.
+Champs de signature existants :** permet aux utilisateurs d&#39;insérer, de faire pivoter ou de supprimer des pages, de créer des signets ou des images miniatures, de remplir des formulaires et d&#39;ajouter des signatures numériques. Cette option ne permet pas aux utilisateurs et aux utilisatrices de créer des champs de formulaire. Cette option est uniquement disponible si un niveau de chiffrement faible (Acrobat 3.0) est sélectionné.
 
 **Tout sauf extraire des pages :** permet aux utilisateurs de modifier le document à l’aide de la méthode répertoriée dans la liste Modifications autorisées, mais pas de supprimer des pages.
 
 **Activer la copie de texte, d’images et d’autres contenus :** permet aux utilisateurs de sélectionner et de copier le contenu du document PDF. Elle permet également aux utilitaires ayant besoin du contenu d’un fichier PDF, comme un catalogue Acrobat, d’y avoir accès. Cette option est uniquement disponible si un niveau de chiffrement élevé est sélectionné.
 
-**Activer L’Accès Au Texte Des Appareils Reader D’Écran Pour Le
-Malvoyants :** permet aux utilisateurs ayant une déficience visuelle de lire le document à l’aide de lecteurs d’écran. Toutefois, les utilisateurs et utilisatrices ne peuvent pas copier ni extraire le contenu du document. Cette option est uniquement disponible si un niveau de chiffrement élevé est sélectionné.
+**Activer L&#39;Accès Au Texte Des Périphériques Reader D&#39;Écran Pour Le
+Malvoyants :** permet aux utilisateurs ayant une déficience visuelle de lire le document à l&#39;aide de lecteurs d&#39;écran. Toutefois, les utilisateurs et utilisatrices ne peuvent pas copier ni extraire le contenu du document. Cette option est uniquement disponible si un niveau de chiffrement élevé est sélectionné.
 
 ## Suppression d’un paramètre de sécurité {#delete-a-security-setting}
 

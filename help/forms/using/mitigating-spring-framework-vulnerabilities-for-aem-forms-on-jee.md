@@ -33,7 +33,7 @@ ht-degree: 90%
 Ce document fournit des instructions relatives à la résolution de deux vulnérabilités critiques du framework Spring qui affectent AEM Forms sur JEE :
 
 - **[CVE-2024-38819](https://spring.io/security/cve-2024-38819)** : vulnérabilité de traversée de répertoires dans les frameworks web fonctionnels
-- **[CVE-2024-38820](https://spring.io/security/cve-2024-38820)** : exception de correspondance de la sensibilité à la casse dans DataBinder dans le framework Spring
+- **[CVE-2024-38820](https://spring.io/security/cve-2024-38820)** : exception liée à une correspondance avec respect de la casse dans DataBinder de Spring Framework
 
 ## Versions affectées
 
@@ -83,11 +83,11 @@ Lorsque vous travaillez sur un déploiement autonome :
      - `spring-core-<version>.jar`
      - `spring-web-<version>.jar`
 
-   - **Pour WebLogic ou WebSphere :** supprimez les fichiers JAR suivants de la racine de l’EAR :
+   - **Pour WebLogic ou WebSphere:** Supprimez les fichiers JAR suivants de la racine de l’EAR :
      - `spring-core-<version>.jar`
      - `spring-web-<version>.jar`
 
-   - **Pour tous les serveurs d’applications :** au niveau racine du `adobe-core-<appserver>.ear`, ouvrez le fichier `adobe-dscf.jar` et modifiez le fichier `META-INF/MANIFEST.MF` pour supprimer toute référence aux fichiers JAR suivants :
+   - **Pour tous les serveurs d’applications :** Au niveau racine du `adobe-core-<appserver>.ear`, ouvrez le fichier `adobe-dscf.jar` et modifiez le fichier `META-INF/MANIFEST.MF` pour supprimer toute référence aux fichiers JAR suivants :
      - `spring-core-<version>.jar`
      - `spring-web-<version>.jar`
 
