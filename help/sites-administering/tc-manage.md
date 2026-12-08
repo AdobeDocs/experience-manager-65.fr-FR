@@ -19,10 +19,10 @@ subfeature_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 751e1826ed53df7522418e50a206f0fe622256a4
+source-git-commit: 49b72521720b6beccad9988379f154ee8074257e
 workflow-type: tm+mt
-source-wordcount: '3546'
-ht-degree: 99%
+source-wordcount: '3617'
+ht-degree: 97%
 ---
 # Gestion de projets de traduction{#managing-translation-projects}
 
@@ -188,6 +188,12 @@ Vous pouvez ajouter des pages, des ressources, des balises ou des dictionnaires 
 
 Les pages et/ou les ressources sont ajoutées à la tâche de traduction.
 
+>[!TIP]
+>
+>Cette méthode ajoute des pages/ressources et leurs enfants au projet. Pour ajouter une page sans ses pages enfants dans la hiérarchie du contenu, sélectionnez **Ressource/page (sans enfants)**.
+>
+>Cette option n’exclut pas nécessairement les ressources référencées. Lorsque vous créez une copie de langue, les ressources référencées et les fragments d’expérience peuvent toujours être inclus dans la tâche de traduction. Par conséquent, le nombre de pages et le nombre de ressources peuvent dépasser le nombre de pages que vous avez sélectionnées.
+
 ## Ajout de dictionnaires i18n à une tâche de traduction {#adding-i-n-dictionaries-to-a-translation-job}
 
 Vous pouvez ajouter des pages, des ressources, des balises ou des dictionnaires d’internationalisation (i18n) à la tâche de traduction de votre projet de traduction. Pour ajouter un dictionnaire i18n :
@@ -251,7 +257,7 @@ Lors de la création d’un projet à l’aide du volet Ressources d’une page,
 
 ![chlimage_1-258](assets/chlimage_1-258.png)
 
-## Su du statut d’une tâche de traduction {#monitoring-the-status-of-a-translation-job}
+## Surveillance du statut d’une tâche de traduction {#monitoring-the-status-of-a-translation-job}
 
 La vignette Tâche de traduction d’un projet de traduction fournit le statut d’une tâche de traduction, ainsi que le nombre de pages et les ressources de la tâche.
 
