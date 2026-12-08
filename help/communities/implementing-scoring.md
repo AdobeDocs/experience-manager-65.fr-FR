@@ -149,7 +149,7 @@ Si le nœud est de type `cq:Page` (recommandé), ajoutez les propriétés à son
 
 Les règles de score et de badge sont en vigueur uniquement pour les instances de composants qui ont activé le badge en modifiant la configuration du composant en [mode de création](/help/communities/author-communities.md).
 
-Une propriété booléenne, `allowBadges`, active/désactive l’affichage des badges pour une instance de composant. Il est configurable dans la boîte de dialogue de modification des composants [](/help/communities/author-communities.md) pour les composants de forum, QnA et de commentaire par le biais d’une case à cocher intitulée **Badges d’affichage**.
+Une propriété booléenne, `allowBadges`, active/désactive l’affichage des badges pour une instance de composant. Il est configurable dans la boîte de dialogue de modification des composants [&#128279;](/help/communities/author-communities.md) pour les composants de forum, QnA et de commentaire par le biais d’une case à cocher intitulée **Badges d’affichage**.
 
 #### Exemple : allowBadges pour l’instance du composant Forum {#example-allowbadges-for-forum-component-instance}
 

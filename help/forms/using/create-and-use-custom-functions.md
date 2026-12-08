@@ -83,7 +83,7 @@ Vous pouvez également utiliser `,` : `@function funcName <Function Name>` **ou*
 Syntaxe : `@memberof namespace`
 Associe un espace de noms à la fonction.
 
-* Paramètre ****
+* Paramètre **&#x200B;**
 Syntaxe : `@param {type} name <Parameter Description>`
 Vous pouvez également utiliser : `@argument` `{type} name <Parameter Description>` **ou** `@arg` `{type}` `name <Parameter Description>`.
 Affiche les paramètres utilisés par la fonction. Une fonction peut comporter plusieurs balises de paramètre, une balise pour chaque paramètre dans l’ordre d’occurrence.
