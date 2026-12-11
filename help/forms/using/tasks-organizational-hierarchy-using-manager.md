@@ -39,9 +39,9 @@ Dans l’espace de travail AEM Forms, les gestionnaires peuvent désormais accé
 
 **Transférer** : permet de transférer une tâche à partir d’une personne subordonnée directe vers n’importe quel utilisateur ou utilisatrice.
 
-**Demander** : permet de demander une tâche d’une personne subordonnée directe.
+**S’attribuer** : permet de s’attribuer une tâche d’une personne subordonnée directe.
 
-**Demander et ouvrir** : permet de demander une tâche d’une personne subordonnée directe et de l’ouvrir automatiquement dans la liste des tâches de la personne responsable.
+**S’attribuer et ouvrir** : permet de s’attribuer une tâche d’une personne subordonnée directe et de l’ouvrir automatiquement dans la liste des tâches de la personne responsable.
 
 **Rejeter** : permet de rejeter une tâche transférée vers une personne subordonnée directe par un autre utilisateur ou utilisatrice. Cette option est disponible pour les tâches transférées vers un rapport direct par d’autres utilisateurs.
 

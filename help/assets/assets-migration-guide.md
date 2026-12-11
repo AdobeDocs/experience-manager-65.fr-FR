@@ -1,6 +1,6 @@
 ---
 title: Migration des ressources en bloc
-description: Décrit comment importer des ressources dans des [!DNL Adobe Experience Manager], comment appliquer des métadonnées, générer des rendus et les activer en tant qu’instances de publication.
+description: Décrit comment importer des ressources dans [!DNL Adobe Experience Manager], appliquer des métadonnées, générer des rendus et les activer en tant qu’instances de publication.
 contentOwner: AG
 role: Developer, Admin
 feature: Migration,Renditions,Asset Management

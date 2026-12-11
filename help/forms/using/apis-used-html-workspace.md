@@ -153,7 +153,7 @@ L’espace de travail AEM Forms utilise les API suivantes.
    <td>réseau</td>
    <td>ProcessManagementTaskService</td>
    <td>réseau</td>
-   <td>Elle partage une tâche avec un autre utilisateur ou une autre utilisatrice. Un autre utilisateur ou une autre utilisatrice peut demander la tâche et devient propriétaire de celle-ci.</td>
+   <td>Elle partage une tâche avec un autre utilisateur ou une autre utilisatrice. Un autre utilisateur ou une autre utilisatrice peut s’attribuer la tâche et devient propriétaire de celle-ci.</td>
   </tr>
   <tr>
    <td>forward</td>
@@ -168,10 +168,10 @@ L’espace de travail AEM Forms utilise les API suivantes.
    <td>Elle consulte une tâche avec un autre utilisateur ou une autre utilisatrice.</td>
   </tr>
   <tr>
-   <td>claim</td>
+   <td>s’attribuer</td>
    <td>ProcessManagementTaskService</td>
-   <td>claim</td>
-   <td>Elle demande une tâche disponible dans la file d’attente partagée.</td>
+   <td>s’attribuer</td>
+   <td>Elle s’attribue une tâche disponible dans la file d’attente partagée.</td>
   </tr>
   <tr>
    <td>unlock</td>

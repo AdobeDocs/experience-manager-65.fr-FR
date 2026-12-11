@@ -56,7 +56,7 @@ En résumé, la boîte de réception vous permet de créer une nouvelle applicat
 
 Lorsqu’une workflow de Forms se déclenche et que vous êtes une personne désignée ou que vous faites partie du groupe de personnes désignées, une tâche apparaît dans votre boîte de réception. Vous pouvez afficher les détails de la tâche et effectuer les actions demandées à partir de la boîte de réception.
 
-### Demande ou délégation de tâches {#claim-or-delegate-tasks}
+### Attribution ou délégation de tâches {#claim-or-delegate-tasks}
 
 Les tâches affectées à un groupe apparaissent dans la boîte de réception de toutes les personnes membres du groupe. Toute personne membre du groupe peut s’attribuer cette tâche ou la déléguer à une autre personne membre du groupe. Pour ce faire :
 
@@ -70,9 +70,9 @@ Les tâches affectées à un groupe apparaissent dans la boîte de réception de
 
    ![déléguer](assets/delegate.png)
 
-   * Pour revendiquer la tâche, sélectionnez **[!UICONTROL Ouvrir]**. La boîte de dialogue Auto-affecter s’affiche. Sélectionnez **[!UICONTROL Continuer]** pour revendiquer la tâche. La tâche demandée apparaît dans votre boîte de réception, avec vous en tant que personne désignée.
+   * Pour s’attribuer la tâche, sélectionnez **[!UICONTROL Ouvrir]**. La boîte de dialogue Auto-affecter s’affiche. Sélectionnez **[!UICONTROL Continuer]** pour vous attribuer la tâche. La tâche demandée apparaît dans votre boîte de réception, avec vous en tant que personne désignée.
 
-   ![claim](assets/claim.png)
+   ![s’attribuer](assets/claim.png)
 
 ### Affichage des détails et actions sur les tâches {#view-details-and-perform-actions-on-tasks}
 
@@ -83,7 +83,7 @@ Lorsque vous ouvrez une tâche, vous pouvez afficher les détails de celle-ci et
 
    >[!NOTE]
    >
-   >Si une tâche est affectée à un groupe, vous devez d’abord la demander pour pouvoir l’ouvrir dans la vue détaillée.
+   >Si une tâche est attribuée à un groupe, vous devez d’abord vous l’attribuer pour pouvoir l’ouvrir dans la vue détaillée.
 
 ![détails de la tâche](assets/task-details.png)
 

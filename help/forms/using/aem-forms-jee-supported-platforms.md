@@ -335,7 +335,7 @@ Adobe Experience Manager Forms nécessite l’exécution d’une machine virt
 
 >[!NOTE]
 >
->- À partir du pack de services 6.5.25.0 d’AEM Forms, JBoss® Enterprise Application Platform (EAP) 7.4.23 est pris en charge. Vous pouvez télécharger JBoss® EAP 7.4.23 à partir du Portail de distribution logicielle en utilisant ce [lien](https://experience.adobe.com/#/downloads/content/software-distribution/en/aem.html?package=/content/software-distribution/en/details.html/content/dam/aem/public/adobe/packages/cq650/featurepack/jboss-eap-7.4.23-1.0.16.zip).
+>- À partir du Service Pack AEM Forms 6.5.25.0, JBoss® Enterprise Application Platform (EAP) 7.4.23 est pris en charge. Vous pouvez télécharger JBoss® EAP 7.4.23 à partir du Portail de distribution logicielle via ce [lien](https://experience.adobe.com/#/downloads/content/software-distribution/en/aem.html?package=/content/software-distribution/en/details.html/content/dam/aem/public/adobe/packages/cq650/featurepack/jboss-eap-7.4.23-1.0.16.zip).
 >- Les clusters IBM® WebSphere® ne sont pris en charge que dans les éditions Network Deployment.
 
 ### Systèmes d’exploitation de serveur {#server-operating-systems}
@@ -401,7 +401,7 @@ Adobe Experience Manager Forms nécessite l’exécution d’une machine virt
 > - libXau.x86_64 (1.0.8-2.1.el7)
 > - glibc-locale.x86_64 (2.17 ou version ultérieure)
 > - OpenSSL 3 (requis à l’emplacement par défaut sur le système d’exploitation).
-> - Sous Red Hat® Enterprise Linux® 9, la version 32 bits d’OpenOffice nécessite `libcrypt.so.1`, qui n’est pas installé par défaut. S’il est manquant, OpenOffice ne démarre pas avec le `soffice.bin: error while loading shared libraries: libcrypt.so.1: cannot open shared object file: No such file or directory` d’erreur et les conversions OpenOffice en PDF échouent. Installez le package `libxcrypt-compat` (32 bits) pour fournir la bibliothèque : `sudo dnf install -y libxcrypt-compat.i686`.
+> - Sous Red Hat® Enterprise Linux® 9, la version 32 bits d’OpenOffice nécessite `libcrypt.so.1`, qui n’est pas installé par défaut. S’il est manquant, OpenOffice ne parvient pas à démarrer avec l’erreur `soffice.bin: error while loading shared libraries: libcrypt.so.1: cannot open shared object file: No such file or directory` et les conversions OpenOffice en PDF échouent. Installez le package `libxcrypt-compat` (32 bits) pour fournir la bibliothèque : `sudo dnf install -y libxcrypt-compat.i686`.
 
 Pour l’installation d’OpenSSL 3 : les bibliothèques libcrypto.so.3 et libssl.so.3 doivent être disponibles dans le chemin d’accès par défaut à la bibliothèque, représenté par la variable d’environnement LD_LIBRARY_PATH. Si elles sont installées dans un emplacement non standard, assurez-vous que ce chemin est ajouté à LD_LIBRARY_PATH avant de démarrer le serveur.
 
@@ -507,7 +507,7 @@ Tenez également compte des points suivants lors de votre choix de logiciels pou
   <td>5.5.2</td>
  </tr>
  <tr>
-  <td>Client ® Content Manager</td>
+  <td>Client IBM® Content Manager</td>
   <td>8,7</td>
  </tr>
   <td>Microsoft® Sharepoint </td>
@@ -537,12 +537,12 @@ L’application AEM Forms prend désormais en charge Apache Cordova. Voici les v
    <th><p><strong>Formats pris en charge pour la conversion en PDF</strong></p> </th>
   </tr>
   <tr>
-   <td><a href="https://helpx.adobe.com/fr/acrobat/release-note/release-notes-acrobat-reader.html"></a> (Suivi continu, dernière version)</td>
+   <td><a href="https://helpx.adobe.com/fr/acrobat/release-note/release-notes-acrobat-reader.html">Acrobat Pro DC</a> (Suivi continu, dernière version)</td>
    <td>XPS, formats d’image (BMP, GIF, JPEG, JPG, TIF, TIFF, PNG, JPF, JPX, JP2, J2K, J2C, JPC), HTML et HTM</td>
   </tr>
 
 <tr>
-   <td>Licences ® Office 2024 Professional Plus, de vente au détail et en volume</td>
+   <td>Licences Microsoft® Office 2024 Professional Plus, de vente au détail et en volume</td>
    <td>DOC, DOCX, XLS, XLSX, PPT, PPTX, RTF et TXT</td>
   </tr>
   <tr>
@@ -559,14 +559,14 @@ L’application AEM Forms prend désormais en charge Apache Cordova. Voici les v
 >[!NOTE]
 >
 >- PDF Generator ne prend en charge que les versions allemande, anglaise, française et japonaise des systèmes d’exploitation et des applications pris en charge.
->- PDF Generator nécessite une version Windows 32 bits prise en charge d’Adobe Acrobat Pro DC (Suivi continu, dernière version) pour les conversions natives pilotées par Acrobat et Microsoft® Office Professional Plus 32 bits pour les conversions Office, sous Microsoft® Windows. Activez Acrobat par le biais d’une licence à fonctionnalités limitées (FRL) ou de votre processus de déploiement d’entreprise Adobe. Consultez la section [Installation d’Adobe Acrobat Pro DC](install-configure-document-services.md#install-adobe-acrobat-pro-dc) dans l’article d’installation des services de document.
+>- PDF Generator nécessite une version Windows 32 bits prise en charge d’Adobe Acrobat Pro DC (Suivi continu, dernière version) pour les conversions natives pilotées par Acrobat et Microsoft® Office Professional Plus 32 bits pour les conversions Office, sous Microsoft® Windows. Activez Acrobat par le biais d’une licence à fonctionnalités limitées (FRL) ou de votre processus de déploiement d’entreprise Adobe. Consultez [Installer Adobe Acrobat Pro DC](install-configure-document-services.md#install-adobe-acrobat-pro-dc) dans l’article d’installation des services de document.
 >- L’installation de Microsoft® Office Professional Plus peut utiliser des licences en volume Retail ou MAK/KMS/AD.
->- Si une installation ® Office est désactivée ou n&#39;obtient pas de licence pour une raison quelconque, par exemple une installation sous licence en volume qui ne peut pas localiser un hôte KMS au cours d&#39;une période spécifiée, les conversions peuvent échouer jusqu&#39;à ce que l&#39;installation soit à nouveau sous licence et réactivée.
+>- Si une installation Microsoft® Office est désactivée ou n&#39;obtient pas de licence pour une raison quelconque, par exemple une installation sous licence en volume qui ne peut pas localiser un hôte KMS au cours d&#39;une période spécifiée, les conversions peuvent échouer jusqu&#39;à ce que l&#39;installation soit à nouveau sous licence et réactivée.
 >- PDF Generator ne prend pas en charge Microsoft® Office 365.
 >- Les conversions PDF Generator pour OpenOffice sont prises en charge sous Windows et Linux®.
 >- Les fonctionnalités OCR PDF, Optimize PDF et Export PDF sont uniquement prises en charge sous Windows.
 >- PDF Generator ne prend pas en charge Microsoft® Windows 11.
->- La prise en charge de ® Office 2021 Professional Plus est obsolète.
+>- La prise en charge de Microsoft® Office 2021 Professional Plus est obsolète.
 
 <!--
 Removed lines: >- PDF Generator fails to convert files using Microsoft&reg; Visio 2019. You can continue to use Microsoft&reg; Visio 2016 to convert .VSD and .VSDX files.
@@ -638,7 +638,7 @@ Pour des conditions requises supplémentaires, voir :
  </tr>
  <tr>
   <td>Adobe Acrobat Pro DC (Suivi continu, dernière version)</td>
-  <td>Dernière version, comme décrit dans les notes de mise à jour <a href="https://helpx.adobe.com/fr/acrobat/release-note/release-notes-acrobat-reader.html">Acrobat et Reader</a><br /> </td>
+  <td>Dernière version, comme décrit dans les <a href="https://helpx.adobe.com/fr/acrobat/release-note/release-notes-acrobat-reader.html">notes de mise à jour d’Acrobat et de Reader</a><br /> </td>
  </tr>
  </tbody>
 </table>
@@ -648,7 +648,7 @@ Pour des conditions requises supplémentaires, voir :
 >
 >Adobe Acrobat 2020 (suivi classique) n’est pas pris en charge avec AEM Forms. Utilisez plutôt Adobe Acrobat Pro DC (Suivi continu, dernière version).
 >
->La famille de produits Acrobat DC présente deux suivis pour Acrobat et Reader qui sont des produits différents : « Classique » et « Continu ». Pour plus d’informations et une comparaison des deux suivis, voir [https://www.adobe.com/fr/devnet-docs/acrobatetk/tools/AdminGuide/whatsnewdc.html](https://www.adobe.com/fr/devnet-docs/acrobatetk/tools/AdminGuide/whatsnewdc.html).
+>La famille de produits Acrobat DC présente deux suivis pour Acrobat et Reader qui sont des produits différents : « Classique » et « Continu ». Pour plus d’informations et une comparaison des deux suivis, voir [https://www.adobe.com/devnet-docs/acrobatetk/tools/AdminGuide/whatsnewdc.html](https://www.adobe.com/devnet-docs/acrobatetk/tools/AdminGuide/whatsnewdc.html).
 
 ## Clients pris en charge pour AEM Forms on JEE {#supported-clients-for-aem-forms-on-jee}
 
@@ -691,7 +691,7 @@ Pour des conditions requises supplémentaires, voir :
 ### Concepteur {#designer}
 
 
-- ® Windows® 2016 Server, Microsoft® Windows® 2019 Server, Microsoft® Windows® 10® 11 ou Microsoft® Windows Terminal Server 2025
+- Microsoft® Windows® 2016 Server, Microsoft® Windows® 2019 Server, Microsoft® Windows® 10® 11 ou Microsoft® Windows Terminal Server 2025
 - Processeur d’1 GHz ou plus avec prise en charge de PAE, NX et SSE2.
 - Systèmes d’exploitation 32 bits : 1 Go de RAM ; systèmes d’exploitation 64 bits : 2 Go de RAM.
 - Droits d’administration pour l’installation de Designer
@@ -809,7 +809,7 @@ AEM Forms on JEE prend en charge les mises à jour, les correctifs et les packs
 ## Politique de prise en charge des correctifs de fournisseurs tiers {#third-party-patch-support-policy}
 
 
-La configuration requise pour l’installation de logiciels tiers pour AEM Forms on JEE est disponible dans la section « Configuration requise » de la documentation des produits concernés. Accédez à toute la documentation depuis [https://adobe.com/go/learn_aemforms_documentation_65_fr](https://adobe.com/go/learn_aemforms_documentation_65_fr).
+La configuration requise pour l’installation de logiciels tiers pour AEM Forms on JEE est disponible dans la section « Configuration requise » de la documentation des produits concernés. Accédez à toute la documentation depuis [https://adobe.com/go/learn_aemforms_documentation_65](https://adobe.com/go/learn_aemforms_documentation_65_fr).
 
 
 Les plateformes de référence de fournisseurs tiers d’AEM Forms on JEE indiquent le niveau de correctif de l’infrastructure de fournisseur tiers en cours au moment du développement et de la publication d’AEM Forms on JEE, et forment le niveau minimum de correctif/pack de services de l’infrastructure prise en charge par cette version d’AEM Forms on JEE.
@@ -829,7 +829,7 @@ Adobe se réserve le droit de modifier à tout moment les plateformes de fournis
 
 Vous trouverez plus d’informations sur les correctifs de fournisseurs tiers en recherchant sur le site de support aux entreprises d’Adobe les articles de la base de connaissances relatifs à votre produit.
 
-Pour toute question relative aux formats ou aux versions de plateforme pris en charge, contactez l’assistance technique d’[&#128279;](https://business.adobe.com/in/support/main.html)
+Pour toute question relative aux formats ou aux versions de plateforme pris en charge, contactez [l’assistance AEM Forms](https://business.adobe.com/in/support/main.html)
 
 <!--
 
@@ -840,7 +840,7 @@ The following platforms are marked as deprecated with AEM Forms 6.5.18.0 release
 The following platforms are marked as deprecated with AEM Forms 6.5.13.0 release on June 2, 2022:
 - Microsoft&reg; SharePoint 2016
 The following platforms are marked as deprecated with AEM Forms 6.5.10.0 release on September 7, 2021:
-- Adobe Acrobat 2017 - [Core support for Adobe Acrobat 2017 ends on June 6, 2022](https://helpx.adobe.com/fr/support/programs/eol-matrix.html).
+- Adobe Acrobat 2017 - [Core support for Adobe Acrobat 2017 ends on June 6, 2022](https://helpx.adobe.com/support/programs/eol-matrix.html).
 - Red Hat&reg; Enterprise Linux&reg; 7 (Kernel 3.x) (64-bit)
 - Microsoft&reg; Windows Server 2016 (64-bit)
 - Microsoft&reg; Office 2016
@@ -911,7 +911,7 @@ The following platforms are marked as deprecated with AEM Forms 6.5.10.0 release
  - **Added support**: [!DNL Adobe Experience Manager Forms] on JEE has added support for the following platform:
     - Oracle Java&trade; SE 11 (64 bit) SDK for application server JBoss&reg; EAP 7.4.
  - **Deprecated support**: [!DNL Adobe Experience Manager Forms] on JEE has deprecated the following platforms:
-   - Adobe Acrobat 2017 - [Core support for Adobe Acrobat 2017 ends on June 6, 2022](https://helpx.adobe.com/fr/support/programs/eol-matrix.html).
+   - Adobe Acrobat 2017 - [Core support for Adobe Acrobat 2017 ends on June 6, 2022](https://helpx.adobe.com/support/programs/eol-matrix.html).
    - Red Hat&reg; Enterprise Linux&reg; 7 (Kernel 3.x) (64-bit)
    - Microsoft&reg; Windows Server 2016 (64-bit)
    - Microsoft&reg; Office 2016
@@ -933,15 +933,15 @@ The following platforms are marked as deprecated with AEM Forms 6.5.10.0 release
 | Ajout de la prise en charge | Suppression de la prise en charge | Abandon de la prise en charge |
 | -------------- | --------------- | ------------------- |
 | JBoss® Enterprise Application Platform (EAP) 7.4.23 | JBoss® Enterprise Application Platform (EAP) 7.4.10 | |
-| IBM®Content Manager Client 8.7 | ® Content Manager Client 8.5 | |
-| ® Windows Terminal Server 2025 | | |
+| IBM®Content Manager Client 8.7 | IBM® Content Manager Client 8.5 | |
+| Microsoft® Windows Terminal Server 2025 | | |
 
 
 ### Version 6.5.24.0 (26 Novembre 2025)
 
 | Ajout de la prise en charge | Suppression de la prise en charge | Abandon de la prise en charge |
 | -------------- | --------------- | ------------------- |
-| ® Office 2024 | | Microsoft® Office 2021 |
+| Microsoft® Office 2024 | | Microsoft® Office 2021 |
 | Adobe Acrobat Pro DC (Suivi continu, dernière version) pour PDF Generator et les services de document associés | Adobe Acrobat 2020 (Suivi classique) | JBoss® Enterprise Application Platform (EAP) 7.4.10 |
 
 ### Version 6.5.23.0 (6 juin 2025)
@@ -953,7 +953,7 @@ The following platforms are marked as deprecated with AEM Forms 6.5.10.0 release
 | Microsoft® SQL Server 2022 | Centos 7 | Microsoft® SQL Server 2019 |
 | Pilote Microsoft® SQL Server JDBC 12.10.0 | Red Hat® Enterprise Linux® 7 (Kernel 4.x) (64 bits) | Pilote Microsoft® SQL Server JDBC 8.2 |
 | Red Hat® Enterprise Linux® 9 (noyau 5.x) (64 bits) | | Red Hat® Enterprise Linux® 8 (Kernel 4.x) (64 bits) |
-| Adobe Acrobat 2020 (Suivi classique) pour PDF Generator et les services de document associés | | ® Office 2019 |
+| Adobe Acrobat 2020 (Suivi classique) pour PDF Generator et les services de document associés | | Microsoft® Office 2019 |
 
 ### Version 6.5.22.0 (29 Novembre 2024)
 
@@ -966,9 +966,9 @@ The following platforms are marked as deprecated with AEM Forms 6.5.10.0 release
 
 | Ajout de la prise en charge | Suppression de la prise en charge | Abandon de la prise en charge |
 | -------------- | --------------- | ------------------- |
-| Microsoft® Office 2021 | ® Office Visio 2019 |  |
-|  | ® Publisher 2019 |  |
-|  | Projet ® 2019 |  |
+| Microsoft® Office 2021 | Microsoft® Office Visio 2019 |  |
+|  | Microsoft® Publisher 2019 |  |
+|  | Projet Microsoft® 2019 |  |
 
 ### Version 6.5.19.1 (15 Décembre 2023)
 
@@ -985,20 +985,20 @@ The following platforms are marked as deprecated with AEM Forms 6.5.10.0 release
 | Ajout de la prise en charge | Suppression de la prise en charge | Abandon de la prise en charge |
 | -------------- | --------------- | ------------------- |
 | MongoDB Enterprise 4.4 | Windows Server 2016 (64 bits) | Microsoft® Windows Server 2019 (64 bits) |
-| Oracle WebLogic Server 14c | MongoDB Enterprise 4.0 | ® Active Directory 2016 |
+| Oracle WebLogic Server 14c | MongoDB Enterprise 4.0 | Microsoft® Active Directory 2016 |
 | My SQL JDBC connector 8 | Oracle Database 12c Release 2 (12.2.0.1.0) |  |
 | Active Directory 2022 | MySQL 5.7.35 |  |
 | Microsoft® Windows Server 2022 (64 bits) | Microsoft® SQL Server 2016 |  |
 |  | JBoss® EAP 7.1.4 |  |
 |  | My SQL JDBC connector 5.1.44 |  |
-|  | 6.2.1.0 du pilote JDBC Microsoft® SQL Server |  |
-|  | 6.2.2.0 du pilote JDBC Microsoft® SQL Server |  |
-|  | Pilote JDBC 8.x ® pour SQL Server |  |
-|  | ® Sharepoint 2016 |  |
-|  | ® Office 2016 |  |
-|  | ® Office Visio 2016 |  |
-|  | ® Publisher 2016 |  |
-|  | Projet ® 2016 |  |
+|  | Pilote JDBC Microsoft® SQL Server 6.2.1.0 |  |
+|  | Pilote JDBC Microsoft® SQL Server 6.2.2.0 |  |
+|  | Pilote JDBC 8.x Microsoft® pour SQL Server |  |
+|  | Microsoft® Sharepoint 2016 |  |
+|  | Microsoft® Office 2016 |  |
+|  | Microsoft® Office Visio 2016 |  |
+|  | Microsoft® Publisher 2016 |  |
+|  | Projet Microsoft® 2016 |  |
 |  | OpenOffice 4.1.2 |  |
 |  | Acrobat 2017 (Suivi classique) version 17.011.30078 ou ultérieure |  |
 
@@ -1018,11 +1018,11 @@ The following platforms are marked as deprecated with AEM Forms 6.5.10.0 release
 |  | Oracle Database 12c Release 1 | MongoDB Enterprise 4.2 |
 |  | Base de données Oracle 18c | IBM® DB2® 11.1 |
 |  | Oracle Unified Directory (OUD) 11g Version 2 | Oracle Database 12c Release 2 |
-|  | ® Lotus Domino 9.0 | MySQL 5.7.35 |
-|  | ® FileNet 5.2 | 6.2.1.0 du pilote JDBC Microsoft® SQL Server |
+|  | IBM® Lotus Domino 9.0 | MySQL 5.7.35 |
+|  | IBM® FileNet 5.2 | Pilote JDBC Microsoft® SQL Server 6.2.1.0 |
 |  | Adobe Flash Player | JBoss® Enterprise Application Platform (EAP) 7.1.4 |
-|  | | Pack de correctifs 2 d’® Content Manager Server 8.5 |
-|  | | ® Content Manager Client 8.5 |
+|  | | Pack de correctifs 2 d’IBM® Content Manager Server 8.5 |
+|  | | IBM® Content Manager Client 8.5 |
 |  | | Microsoft® SQL Server 2016 |
 |  | | Microsoft® Windows Server 2016 |
 
@@ -1033,8 +1033,8 @@ The following platforms are marked as deprecated with AEM Forms 6.5.10.0 release
 | -------------- | --------------- | ------------------- |
 | SDK Oracle Java™ SE 11 (64 bits) pour le serveur d’applications JBoss® EAP 7.4. | | Adobe Acrobat 2017 |
 |  | | Red Hat® Enterprise Linux® 7 (Kernel 3.x) (64 bits) |
-|  | | ® Windows Server 2016 (64 bits) |
-|  | | ® Office 2016 |
+|  | | Microsoft® Windows Server 2016 (64 bits) |
+|  | | Microsoft® Office 2016 |
 |  | | OpenOffice 4.1.2 |
 
 >[!NOTE]

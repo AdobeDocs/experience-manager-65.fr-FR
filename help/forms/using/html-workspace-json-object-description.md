@@ -213,7 +213,7 @@ Les objets JSON utilisés dans l’espace de travail AEM Forms sont décrits ci
   <tr>
    <td>priority<br /> </td>
    <td>F</td>
-   <td>Contient la priorité de la tâche.<br /> 1 = Priorité la plus élevée <br /> 2 = Priorité élevée <br /> 3 = Priorité normale <br /> 4 = Priorité faible <br /> 5 = Priorité la plus faible<br /> </td>
+   <td>Contient la priorité de la tâche.<br /> 1 = Priorité la plus élevée<br /> 2 = Priorité élevée<br /> 3 = Priorité normale<br /> 4 = Priorité faible<br /> 5 = Priorité la plus faible<br /> </td>
   </tr>
   <tr>
    <td>processInstanceId</td>
@@ -258,7 +258,7 @@ Les objets JSON utilisés dans l’espace de travail AEM Forms sont décrits ci
   <tr>
    <td>status<br /> </td>
    <td>F</td>
-   <td>1 = Créé (la tâche est créée à partir du point de départ)<br /> 2 = Créé et enregistré (la tâche est créée à partir du point de départ et enregistrée.)<br /> 3 = Affecté (la tâche est affectée à l’utilisateur une fois le processus démarré.)<br /> 4 = Affecté et enregistré (la tâche est affectée et enregistrée) <br /> 100 = Terminé (la tâche est terminée.)<br /> 101 = Échéance (la tâche a atteint l’échéance)<br /> 102 = Interrompu<br /> </td>
+   <td>1 = Créé (la tâche est créée à partir du point de départ.)<br /> 2 = Créé et enregistré (la tâche est créée à partir du point de départ et enregistrée.)<br /> 3 = Affecté (la tâche est affectée à l'utilisateur une fois le processus démarré.)<br /> 4 = Affecté et enregistré (la tâche est affectée et enregistrée.)<br /> 100 = Terminé (la tâche est terminée.)<br /> 101 = Échéance (la tâche a atteint l'échéance.)<br /> 102 = Interrompu<br /> </td>
   </tr>
   <tr>
    <td>stepName<br /> </td>
@@ -432,7 +432,7 @@ Les objets JSON utilisés dans l’espace de travail AEM Forms sont décrits ci
   <tr>
    <td>type</td>
    <td>F</td>
-   <td>Contient le type de la file d’attente.<br /> 0 - File d’attente de l’utilisateur.<br /> 1. File d’attente partagée.<br /> 2. File d’attente du groupe.<br type="_moz" /> </td>
+   <td>Contient le type de la file d'attente.<br /> 0 - File d’attente des utilisateurs.<br /> 1. File d'attente partagée.<br /> 2. File d'attente du groupe.<br type="_moz" /> </td>
   </tr>
   <tr>
    <td>query</td>
@@ -626,7 +626,7 @@ Les objets JSON utilisés dans l’espace de travail AEM Forms sont décrits ci
   <tr>
    <td>assignmentType<br type="_moz" /> </td>
    <td>F</td>
-   <td>0 = Affectation initiale <br /> 1 = Transfert (la tâche a été transférée au propriétaire actuel de la tâche.)<br /> 2 = Renvoyé (la tâche a été renvoyée au propriétaire actuel de la tâche par le propriétaire précédent de la tâche.)<br /> 3 = Demandé (la tâche a été demandée par le propriétaire actuel de la tâche.)<br /> 4 = Escalade (la tâche a été affectée au propriétaire actuel de la tâche après l’escalade)<br /> 5 = Administrateur affecté (la tâche a été affectée par l'administrateur au propriétaire actuel de la tâche.)<br /> 6 = Consulté ( la tâche a été consultée par son propriétaire actuel.)<br type="_moz" /> </td>
+   <td>0 = Affectation initiale<br /> 1 = Transférer (la tâche a été transférée au propriétaire actuel de la tâche.)<br /> 2 = Renvoyé (la tâche a été renvoyée au propriétaire actuel de la tâche par le propriétaire précédent de la tâche.)<br /> 3 = Demandé (la tâche a été demandée par le propriétaire actuel de la tâche.)<br /> 4 = Escalade (la tâche a été affectée au propriétaire actuel de la tâche après l'escalade.)<br /> 5 = Administrateur affecté (la tâche a été affectée par l'administrateur au propriétaire actuel de la tâche.)<br /> 6 = Consulté ( la tâche a été consultée avec le propriétaire actuel de la tâche.)<br type="_moz" /> </td>
   </tr>
   <tr>
    <td>assignmentUpdateTime<br type="_moz" /> </td>

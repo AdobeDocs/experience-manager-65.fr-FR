@@ -40,8 +40,8 @@ Lorsque vous affichez vos listes de tâches, vous pouvez visualiser les tâches 
 L’espace de travail AEM Forms comporte les trois types de listes de tâches suivants :
 
 * Listes individuelles, qui contiennent des tâches qui vous sont directement affectées.
-* Listes de groupe, qui contiennent des tâches affectées à un groupe. Tout membre du groupe peut ouvrir et exécuter les tâches. Pour ouvrir une tâche, une personne membre d’un groupe doit d’abord demander la tâche.
-* Listes partagées, qui contiennent des tâches affectées à un utilisateur ayant partagé sa liste de tâches avec vous et probablement avec d’autres utilisateurs. Toute personne partageant une liste peut demander, ouvrir et exécuter des tâches.
+* Listes de groupe, qui contiennent des tâches affectées à un groupe. Tout membre du groupe peut ouvrir et exécuter les tâches. Pour ouvrir une tâche, une personne membre d’un groupe doit d’abord s’attribuer la tâche.
+* Listes partagées, qui contiennent des tâches affectées à un utilisateur ayant partagé sa liste de tâches avec vous et probablement avec d’autres utilisateurs. Toute personne partageant une liste peut s’attribuer, ouvrir et exécuter des tâches.
 
 Vous pouvez effectuer certaines actions sans ouvrir la tâche, en cliquant sur les icônes qui s’affichent lorsque vous placez le pointeur de la souris sur une tâche.
 
@@ -75,7 +75,7 @@ Voici d’autres outils qui peuvent être disponibles avec les tâches ci-dessus
 
 ## Ouverture de tâches {#opening-tasks}
 
-Vous pouvez ouvrir et verrouiller des tâches à partir de votre liste de tâches ou demander et ouvrir des tâches à partir de la liste de tâches d’un groupe ou partagée. Lorsque vous ouvrez une tâche, elle s’affiche sur le panneau principal. Les autres tâches s’affichent dans la liste en regard de la liste des tâches.
+Vous pouvez ouvrir et verrouiller des tâches à partir de votre liste de tâches ou vous attribuer et ouvrir des tâches à partir de la liste de tâches d’un groupe ou partagée. Lorsque vous ouvrez une tâche, elle s’affiche sur le panneau principal. Les autres tâches s’affichent dans la liste en regard de la liste des tâches.
 
 S’il existe une URL Résumé de la tâche, la vue Résumé de la tâche s’ouvre par défaut, au lieu du formulaire associé à une tâche. Même lorsqu’une personne active l’option Ouvrir le formulaire en mode agrandi dans Affecter une tâche, le formulaire ne s’ouvre pas en mode agrandi.
 
@@ -105,15 +105,15 @@ Lorsque vous ouvrez une tâche à partir de votre liste de tâches, si votre lis
 
 1. Ouvrez la tâche en cliquant dessus.
 
-### Ouvrir et demander une tâche à partir d’une liste de groupe ou partagée {#open-and-claim-a-task-from-a-shared-or-group-list}
+### Ouvrir et s’attribuer une tâche à partir d’une liste de groupe ou partagée {#open-and-claim-a-task-from-a-shared-or-group-list}
 
-Lorsque vous ouvrez et demandez une tâche à partir de la liste d’un groupe ou partagée, la tâche est déplacée de la liste du groupe ou de la liste partagée vers votre liste de tâches individuelle. Les autres personnes ayant accès à la liste ne sont pas autorisées à travailler sur la tâche.
+Lorsque vous ouvrez et vous attribuez une tâche à partir de la liste d’un groupe ou partagée, la tâche est déplacée de la liste du groupe ou de la liste partagée vers votre liste de tâches individuelle. Les autres personnes ayant accès à la liste ne sont pas autorisées à travailler sur la tâche.
 
 1. Sur la page des tâches, dans le volet de gauche, sélectionnez la liste des tâches d’un groupe ou partagée. Toutes les tâches sont affichées dans le panneau central.
 1. Exécutez l’une des étapes suivantes :
 
-   * Pour demander une tâche, sans l’ouvrir, à partir de la liste de tâches d’un groupe ou partagée, cliquez sur **Demander** en plaçant le pointeur de la souris sur la tâche. Lorsque la tâche est ouverte, le bouton Demander est disponible également dans la barre d’actions située sous le volet des tâches. Lors de la demande, une tâche est déplacée de la liste de tâches du groupe ou partagée vers votre liste.
-   * Pour demander et ouvrir une tâche à partir de la liste de tâches d’un groupe ou partagée, cliquez sur **Demander et ouvrir**.
+   * Pour vous attribuer une tâche, sans l’ouvrir, à partir de la liste de tâches d’un groupe ou partagée, cliquez sur **S’attribuer** en plaçant le pointeur de la souris sur la tâche. Lorsque la tâche est ouverte, le bouton S’attribuer est disponible également dans la barre d’actions située sous le volet des tâches. Lors de la demande d’attribution, une tâche est déplacée de la liste de tâches du groupe ou partagée vers votre liste.
+   * Pour vous attribuer et ouvrir une tâche à partir de la liste de tâches d’un groupe ou partagée, cliquez sur **S’attribuer et ouvrir**.
 
 ## Utiliser les tâches {#working-with-tasks}
 
@@ -135,7 +135,7 @@ Lorsque vous travaillez sur une tâche, les outils disponibles et les actions po
 
 ### Transférer, partager ou consulter une tâche {#forward-share-or-consult-on-a-task}
 
-Vous pouvez transférer une tâche accompagnée de notes ou de pièces jointes à un autre utilisateur, partager la tâche avec un autre utilisateur, ou consulter un autre utilisateur à propos de la tâche. Si vous modifiez les données de formulaire associées à une tâche, enregistrez le formulaire en tant que brouillon avant de transférer la tâche, de la partager ou de la consulter. Dans le cas contraire, la tâche sera envoyée sans le formulaire mis à jour. Après avoir transféré la tâche ou l’avoir partagée, l’utilisateur qui reçoit la tâche peut la demander et l’exécuter ou vous la renvoyer. Si vous consultez une tâche, la personne ne peut que vous renvoyer la tâche.
+Vous pouvez transférer une tâche accompagnée de notes ou de pièces jointes à un autre utilisateur, partager la tâche avec un autre utilisateur, ou consulter un autre utilisateur à propos de la tâche. Si vous modifiez les données de formulaire associées à une tâche, enregistrez le formulaire en tant que brouillon avant de transférer la tâche, de la partager ou de la consulter. Dans le cas contraire, la tâche sera envoyée sans le formulaire mis à jour. Après avoir transféré la tâche ou l’avoir partagée, l’utilisateur qui reçoit la tâche peut se l’attribuer et l’exécuter ou vous la renvoyer. Si vous consultez une tâche, la personne ne peut que vous renvoyer la tâche.
 
 1. Si vous modifiez un formulaire associé à une tâche que vous souhaitez conserver, cliquez sur **Enregistrer**. L’option Enregistrer est disponible dans la barre d’action située dans la partie inférieure de chaque onglet. Dans le cas contraire, la tâche sera envoyée sans le formulaire mis à jour.
 
@@ -342,11 +342,11 @@ Une liste de tâches partagée s’affiche lorsqu’un autre utilisateur partage
 >
 >Vous pouvez également spécifier des paramètres d’absence du bureau pour que les tâches soient transférées à d’autres utilisateurs ou utilisatrices pendant vos congés.
 
-Pour travailler sur une tâche de la liste de tâches d’un groupe ou partagée, demandez d’abord la tâche. Vous devenez alors propriétaire de la tâche jusqu’à ce que vous l’ayez terminée ou transférée à un autre utilisateur ou à une autre utilisatrice.
+Pour travailler sur une tâche de la liste de tâches d’un groupe ou partagée, attribuez-vous d’abord la tâche. Vous devenez alors propriétaire de la tâche jusqu’à ce que vous l’ayez terminée ou transférée à un autre utilisateur ou à une autre utilisatrice.
 
 ### Partage des files d’attente {#sharing-queues}
 
-Vous pouvez partager votre liste de tâches avec un autre utilisateur, qui peut alors afficher les nouvelles tâches de votre liste de tâches et agir sur celles-ci pour vous. Si votre liste de tâches comporte des tâches avant son partage, l’autre utilisateur ne peut pas les afficher. L’utilisateur ou l’utilisatrice peut afficher et demander uniquement les tâches arrivées dans votre liste de tâches après avoir obtenu l’autorisation d’accès de votre part.
+Vous pouvez partager votre liste de tâches avec un autre utilisateur, qui peut alors afficher les nouvelles tâches de votre liste de tâches et agir sur celles-ci pour vous. Si votre liste de tâches comporte des tâches avant son partage, l’autre utilisateur ne peut pas les afficher. L’utilisateur ou l’utilisatrice peut afficher et s’attribuer uniquement les tâches arrivées dans votre liste de tâches après avoir obtenu l’autorisation d’accès de votre part.
 
 N’oubliez pas que pour qu’un utilisateur ou une utilisatrice affiche une tâche dans une file d’attente partagée, la personne concevant les processus doit activer l’option Add ACL for Shared Queue sur l’onglet Task Access Control List (ACL) du service User.
 
@@ -367,7 +367,7 @@ N’oubliez pas que pour qu’un utilisateur ou une utilisatrice affiche une tâ
 
 ### Accès à d’autres files d’attente {#accessing-other-queues}
 
-Vous pouvez demander l’accès à la liste des tâches d’un autre utilisateur ou d’une autre utilisatrice pour afficher et demander de nouvelles tâches dans la liste de tâches de l’utilisateur ou de l’utilisatrice.
+Vous pouvez demander l’accès à la liste des tâches d’un autre utilisateur ou d’une autre utilisatrice pour afficher et vous attribuer de nouvelles tâches dans la liste de tâches de l’utilisateur ou de l’utilisatrice.
 
 Dans ce cas, l’utilisateur reçoit une tâche dans sa liste de tâches pour approuver ou refuser votre demande. Dès que la personne a terminé la tâche, vous recevez une notification dans votre liste de tâches.
 
