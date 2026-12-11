@@ -23,10 +23,10 @@ role_v2:
     internal-label: Admin
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
-source-git-commit: 0619d81cc1270ec91062fc1f4e4ca0a59a388cfc
+source-git-commit: d54bbb093ae561356a73044f9e6fa8e2f8caf6f1
 workflow-type: tm+mt
-source-wordcount: '8294'
-ht-degree: 13%
+source-wordcount: '8287'
+ht-degree: 12%
 ---
 # Notes de mise à jour du dernier pack de services [!DNL Adobe Experience Manager] 6.5 {#aem-service-pack-release-notes}
 
@@ -144,7 +144,7 @@ Les principaux points forts du pack de services 26 sont les suivants :
 
 * Le bouton Modifier le fragment de contenu s’affiche immédiatement pour chaque référence à plusieurs champs dans l’éditeur de fragment de contenu. Auparavant, le bouton restait masqué jusqu’à ce que les auteurs enregistrent le fragment parent, et il n’agissait pas après l’ouverture de l’explorateur de chemins d’accès. L’éditeur crée désormais la liste d’actions lors du premier rendu, de sorte que les auteurs ouvrent les fragments référencés sans étapes supplémentaires. (SITES-43733)
 
-* Les caractères chinois, japonais et coréens ne s’affichent plus en italique dans l’espace réservé de la boîte de dialogue Créer un fragment de contenu . Auparavant, le style italique appliqué aux caractères CJK sous **Assets** > **Fichiers** rendait le texte difficile à lire. Les styles mis à jour ignorent l’italique pour les langues CJC. (SITES-43548)
+* Les caractères chinois, japonais et coréens ne s’affichent plus en italique dans la boîte de dialogue Créer un fragment de contenu . Auparavant, le style italique appliqué aux caractères CJK sous **Assets** > **Fichiers** rendait le texte difficile à lire. Les styles mis à jour ignorent l’italique pour les langues CJC. (SITES-43548)
 * L’éditeur de fragment de contenu valide correctement les champs après la mise à jour de l’interface utilisateur Granite. Une récente modification de l’interface utilisateur Granite a provoqué une régression. Les bibliothèques clientes de l’éditeur ne correspondaient donc plus au nouveau comportement de validation. Les bibliothèques et tests adaptés résolvent l’incohérence. (SITES-46650)
 
 
@@ -224,7 +224,7 @@ Amélioration : l’aperçu dans l’Administration découplée transmet désorm
 
 * Les chaînes des pages Rapports d’intégrité sous **Outils** > **Opérations** s’affichent désormais dans la langue de l’utilisateur. Auparavant, les messages pour le chemin de recherche des ressources, la maintenance, la file d’attente de réplication, les erreurs de journal, les lots actifs et les performances des requêtes étaient toujours en anglais. Les ressources i18n mises à jour fournissent les traductions, et un fichier de secours garde les chaînes disponibles. (NPR-44279)
 
-* Le message d’erreur « Les paramètres du chemin JSON sont ignorés lorsque l’option « Ajouter manuellement » est cochée » s’affiche désormais dans la langue de l’utilisateur dans la console **Outils** > **Assets** > **Schémas de métadonnées**. Auparavant, le message restait en anglais après l’ajout par les auteurs d’un élément de liste déroulante, ils sélectionnaient Ajouter via le chemin JSON et passaient à Ajouter manuellement. Les ressources mises à jour fournissent les traductions. (ASSETS-31575)
+* Le message d’erreur « Les paramètres du chemin JSON sont ignorés lorsque l’option « Ajouter manuellement » est cochée » s’affiche désormais dans la langue de l’utilisateur dans la fenêtre de console **Outils** > **Assets** > **Schémas de métadonnées**. Auparavant, le message restait en anglais après l’ajout par les auteurs d’un élément de liste déroulante, ils sélectionnaient Ajouter via le chemin JSON et passaient à Ajouter manuellement. Les ressources mises à jour fournissent les traductions. (ASSETS-31575)
 * La chaîne « promue » dans les balises **Assets** > **Gérer** s’affiche désormais dans la langue de l’utilisateur. Auparavant, la chaîne était conservée en anglais lorsque vous passiez la souris sur une balise active après avoir sélectionné Convertir. Les ressources mises à jour fournissent la traduction dans tous les paramètres régionaux. (ASSETS-36070)
 * Le libellé du bouton Ajouter ne chevauche plus le bouton dans **Propriétés du dossier** > **Contribution des ressources**. Auparavant, le texte était en conflit avec le bouton dans les interfaces allemande, italienne et portugaise brésilienne après la création d’un dossier avec le paramètre « Contribution des ressources ». Les styles mis à jour donnent suffisamment de place aux libellés traduits plus longs. (ASSETS-36746)
 * Les titres des colonnes dans la vue Liste d’Assets s’affichent désormais horizontalement dans l’interface japonaise. Auparavant, les titres s’affichaient verticalement dans la vue Liste sous **Assets** > **Fichiers**, et dans la vue Carte de l’éditeur de fragment de contenu. Le package `cq-dam-content` mis à jour corrige l’orientation du texte.(ASSETS-43105)
@@ -240,7 +240,7 @@ Amélioration : l’aperçu dans l’Administration découplée transmet désorm
 * Les chaînes de l’outil Diagnostics de synchronisation des utilisateurs sous **Outils** > **Opérations** > **Diagnostic** s’affichent désormais dans la langue de l’utilisateur. Auparavant, l’outil affichait du texte en anglais dans des interfaces localisées. Le lot `com.adobe.granite.platform.i18n` mis à jour fournit les traductions. (NPR-44481)
 * Les flux de configuration affichent désormais des messages d’erreur conviviaux dans la langue de l’utilisateur. Auparavant, les échecs des pages de configuration AEM généraient du texte technique ou non traduit. Le lot `com.adobe.granite.ui.content` mis à jour gère les erreurs et fournit des messages localisés. (NPR-44840)
 * Le message d’erreur qui s’affiche lorsque vous modifiez les propriétés d’un groupe supprimé dans **Sécurité** > **Groupes** s’affiche désormais dans la langue de l’utilisateur. Auparavant, le message restait en anglais pour les interfaces localisées. Le lot `com.adobe.granite.security.content` mis à jour fournit les traductions. (NPR-44841)
-* Message d’erreur « Un problème est survenu lors de l’enregistrement des modifications dans le groupe ! » s’affiche désormais dans la langue de l’utilisateur dans la console **Sécurité** > **Groupes** > **Modifier le groupe**. Auparavant, le message restait en anglais pour les interfaces localisées. Le lot `com.adobe.granite.security.content` mis à jour fournit les traductions. (NPR-44842)
+* Message d’erreur « Un problème est survenu lors de l’enregistrement des modifications dans le groupe ! » s’affiche désormais dans la langue de l’utilisateur dans la fenêtre de console **Sécurité** > **Groupes** > **Modifier le groupe**. Auparavant, le message restait en anglais pour les interfaces localisées. Le lot `com.adobe.granite.security.content` mis à jour fournit les traductions. (NPR-44842)
 * Les caractères chinois, japonais et coréens ne s’affichent plus en italique dans le message d’erreur de l’icône de boîte de réception. Auparavant, le style italique déformait les caractères et rendait le texte plus difficile à lire. Le lot `com.adobe.granite.ui.coralui3` mis à jour supprime le style de ces langues. (NPR-44843)
 * Les nombres dans **Opérations** > **Surveillance** suivent désormais le format des paramètres régionaux de l’utilisateur. Auparavant, la page affichait les nombres dans un format fixe, quelle que soit la langue de l’interface. Le lot `com.adobe.granite.monitoring.dashboard` mis à jour applique les séparateurs et le format corrects. (NPR-44844)
 * L’onglet Expliquer la requête affiche désormais l’outil Query Builder Debugger. lien dans la langue de l’utilisateur. Auparavant, le texte du lien était manquant dans les interfaces localisées, car la chaîne n’était pas externalisée. Le lot `com.adobe.granite.monitoring.dashboard` mis à jour le restaure. (NPR-44845)
@@ -255,7 +255,7 @@ Amélioration : l’aperçu dans l’Administration découplée transmet désorm
 * Les messages d’erreur dans l’éditeur de stratégie des composants de l’éditeur de modèles s’affichent désormais dans la langue de l’utilisateur. Auparavant, les messages « Resource {} is not modifiable » et « Impossible de créer le nœud à » restaient en anglais lorsque les auteurs modifiaient une politique de composant ou en créaient une. Les ressources mises à jour fournissent des traductions pour tous les paramètres régionaux pris en charge. (SITES-17475)
 * L’onglet Assets de l’éditeur de page affiche désormais une chaîne traduite dans la liste déroulante Composants Select après avoir choisi Paragraphes dans la liste déroulante Images . Auparavant, la chaîne « OTHER » s’affichait en anglais, car elle manquait aux ressources de localisation. Le dictionnaire mis à jour fournit la traduction dans tous les paramètres régionaux. (SITES-21481)
 * Les info-bulles de la boîte de dialogue du composant Configuration de l’éditeur de page n’affichent plus de saut de ligne supplémentaire. Auparavant, les infobulles des composants, tels que la visionneuse PDF et la barre de progression, s’affichaient maladroitement dans plusieurs paramètres régionaux. Les infobulles s’encapsulent désormais correctement et la coupure de mots fonctionne comme prévu. (SITES-38567)
-* L’info-bulle « Pour quitter l’éditeur de texte, appuyez sur la touche Échap » s’affiche désormais dans la langue de l’utilisateur dans la boîte de dialogue de configuration du composant de texte. Auparavant, la chaîne s’affichait en anglais car les ressources de localisation manquaient de chaîne. L’info-bulle se traduit désormais dans tous les paramètres régionaux. (SITES-43186)
+* L’info-bulle « Pour quitter l’éditeur de texte, appuyez sur la touche Échap » s’affiche désormais dans la langue de l’utilisateur dans la boîte de dialogue de configuration du composant Texte. Auparavant, la chaîne s’affichait en anglais car les ressources de localisation manquaient de chaîne. L’info-bulle se traduit désormais dans tous les paramètres régionaux. (SITES-43186)
 * Le libellé STRUCTURE dans l’éditeur de modèles s’affiche désormais dans la langue de l’utilisateur. Auparavant, le libellé restait en anglais lorsque les auteurs ouvraient un modèle de formulaire adaptatif, car la chaîne était manquante dans les ressources de localisation. Le libellé est désormais traduit dans tous les paramètres régionaux. (SITES-43599)
 
 
@@ -273,7 +273,7 @@ Amélioration : l’aperçu dans l’Administration découplée transmet désorm
 
 * Les auteurs peuvent modifier les pages en mode Mise en page lorsque les composants parents et enfants définissent différents points d’arrêt réactifs. La fonction getResponsiveCssClasses a précédemment échoué avec une erreur TypeError sur les composants qui ont omis la largeur cq:responsive/téléphone. La fonction revient désormais aux valeurs disponibles et poursuit le rendu. (SITES-46681)
 * Les proportions de recadrage personnalisé se chargent désormais en mode de modification en ligne hybride pour les composants avec plusieurs cibles de dépôt d’images. Auparavant, l’éditeur d’image initialisait un ipeConfig générique pour toutes les cibles de dépôt. Il n’affichait donc que les proportions par défaut et ignorait les proportions de chaque cible. L’éditeur lit désormais la configuration de la cible de dépôt sélectionnée et le recadrage s’applique en mode plein écran et en mode intégré. (SITES-45771)
-* Appuyez sur la touche Retour arrière dans l’éditeur de texte enrichi pour n’ajouter pas de styles intégrés supplémentaires au texte. Un client a signalé que la suppression d’un saut de ligne après le texte en gras a ajouté style=« font-size: 0.8125rem; background-color: transparent; » à la balise en gras. Le test sur le dernier pack de services n’a pas pu reproduire le comportement, aucune modification n’était donc nécessaire. (SITES-15883)
+* La touche Retour arrière de l’éditeur de texte enrichi n’ajoute pas de styles intégrés supplémentaires au texte. Un client a signalé que la suppression d’un saut de ligne après le texte en gras a ajouté style=« font-size: 0.8125rem; background-color: transparent; » à la balise en gras. Le test sur le dernier pack de services n’a pas pu reproduire le comportement, aucune modification n’était donc nécessaire. (SITES-15883)
 
 
 <!--
@@ -298,7 +298,7 @@ Le rétablissement d’une version antérieure d’une ressource actualise déso
 
 #### Extensions de workflow {#sites-workflow-extensions-6526}
 
-Afficher la payload ouvre désormais l’éditeur de package de l’interface utilisateur tactile pour les workflows qui Gérer les démarrages de publication pour plusieurs pages. Auparavant, l’action ouvrait l’éditeur de package d’interface utilisateur classique obsolète, même si les créateurs et créatrices démarraient le workflow dans l’interface utilisateur tactile. Les auteurs inspectent désormais la payload sans quitter l’interface utilisateur tactile. (SITES-40928)
+Afficher la payload ouvre désormais l’éditeur de package de l’interface utilisateur tactile pour les workflows qui Gérer les démarrages de publication pour plusieurs pages. Auparavant, l’action ouvrait l’éditeur de package d’interface utilisateur classique obsolète, même si les créateurs et créatrices démarraient le workflow dans l’interface utilisateur tactile. Les auteurs inspectent désormais la payload dans l’interface utilisateur tactile. (SITES-40928)
 
 
 ### [!DNL Assets] {#assets-6526}
@@ -325,7 +325,7 @@ Afficher la payload ouvre désormais l’éditeur de package de l’interface ut
 * Amélioration : le connecteur IBM Content Manager prend désormais en charge IBM Content Manager 8.7, car IBM a arrêté la prise en charge des versions 8.5 et 8.6. (FORMS-6827)
 * Sous Windows, le service ConvertPDF ne se bloque plus lors de la conversion de certains fichiers Portable Document Format (PDF) en images telles que TIFF. (FORMS-25796)
 * L’authentification SAML (Security Assertion Markup Language) valide désormais les signatures d’assertion avec le certificat des métadonnées chargées du fournisseur d’identité (IdP). L’authentification échoue lorsque le certificat IdP change et que les métadonnées ne sont pas mises à jour. (FORMS-24679)
-* Après la mise à niveau vers le pack de services AEM Forms 6.5.24.0, `server.log` et `error.log`, ne remplissez plus de `[XMLSecurity]` messages WARN tels que « La création de la fabrique d’analyseur sécurisé a échoué, tout analyseur XML créé peut être vulnérable aux exploits basés sur XML ». Les messages s’affichaient plusieurs fois par seconde, même sur des serveurs inactifs, et consommaient rapidement de l’espace disque. (FORMS-23717)
+* Après la mise à niveau vers le pack de services AEM Forms 6.5.24.0, `server.log` et `error.log` ne contiennent plus de messages WARN `[XMLSecurity]`, tels que « La création sécurisée de la fabrique d’analyseurs a échoué, les analyseurs XML sont vulnérables aux exploits basés sur XML ». Les messages s’affichaient plusieurs fois par seconde, même sur des serveurs inactifs, et consommaient rapidement de l’espace disque. (FORMS-23717)
 * Les composants côté JEE incluent désormais Apache POI 5.4.0. Auparavant, certains lots incluaient toujours les API Apache 3.17 et 3.9, que les analyses de sécurité ont marquées après la mise à niveau vers le pack de services AEM Forms 6.5.24.0. (FORMS-23678)
 
 #### Concepteur Forms {#forms-designer-6526}
@@ -385,7 +385,7 @@ Amélioration : l’intégration d’Adobe Analytics à Adobe Experience Manager
 
 #### Plateforme{#foundation-platform-6526}
 
-* Le lien Aide situé dans le pied de page de la page de connexion d’AEM ouvre désormais une page de travail. Auparavant, le lien pointait vers une URL marketing.adobe.com qui n’existe plus. La configuration du pied de page utilise désormais l’URL [Documentation Adobe Experience Manager](https://experienceleague.adobe.com/fr/docs/experience-manager). (NPR-44388)
+* Le lien Aide situé dans le pied de page de la page de connexion d’AEM ouvre désormais une page de travail. Auparavant, le lien pointait vers une URL qui n’existe plus. La configuration du pied de page utilise désormais l’URL [Documentation Adobe Experience Manager](https://experienceleague.adobe.com/fr/docs/experience-manager). (NPR-44388)
 * Amélioration : une demande de client a demandé l’API Microsoft Graph comme alternative à SMTP lorsqu’AEM envoie un e-mail. Le ticket a été résolu en tant que doublon, car un autre ticket implémente déjà le flux de l’API Graph. SMTP avec OAuth 2.0 reste disponible pour les clients qui doivent abandonner l’authentification de base SMTP. (GRANITE-57478)
 
 * Les chaînes de la boîte de dialogue Autorisations effectives s’alignent désormais correctement dans le navigateur **Outils** > **Général** > **Configuration**. Auparavant, une chaîne s’affichait hors ligne après que vous ayez sélectionné un dossier, cliqué sur Propriétés, puis sur Autorisations effectives. Les règles de mise en page mises à jour restaurent l’alignement. (CQ-4359166)
@@ -406,7 +406,7 @@ La chaîne « Répertoire racine Select » dans la boîte de dialogue Dictionnai
 
 #### Traduction{#foundation-translation-6526}
 
-Les options de style du composant Liste s’affichent désormais dans la langue de l’utilisateur. Auparavant, les chaînes telles que Bloc et Grille étaient conservées en anglais dans le menu Styles après l’ajout du composant Liste à un fragment d’expérience. Les ressources mises à jour fournissent les traductions, y compris les interfaces Coréen, Chinois simplifié et Chinois traditionnel. (CQ-4349666)
+Les options de style du composant Liste s’affichent désormais dans la langue de l’utilisateur. Auparavant, les chaînes telles que Bloc et Grille étaient conservées en anglais dans le menu Styles après l’ajout du composant Liste à une page Fragment d’expérience. Les ressources mises à jour fournissent les traductions, y compris les interfaces Coréen, Chinois simplifié et Chinois traditionnel. (CQ-4349666)
 
 <!--
 #### User interface{#foundation-ui-6526}
@@ -434,7 +434,7 @@ Amélioration : l’éditeur de page de l’interface utilisateur tactile effect
 
 ### Installer le pack de services dans [!DNL Experience Manager] 6.5{#install-service-pack}
 
-1. Redémarrez l’instance avant l’installation si l’instance est en mode de mise à jour (lorsque l’instance a été mise à jour à partir d’une version antérieure). Adobe recommande un redémarrage si le temps de disponibilité actuel d’une instance est élevé.
+1. Redémarrez l’instance avant l’installation si l’instance est en mode de mise à jour (lorsque l’instance a été mise à jour à partir d’une version antérieure). Adobe suggère un redémarrage si le temps de disponibilité actuel d’une instance est élevé.
 
 1. Avant l’installation, prenez un instantané ou exécutez une sauvegarde récente de votre instance [!DNL Experience Manager].
 
@@ -601,7 +601,7 @@ Pour garantir le bon fonctionnement de cette opération, vous devez ajouter les 
 * Les utilisateurs peuvent renommer un dossier dans [!DNL Assets] et publier un dossier imbriqué dans [!DNL Brand Portal]. Toutefois, le titre du dossier n’est pas mis à jour dans [!DNL Brand Portal] jusqu’à ce que le dossier racine soit republié.
 
 * Les erreurs et messages d&#39;avertissement suivants s&#39;affichent lors de l&#39;installation de [!DNL Experience Manager] 6.5.x.x :
-  * « Lorsque l’intégration d’Adobe Target est configurée dans [!DNL Experience Manager] à l’aide de l’API Target Standard (authentification IMS), l’exportation de fragments d’expérience vers Target entraîne la création de types d’offres incorrects. » Au lieu du type « fragment d’expérience » / source « Adobe Experience Manager », Target crée plusieurs offres avec le type « HTML » / source « Adobe Target Classic ».
+  * « Lorsque l’intégration d’Adobe Target est configurée dans [!DNL Experience Manager] à l’aide de l’API Target Standard (authentification IMS), l’exportation de fragments d’expérience vers Target entraîne la création de types d’offres incorrects. Au lieu du type « Fragment d’expérience » / source « Adobe Experience Manager », Target crée plusieurs offres avec le type « HTML » / source « Adobe Target hérité ».
   * `com.adobe.granite.maintenance.impl.TaskScheduler` : aucune fenêtre de maintenance n’a été trouvée sur `granite/operations/maintenance`.
   * La validation côté serveur du formulaire adaptatif échoue lorsque des fonctions d’agrégat telles que SUM, MAX et MIN sont utilisées (CQ-4274424).
   * `com.adobe.granite.maintenance.impl.TaskScheduler` : aucune fenêtre de maintenance n’a été trouvée sur `granite/operations/maintenance`.
@@ -644,14 +644,14 @@ Pour garantir le bon fonctionnement de cette opération, vous devez ajouter les 
 
 * **Échec de la conversion URL vers PDF de WebLogic.** Sur WebLogic, la conversion d’HTML en PDF avec la saisie d’URL via l’interface utilisateur d’administration ou l’API échoue dans AEM Forms JEE 6.5.26.0 (pack de services 26), comme indiqué sur le correctif 135. L&#39;erreur est que la conversion `ALC-PDG-052-018: Connection to host cannot be resolved (URL does not exist).` avec une entrée HTML binaire n&#39;est pas affectée.
 
-  L’erreur est due à une incompatibilité entre la vérification de l’accessibilité de l’URL et le gestionnaire de connexions HTTPS de WebLogic. Cela ne signifie pas nécessairement que l’URL n’est pas valide. Ne modifiez pas une URL valide uniquement parce que cette erreur s’affiche.
+  Une incompatibilité entre la vérification d’accessibilité de l’URL et le gestionnaire de connexions HTTPS de WebLogic entraîne l’erreur. Cela ne signifie pas nécessairement que l’URL n’est pas valide. Ne modifiez pas une URL valide uniquement parce que cette erreur s’affiche.
 
   Le correctif pour la conversion d’URL WebLogic en PDF n’est pas inclus dans le correctif 136 et nécessite un correctif distinct.
 
 
-* Sur IBM WebSphere, le chargement d’un fichier WSDL (Web Services Description Language) via l’activité Invoquer le service Web dans AEM Forms Workbench peut échouer avec AEM Forms JEE 6.5.26.0 (Service Pack 26), comme indiqué sur le correctif 135. La même opération fonctionne sur JBoss. (FORMS-29972)
+* Sur IBM WebSphere, le chargement d’un fichier WSDL via l’activité Invoquer le service Web dans AEM Forms Workbench peut échouer avec AEM Forms JEE 6.5.26.0 (Service Pack 26), comme indiqué sur le correctif 135. La même opération fonctionne sur JBoss. (FORMS-29972)
 
-  **Solution :** ajoutez un argument JVM (Java Virtual Machine) sur le serveur d’applications WebSphere qui héberge AEM Forms JEE. Il s’agit d’un paramètre côté serveur, et non d’un paramètre client Workbench.
+  **Solution :** ajoutez un argument JVM (Java Virtual Machine) sur le serveur d’applications WebSphere qui héberge AEM Forms JEE. Ce paramètre est côté serveur, et non un paramètre client Workbench.
 
   1. Ouvrez la configuration JVM du serveur d’applications WebSphere qui héberge AEM Forms JEE.
   1. Ajoutez l’argument suivant aux arguments JVM du serveur . Conserver les arguments existants.
