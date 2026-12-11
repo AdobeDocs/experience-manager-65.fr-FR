@@ -88,7 +88,7 @@ Il existe deux manières de générer la correspondance à envoyer à votre clie
 
 #### Création par l’utilisateur ou l’utilisatrice {#user-driven}
 
-Les employés en contact avec la clientèle comme les experts en assurances ou les chargés d’assistance peuvent créer de la correspondance personnalisée. Dans une interface simple et intuitive présentant une mise en page simple de courrier, les utilisateurs peuvent ajouter du texte facultatif, personnaliser le contenu modifiable tout en prévisualisant la correspondance en temps réel. Ils peuvent ensuite envoyer la correspondance personnalisée à un processus d’arrière-plan.
+Les employés en contact avec la clientèle comme les experts en sinistre ou les chargés d’assistance peuvent créer de la correspondance personnalisée. Dans une interface simple et intuitive présentant une mise en page simple de courrier, les utilisateurs peuvent ajouter du texte facultatif, personnaliser le contenu modifiable tout en prévisualisant la correspondance en temps réel. Ils peuvent ensuite envoyer la correspondance personnalisée à un processus d’arrière-plan.
 
 ![Correspondance créée par l’utilisateur et personnalisée](assets/02.png)
 
@@ -170,9 +170,9 @@ Analysez chaque lettre pour déceler ses différentes composantes. C’est au sp
   * la disposition et les fragments de la disposition de la correspondance ;
   * l’ordre dans lequel le contenu apparaît dans la lettre et les règles d’inclusion et d’exclusion de contenu ;
 
-* les conditions dans lesquelles des utilisateurs et utilisatrices professionnelles, comme les experts et expertes en sinistres ou les chargés et chargées d’assistance, sont amenés à modifier tout ou partie du contenu de la lettre.
+* Les conditions dans lesquelles des utilisateurs et utilisatrices professionnelles, comme les experts et expertes en sinistres ou les chargés et chargées d’assistance, sont amenés à modifier tout ou partie du contenu de la lettre.
 * Les scénarios décrivent l’expérience des utilisateurs et utilisatrices, les conditions requises et les avantages de l’utilisation de la solution Lettres.
-* Les scénarios fournissent également :The ensembles de compétences et d’outils requis pour votre projet.
+* Les scénarios fournissent également les :The ensembles de compétences et d’outils requis pour votre projet.
 * les recommandations relatives à la planification de l’implémentation ; &grave;&grave;un bon aperçu général de l’implémentation.
 
 ## Avantages de l’analyse {#benefits-of-performing-the-analysis}
@@ -189,7 +189,7 @@ Analysez chaque lettre pour déceler ses différentes composantes. C’est au sp
 
 La complexité de la correspondance peut être déterminée grâce à l’analyse des paramètres suivants :
 
-**Complexité de la disposition** : quel est le niveau de complexité de la disposition ? La disposition de lettres comme l’avis d’annulation est simple. tandis que des courriers comme les demandes de confirmation de couverture ont une disposition complexe avec plusieurs tableaux et plus de soixante champs de formulaire. La création de dispositions complexes requiert plus de temps et nécessite des compétences avancées de maquettiste.
+**Complexité de la disposition** : quel est le niveau de complexité de la disposition ? La disposition de lettres comme l’avis d’annulation est simple. tandis que des courriers comme la confirmation de garantie de sinistre ont une disposition complexe avec plusieurs tableaux et plus de soixante champs de formulaire. La création de dispositions complexes requiert plus de temps et nécessite des compétences avancées de maquettiste.
 
 **Nombre de paragraphes et de conditions** : un contrat de prêt peut contenir dix pages et plus de quarante clauses de texte. Beaucoup de ces clauses dépendront des paramètres de prêt. Selon les termes et conditions exacts, les clauses seront incluses dans le contrat ou au contraire en seront exclues. La création de ce type de courrier nécessite une planification rigoureuse et une définition méticuleuse des conditions complexes.
 

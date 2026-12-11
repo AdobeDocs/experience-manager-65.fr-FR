@@ -82,14 +82,14 @@ Pour définir l’URL de réponse de l’application Microsoft Dynamics enregis
 
 ## Configurer Microsoft Dynamics pour IFD {#configure-microsoft-dynamics-for-ifd}
 
-Microsoft Dynamics utilise l’authentification basée sur les réclamations pour fournir l’accès aux données sur le serveur Microsoft Dynamics CRM aux utilisateurs et utilisatrices externes. À cet effet, procédez comme suit pour configurer Microsoft Dynamics pour le déploiement par Internet (IFD) et configurer les paramètres de réclamation.
+Microsoft Dynamics utilise l’authentification basée sur les revendications pour fournir l’accès aux données sur le serveur Microsoft Dynamics CRM aux utilisateurs et utilisatrices externes. À cet effet, procédez comme suit pour configurer Microsoft Dynamics pour le déploiement par Internet (IFD) et configurer les paramètres de revendication.
 
 >[!NOTE]
 >
 >N’utilisez cette procédure que lors de l’intégration d’AEM Forms au serveur Microsoft Dynamics sur site.
 
 1. Configurez l’instance Microsoft Dynamics sur site pour IFD, comme décrit dans [Configurer IFD pour Microsoft Dynamics](https://technet.microsoft.com/fr-fr/library/dn609803.aspx).
-1. Exécutez les commandes suivantes à l’aide de Windows PowerShell pour configurer les paramètres de réclamation sur Microsoft Dynamics compatible avec IFD :
+1. Exécutez les commandes suivantes à l’aide de Windows PowerShell pour configurer les paramètres de revendication sur Microsoft Dynamics compatible avec IFD :
 
    ```shell
    Add-PSSnapin Microsoft.Crm.PowerShell

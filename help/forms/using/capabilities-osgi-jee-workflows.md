@@ -93,7 +93,7 @@ Vous pouvez utiliser la boîte de réception AEM pour exécuter et surveiller le
    <td>Pas de prise en charge</td>
   </tr>
   <tr>
-   <td>Files d’attente (file d’attente personnelle partagée, réclamer des tâches de la file d’attente)</td>
+   <td>Files d’attente (file d’attente personnelle partagée, attribution des tâches de la file d’attente)</td>
    <td>Pris en charge</td>
    <td>Pris en charge</td>
   </tr>
@@ -372,7 +372,7 @@ Les workflows AEM axés sur les formulaires sur OSGi et les workflows AEM Forms
    <td>Pris en charge</td>
   </tr>
   <tr>
-   <td>E-mail relatif à la délégation de tâche et la demande de tâche</td>
+   <td>E-mail relatif à la délégation de tâche et l’attribution de tâche</td>
    <td>Pas de prise en charge</td>
    <td>Pris en charge</td>
   </tr>

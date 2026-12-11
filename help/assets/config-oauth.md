@@ -1,6 +1,6 @@
 ---
 title: Configuration du balisage des ressources à l’aide du service de contenu dynamique
-description: Découvrez comment configurer le balisage intelligent et le balisage intelligent amélioré dans [!DNL Adobe Experience Manager] à l’aide du service de contenu dynamique.
+description: Découvrez comment configurer le balisage intelligent et le balisage intelligent amélioré dans [!DNL Adobe Experience Manager], à l’aide du service de contenu dynamique.
 role: Admin
 feature: Tagging,Smart Tags
 solution: Experience Manager, Experience Manager Assets
@@ -185,7 +185,7 @@ Pour utiliser les API de service de contenu dynamique, créez une intégration d
    *Figure: Details of integration in Adobe Developer Console*
 -->
 
-![oauth config](assets/oauth-config.png)
+![configuration oauth](assets/oauth-config.png)
 *Image : configuration d’OAuth serveur à serveur dans Adobe Developer Console*
 
 ## Configuration du service de contenu dynamique {#configure-smart-content-service}

@@ -37,7 +37,7 @@ ht-degree: 100%
 
 Une file d’attente est une liste d’éléments dans une boîte de réception AEM d’un utilisateur. Il peut s’agir d’éléments affectés à un utilisateur ou d’éléments partagés avec le groupe auquel un utilisateur appartient. Vous pouvez accéder à votre boîte de réception pour afficher un l’élément et exécuter une action dessus, par exemple le partager avec un autre utilisateur.
 
-Vous pouvez également partager vos éléments de boîte de réception avec un autre utilisateur. Une fois qu’un autre utilisateur a accès à vos éléments de boîte de réception, il peut demander des éléments partagés et exécuter des actions dessus. De même, vous pouvez demander l’accès aux éléments de boîte de réception à d’autres utilisateurs.
+Vous pouvez également partager vos éléments de boîte de réception avec un autre utilisateur. Une fois qu’un autre utilisateur a accès à vos éléments de boîte de réception, il peut s’attribuer des éléments partagés et exécuter des actions dessus. De même, vous pouvez demander l’accès aux éléments de boîte de réception à d’autres utilisateurs.
 
 ## Prérequis {#pre-requisites}
 
@@ -85,23 +85,23 @@ Vous pouvez demander l’accès aux éléments de la boîte de réception d’un
 1. Sélectionnez **[!UICONTROL Enregistrer]**. La demande est envoyée en tant qu’élément de boîte de réception aux utilisateurs et utilisatrices. L’utilisateur ou l’utilisatrice peut sélectionner l’élément, puis Approuver ou Rejeter pour accorder ou refuser l’accès.
 
 
-## Demande des éléments partagés par d’autres utilisateurs {#claim-items}
+## S’attribuer des éléments partagés par d’autres utilisateurs {#claim-items}
 
-Vous ne pouvez commencer à travailler sur un élément partagé qu’après l’avoir demandé. Cela empêche plusieurs utilisateurs de travailler sur un seul et même élément. Pour demander un élément, procédez comme suit :
+Vous ne pouvez commencer à travailler sur un élément partagé qu’après vous l‘être attribué. Cela empêche plusieurs utilisateurs de travailler sur un seul et même élément. Pour vous attribuer un élément, procédez comme suit :
 
 1. Connectez-vous à l’instance AEM. Sélectionnez l’icône ![Boîte de réception](assets/bell.svg), puis **[!UICONTROL Afficher tout]**.
 1. Sélectionnez l’icône ![Contenu uniquement](assets/railleft.svg) pour ouvrir le sélecteur de filtres.
 1. Sélectionnez la liste déroulante **[!UICONTROL Sélectionner la personne désignée]** pour afficher et sélectionner les utilisateurs et utilisatrices ayant partagé les éléments de leur boîte de réception avec vous.
-1. Sélectionnez un élément, puis **[!UICONTROL Demander]**. L’élément est ajouté à votre boîte de réception.
+1. Sélectionnez un élément, puis **[!UICONTROL S’attribuer]**. L’élément est ajouté à votre boîte de réception.
 
-## Libération des éléments demandés {#release-items}
+## Libération des éléments attribués {#release-items}
 
-Vous ne pouvez travailler sur un élément partagé qu’après l’avoir demandé. Les autres utilisateurs ne peuvent pas afficher ni travailler sur un élément que vous avez demandé. Si vous ne pouvez pas continuer à travailler sur un élément, vous pouvez le remettre dans le pool.   Une fois l’élément libéré, d’autres utilisateurs peuvent le demander et travailler dessus :
+Vous ne pouvez travailler sur un élément partagé qu’après vous l’être attribué. Les autres utilisateurs ne peuvent pas afficher ni travailler sur un élément que vous vous êtes attribué. Si vous ne pouvez pas continuer à travailler sur un élément, vous pouvez le remettre dans le pool.   Une fois l’élément libéré, d’autres utilisateurs peuvent se l’attribuer et travailler dessus :
 
 Pour libérer un élément, procédez comme suit :
 
 1. Connectez-vous à l’instance AEM. Sélectionnez l’icône ![Boîte de réception](assets/bell.svg), puis **[!UICONTROL Afficher tout]**. La liste des éléments de votre boîte de réception s’affiche.
-1. Sélectionnez l’élément à libérer, puis **[!UICONTROL Annuler la demande]**. L’élément est de nouveau ajouté au pool. D’autres personnes peuvent maintenant le demander.
+1. Sélectionnez l’élément à libérer, puis **[!UICONTROL Annuler l’attribution]**. L’élément est de nouveau ajouté au pool. D’autres personnes peuvent maintenant se l’attribuer.
 
 ## Limites {#limitations}
 

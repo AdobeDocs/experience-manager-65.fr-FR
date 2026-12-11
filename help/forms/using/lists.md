@@ -418,7 +418,7 @@ Pour un exemple détaillé de l’utilisation de tableaux statiques et dynamique
 
 1. Sélectionnez l’onglet **Tableau** et spécifiez les informations suivantes pour la disposition :
 
-   * **Configuration pour** : sélectionnez la table en cours de configuration.Le suffixe du nom du tableau dans la liste déroulante est (Statique) si le tableau est statique ou (Dynamique) si le tableau est dynamique. Les tableaux statiques contiennent un nombre fixe de lignes. Les tableaux statiques peuvent contenir des zones cible et des champs. Ces zones cible et champs ne peuvent pas être liés à des DDE répétés. Les données liées à des cellules déterminent le nombre des lignes des tableaux dynamiques.
+   * **Configuration pour** : Select de la table en cours de configuration.Le suffixe du nom du tableau dans la liste déroulante est (Statique) si le tableau est statique ou (Dynamique) si le tableau est dynamique. Les tableaux statiques contiennent un nombre fixe de lignes. Les tableaux statiques peuvent contenir des zones cible et des champs. Ces zones cible et champs ne peuvent pas être liés à des DDE répétés. Les données liées à des cellules déterminent le nombre des lignes des tableaux dynamiques.
 
    * **Lignes** : sélectionnez le nombre de lignes pour la mise en page. Le nombre de lignes configuré doit être supérieur ou égal au nombre de lignes d’origine.
    * **Colonnes** : Sélectionnez le nombre de colonnes pour la mise en page. Le nombre de colonnes configuré doit être supérieur ou égal au nombre de colonnes d’origine.
