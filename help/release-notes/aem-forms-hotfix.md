@@ -21,22 +21,22 @@ role_v2:
     internal-label: Admin
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
-source-git-commit: 1880cdd6fa659c17e8efb3854b9b9441ff22c2b2
+source-git-commit: bd56f95cfef9cca10d142d375dcfe45e974eb7db
 workflow-type: tm+mt
-source-wordcount: '4809'
-ht-degree: 68%
+source-wordcount: '4787'
+ht-degree: 67%
 ---
 # Correctifs Forms Adobe Experience Manager 6.5{#aem-form-hotfix}
 
-Cet article répertorie les correctifs critiques mis en œuvre pour résoudre les problèmes connus, améliorer la stabilité du système et optimiser les performances globales d’AEM Forms.
+Cet article répertorie les correctifs critiques implémentés pour résoudre les problèmes connus, améliorer la stabilité du système et améliorer les performances d’AEM Forms.
 
 Cet article s’applique à AEM 6.5 Forms (non-LTS). Pour les déploiements LTS d’AEM 6.5, voir [Correctifs LTS d’Adobe Experience Manager Forms 6.5](https://experienceleague.adobe.com/fr/docs/experience-manager-65-lts/content/forms/adobe-experience-manager-forms-65-lts-hotfixes).
 
 >[!NOTE]
 >
-> Les correctifs sont conçus pour être cumulatifs, c’est-à-dire qu’ils englobent tous les correctifs précédents. Ainsi, lorsque vous appliquez le dernier correctif à une version, il résout non seulement le problème le plus récent, mais incorpore également tous les correctifs et améliorations antérieurs.
+> Les correctifs sont cumulatifs et englobent tous les correctifs précédents. Ainsi, lorsque vous appliquez le dernier correctif à une version, il résout non seulement le problème le plus récent, mais incorpore également tous les correctifs et améliorations antérieurs.
 >
-> Comme le correctif est cumulatif, son application lors de l’utilisation d’un pack de services précédent met à jour votre déploiement avec tous les correctifs publiés jusqu’au pack de services sur lequel le correctif est créé, et pas seulement les problèmes répertoriés pour ce correctif.
+> Le correctif est cumulatif. Son application met à jour votre déploiement avec tous les correctifs publiés jusqu’au pack de services inclus sur lequel le correctif est basé.
 
 ## Correctifs pour AEM Forms {#hotfix-for-aem-forms}
 
@@ -49,55 +49,55 @@ Cet article s’applique à AEM 6.5 Forms (non-LTS). Pour les déploiements LTS 
   </tr>
   <tr>
     <td>
-      <strong>18 septembre 2026</strong><br>
-      <em>S’applique à : </em> AEM 6.5.25.0 les déploiements Forms JEE (JBoss, WebLogic, WebSphere).<br>
+      <strong>18 Sep 2026</strong><br>
+      <em>Application :</em> déploiements AEM 6.5.25.0 Forms JEE (JBoss, WebLogic, WebSphere)<br>
     </td>
     <td>
     <p><strong>Pour installer ce correctif, procédez comme suit :</strong></p>
     <p><strong>Étape 1 : installation du correctif</strong></p>
     <ul>
-    <strong>JBoss:</strong>
-    <li>Windows : <a href="https://experience.adobe.com/#/downloads/content/software-distribution/en/aem.html?package=/content/software-distribution/en/details.html/content/dam/aem/public/adobe/packages/cq650/hotfix/aem-6-5-25-0-hotfix/jboss/adobe-aem-forms-jee-hotfix-6.5.25.0-win-jboss.zip">correctif pour AEM Service Pack 6.5.25.0 sur Windows pour le serveur JBoss JEE</a></li>
-    <li>Linux : <a href="https://experience.adobe.com/#/downloads/content/software-distribution/en/aem.html?package=/content/software-distribution/en/details.html/content/dam/aem/public/adobe/packages/cq650/hotfix/aem-6-5-25-0-hotfix/jboss/adobe-aem-forms-jee-hotfix-6.5.25.0-linux-jboss.tar.gz">correctif pour AEM Service Pack 6.5.25.0 sur Linux pour le serveur JBoss JEE</a></li>
-    <strong>WebLogic:</strong>
-    <li>Windows : <a href="https://experience.adobe.com/#/downloads/content/software-distribution/en/aem.html?package=/content/software-distribution/en/details.html/content/dam/aem/public/adobe/packages/cq650/hotfix/aem-6-5-25-0-hotfix/weblogic/adobe-aem-forms-jee-hotfix-6.5.25.0-win-weblogic.zip">correctif pour AEM Service Pack 6.5.25.0 sur Windows pour le serveur Weblogic JEE</a></li>
-    <li>Linux : <a href="https://experience.adobe.com/#/downloads/content/software-distribution/en/aem.html?package=/content/software-distribution/en/details.html/content/dam/aem/public/adobe/packages/cq650/hotfix/aem-6-5-25-0-hotfix/weblogic/adobe-aem-forms-jee-hotfix-6.5.25.0-linux-weblogic.tar.gz">correctif pour AEM Service Pack 6.5.25.0 sur Linux pour le serveur Weblogic JEE</a></li>
+    <strong>JBoss :</strong>
+    <li>Windows - <a href="https://experience.adobe.com/#/downloads/content/software-distribution/en/aem.html?package=/content/software-distribution/en/details.html/content/dam/aem/public/adobe/packages/cq650/hotfix/aem-6-5-25-0-hotfix/jboss/adobe-aem-forms-jee-hotfix-6.5.25.0-win-jboss.zip">Correctif pour AEM Service Pack 6.5.25.0 sous Windows pour le serveur JBoss JEE</a></li>
+    <li>Linux- <a href="https://experience.adobe.com/#/downloads/content/software-distribution/en/aem.html?package=/content/software-distribution/en/details.html/content/dam/aem/public/adobe/packages/cq650/hotfix/aem-6-5-25-0-hotfix/jboss/adobe-aem-forms-jee-hotfix-6.5.25.0-linux-jboss.tar.gz">Correctif pour le pack de services AEM 6.5.25.0 sur Linux pour le serveur JBoss JEE</a></li>
+    <strong>WebLogic :</strong>
+    <li>Windows - <a href="https://experience.adobe.com/#/downloads/content/software-distribution/en/aem.html?package=/content/software-distribution/en/details.html/content/dam/aem/public/adobe/packages/cq650/hotfix/aem-6-5-25-0-hotfix/weblogic/adobe-aem-forms-jee-hotfix-6.5.25.0-win-weblogic.zip">Correctif pour AEM Service Pack 6.5.25.0 sous Windows pour le serveur Weblogic JEE</a></li>
+    <li>Linux- <a href="https://experience.adobe.com/#/downloads/content/software-distribution/en/aem.html?package=/content/software-distribution/en/details.html/content/dam/aem/public/adobe/packages/cq650/hotfix/aem-6-5-25-0-hotfix/weblogic/adobe-aem-forms-jee-hotfix-6.5.25.0-linux-weblogic.tar.gz">Correctif pour AEM Service Pack 6.5.25.0 sur Linux pour le serveur Weblogic JEE</a></li>
     <strong>WebSphere:</strong>
-    <li>Windows : <a href="https://experience.adobe.com/#/downloads/content/software-distribution/en/aem.html?package=/content/software-distribution/en/details.html/content/dam/aem/public/adobe/packages/cq650/hotfix/aem-6-5-25-0-hotfix/websphere/adobe-aem-forms-jee-hotfix2-6.5.25.0-win-websphere.zip">correctif pour AEM Service Pack 6.5.25.0 sur Windows pour le serveur WebSphere JEE</a></li>
-    <li>Linux : <a href="https://experience.adobe.com/#/downloads/content/software-distribution/en/aem.html?package=/content/software-distribution/en/details.html/content/dam/aem/public/adobe/packages/cq650/hotfix/aem-6-5-25-0-hotfix/websphere/adobe-aem-forms-jee-hotfix-6.5.25.0-linux-websphere.tar.gz">correctif pour AEM Service Pack 6.5.25.0 sous Linux pour le serveur WebSphere JEE</a></li>
+    <li>Windows - <a href="https://experience.adobe.com/#/downloads/content/software-distribution/en/aem.html?package=/content/software-distribution/en/details.html/content/dam/aem/public/adobe/packages/cq650/hotfix/aem-6-5-25-0-hotfix/websphere/adobe-aem-forms-jee-hotfix2-6.5.25.0-win-websphere.zip">Correctif pour le pack de services AEM 6.5.25.0 sous Windows pour le serveur WebSphere JEE</a></li>
+    <li>Linux- <a href="https://experience.adobe.com/#/downloads/content/software-distribution/en/aem.html?package=/content/software-distribution/en/details.html/content/dam/aem/public/adobe/packages/cq650/hotfix/aem-6-5-25-0-hotfix/websphere/adobe-aem-forms-jee-hotfix-6.5.25.0-linux-websphere.tar.gz">Correctif pour AEM Service Pack 6.5.25.0 sur Linux pour le serveur WebSphere JEE</a></li>
     </ul>
-    <p>Suivez les instructions d’installation standard du correctif JEE d’<a href="/help/release-notes/jee-patch-installer-65.md"></a>.</p>
+    <p>Suivez les <a href="/help/release-notes/jee-patch-installer-65.md">instructions d’installation du correctif AEM Forms JEE standard</a>.</p>
     <p><strong>Étape 2 : installer le lot de correctifs de vulnérabilité</strong></p>
     <ul>
     <li><a href="https://experience.adobe.com/#/downloads/content/software-distribution/en/aem.html?package=/content/software-distribution/en/details.html/content/dam/aem/public/adobe/packages/cq650/hotfix/aem-6-5-25-0-hotfix/SP25Bundles_VULN-36670.zip">Lot de correctifs de vulnérabilité pour AEM 6.5.25.0</a></li>
     </ul>
     <ol>
     <li>Ouvrez la console OSGi sur <code>http://&lt;host&gt;:&lt;port&gt;/lc/system/console/bundles</code>.</li>
-    <li>Cliquez sur <strong> Installer/Mettre à jour </strong>.</li>
-    <li>Cochez les cases <strong>Démarrer le bundle</strong> et <strong>Actualiser les packages</strong>.</li>
+    <li>Cliquez Sur <strong>Installer/Mettre À Jour</strong>.</li>
+    <li>Select les cases à cocher <strong>Démarrer le bundle</strong> et <strong>Actualiser les packages</strong>.</li>
     <li>Cliquez sur <strong>Choisir un fichier</strong>, puis chargez le lot téléchargé.</li>
-    <li>Patientez jusqu’à ce que le journal se dépose et que le lot s’affiche comme <strong>Actif</strong>.</li>
+    <li>Patientez jusqu’à ce que le journal se dépose et que le lot affiche <strong>Actif</strong>.</li>
     </ol>
     <p><strong>Étape 3 : mettre à jour le programme d’installation d’AEM Forms Workbench</strong></p>
-    <p>Vous devez mettre à jour vers le dernier programme d’installation d’AEM Forms Workbench (6.5.25.0). Pour plus d’informations, voir <a href="https://experienceleague.adobe.com/fr/docs/experience-manager-release-information/aem-release-updates/forms-updates/aem-forms-releases">Versions d’</a>.</p>
+    <p>Vous devez mettre à jour vers le dernier programme d’installation d’AEM Forms Workbench (6.5.25.0). Pour plus d’informations, voir <a href="https://experienceleague.adobe.com/fr/docs/experience-manager-release-information/aem-release-updates/forms-updates/aem-forms-releases">Versions d’AEM Forms</a>.</p>
     <p><strong>Étape 4 : mettre à jour les fichiers de bibliothèque cliente (développeurs)</strong></p>
-    <p>Ce correctif comprend une mise à jour majeure de la <code>adobe-livecycle-client.jar</code> de bibliothèque cliente SDK (voir <a href="/help/forms/developing/invoking-aem-forms-using-java.md#including-aem-forms-java-library-files">Inclure des fichiers de bibliothèque Java AEM Forms</a>). Si votre projet utilise ce fichier JAR, mettez à jour <code>adobe-livecycle-client.jar</code> dans le chemin d’accès aux classes de votre projet après avoir installé le correctif. La dernière version est disponible à l’adresse <code>&lt;AEM_Forms_Installation_dir&gt;\sdk\client-libs\common\adobe-livecycle-client.jar</code>.</p>
+    <p>Ce correctif comprend une mise à jour majeure de la bibliothèque cliente SDK <code>adobe-livecycle-client.jar</code> (voir <a href="/help/forms/developing/invoking-aem-forms-using-java.md#including-aem-forms-java-library-files">Inclusion des fichiers de bibliothèque Java AEM Forms</a>). Si votre projet utilise ce fichier JAR, mettez à jour <code>adobe-livecycle-client.jar</code> dans le chemin d’accès aux classes de votre projet après avoir installé le correctif. La dernière version est disponible à l'adresse <code>&lt;AEM_Forms_Installation_dir&gt;\sdk\client-libs\common\adobe-livecycle-client.jar</code>.</p>
     <p>Le correctif est cumulatif. Vous pouvez donc l’appliquer au pack de services 25 (6.5.25.0) ou à un pack de services antérieur sans installer le pack de services 25 au préalable.</p>
     </td>
     <td>
     <ul>
-    <li><b>FORMS-26802</b> Après le renforcement de l’authentification SOAP SDK, LCM Configuration Manager, Workbench et Designer ne parviennent pas à se connecter au serveur avec le <code>ALC-LCM-200-001</code> d’erreur (le point d’entrée <code>/soap/sdk</code> rejette une requête non authentifiée). Ce correctif restaure la connectivité tout en maintenant l’authentification appliquée sur le point d’entrée.</li>
+    <li><b>FORMS-26802</b> Après le renforcement de l’authentification SOAP SDK, LCM Configuration Manager, Workbench et Designer ne parviennent pas à se connecter au serveur avec l’erreur <code>ALC-LCM-200-001</code> (le point d’entrée <code>/soap/sdk</code> rejette une requête non authentifiée). Ce correctif restaure la connectivité tout en maintenant l’authentification appliquée sur le point d’entrée.</li>
     <li><b>FORMS-26679</b> Dans AEM Forms Document Security, les cookies d’authentification sont ignorés après une redirection de Microsoft Entra ID (MFA), provoquant une erreur « Les cookies peuvent ne pas être activés » lors de l’ouverture de documents protégés par une politique. Ce correctif conserve les cookies de session sur la redirection intersite.</li>
     <li><b>FORMS-26617</b> Sur WebLogic, la configuration de la base de données via Configuration Manager échoue avec « Aucun pilote approprié trouvé » lors de l’utilisation du pilote Microsoft SQL Server JDBC 12.10.0. Ce correctif restaure la configuration réussie de la source de données.</li>
-    <li>Les PDF <b>FORMS-27869</b> s’ouvrent lentement après l’installation de la dernière version d’AEM Forms 6.5. Ce correctif améliore les performances d’ouverture des documents.</li>
+    <li>Les fichiers PDF <b>FORMS-27869</b> s’ouvrent lentement après l’installation de la dernière version d’AEM Forms 6.5. Ce correctif améliore les performances d’ouverture des documents.</li>
     </ul>
     <p><strong>Build:</strong> AEMForms-6.5.0-0134</p>
     </td>
   </tr>
   <tr>
     <td>
-      <strong>8 juin 2026</strong><br>
-      <em>S’applique à : </em> AEM 6.5.25.0 les déploiements Forms JEE.<br>
+      <strong>8 Juin 2026</strong><br>
+      <em>Application :</em> déploiements AEM 6.5.25.0 Forms JEE<br>
     </td>
     <td>
     <ul>
@@ -112,35 +112,35 @@ Cet article s’applique à AEM 6.5 Forms (non-LTS). Pour les déploiements LTS 
   </tr>
   <tr>
     <td>
-      <strong>6 janvier 2026</strong><br>
-      <em>S’applique à : </em> AEM 6.5.24.0 les déploiements Forms JEE (JBoss, WebLogic, WebSphere).<br>
+      <strong>6 Janvier 2026</strong><br>
+      <em>Application :</em> déploiements AEM 6.5.24.0 Forms JEE (JBoss, WebLogic, WebSphere)<br>
     </td>
     <td>
     <ul>
-    <strong>Jboss:</strong>
-    <li>Windows : <a href="https://experience.adobe.com/#/downloads/content/software-distribution/en/aem.html?package=/content/software-distribution/en/details.html/content/dam/aem/public/adobe/packages/cq650/servicepack/fd/aemforms-6-5-0-115/jboss/adobe-aem-forms-jee-service-pack-6.5.24.0-win-jboss.zip">correctif pour AEM Service Pack 6.5.24.0 sur Windows pour le serveur JBoss JEE</a></li>
-    <li>Linux : <a href="https://experience.adobe.com/#/downloads/content/software-distribution/fr/aem.html?package=/content/software-distribution/en/details.html/content/dam/aem/public/adobe/packages/cq650/servicepack/fd/aemforms-6-5-0-115/jboss/adobe-aem-forms-jee-service-pack-6.5.24.0-linux-jboss.gz">correctif pour AEM Service Pack 6.5.24.0 sur Linux pour le serveur JBoss JEE</a></li>
+    <strong>Jboss :</strong>
+    <li>Windows - <a href="https://experience.adobe.com/#/downloads/content/software-distribution/en/aem.html?package=/content/software-distribution/en/details.html/content/dam/aem/public/adobe/packages/cq650/servicepack/fd/aemforms-6-5-0-115/jboss/adobe-aem-forms-jee-service-pack-6.5.24.0-win-jboss.zip">Correctif pour AEM Service Pack 6.5.24.0 sous Windows pour le serveur JBoss JEE</a></li>
+    <li>Linux- <a href="https://experience.adobe.com/#/downloads/content/software-distribution/fr/aem.html?package=/content/software-distribution/en/details.html/content/dam/aem/public/adobe/packages/cq650/servicepack/fd/aemforms-6-5-0-115/jboss/adobe-aem-forms-jee-service-pack-6.5.24.0-linux-jboss.gz">Correctif pour le pack de services AEM 6.5.24.0 sur Linux pour le serveur JBoss JEE</a></li>
     <strong>Weblogic:</strong>
-    <li>Windows : <a href="https://experience.adobe.com/#/downloads/content/software-distribution/fr/aem.html?package=/content/software-distribution/en/details.html/content/dam/aem/public/adobe/packages/cq650/servicepack/fd/aemforms-6-5-0-115/weblogic/adobe-aem-forms-jee-service-pack-6.5.24.0-win-weblogic.zip">correctif pour AEM Service Pack 6.5.24.0 sur Windows pour le serveur Weblogic JEE</a></li>
-    <li>Linux : <a href="https://experience.adobe.com/#/downloads/content/software-distribution/fr/aem.html?package=/content/software-distribution/en/details.html/content/dam/aem/public/adobe/packages/cq650/servicepack/fd/aemforms-6-5-0-115/weblogic/adobe-aem-forms-jee-service-pack-6.5.24.0-linux-weblogic.gz">correctif pour AEM Service Pack 6.5.24.0 sur Linux pour le serveur Weblogic JEE</a></li>
+    <li>Windows - <a href="https://experience.adobe.com/#/downloads/content/software-distribution/fr/aem.html?package=/content/software-distribution/en/details.html/content/dam/aem/public/adobe/packages/cq650/servicepack/fd/aemforms-6-5-0-115/weblogic/adobe-aem-forms-jee-service-pack-6.5.24.0-win-weblogic.zip">Correctif pour AEM Service Pack 6.5.24.0 sous Windows pour le serveur Weblogic JEE</a></li>
+    <li>Linux- <a href="https://experience.adobe.com/#/downloads/content/software-distribution/fr/aem.html?package=/content/software-distribution/en/details.html/content/dam/aem/public/adobe/packages/cq650/servicepack/fd/aemforms-6-5-0-115/weblogic/adobe-aem-forms-jee-service-pack-6.5.24.0-linux-weblogic.gz">Correctif pour AEM Service Pack 6.5.24.0 sur Linux pour le serveur Weblogic JEE</a></li>
     <strong>Websphere:</strong>
-    <li>Windows : <a href="https://experience.adobe.com/#/downloads/content/software-distribution/fr/aem.html?package=/content/software-distribution/en/details.html/content/dam/aem/public/adobe/packages/cq650/servicepack/fd/aemforms-6-5-0-115/websphere/adobe-aem-forms-jee-service-pack-6.5.24.0-windows-websphere.zip">correctif pour AEM Service Pack 6.5.24.0 sur Windows pour le serveur WebSphere JEE</a></li>
-    <li>Linux : <a href="https://experience.adobe.com/#/downloads/content/software-distribution/fr/aem.html?package=/content/software-distribution/en/details.html/content/dam/aem/public/adobe/packages/cq650/servicepack/fd/aemforms-6-5-0-115/websphere/adobe-aem-forms-jee-service-pack-6.5.24.0-linux-websphere.gz">correctif pour AEM Service Pack 6.5.24.0 sous Linux pour le serveur WebSphere JEE</a></li>
+    <li>Windows - <a href="https://experience.adobe.com/#/downloads/content/software-distribution/fr/aem.html?package=/content/software-distribution/en/details.html/content/dam/aem/public/adobe/packages/cq650/servicepack/fd/aemforms-6-5-0-115/websphere/adobe-aem-forms-jee-service-pack-6.5.24.0-windows-websphere.zip">Correctif pour le pack de services AEM 6.5.24.0 sous Windows pour le serveur WebSphere JEE</a></li>
+    <li>Linux- <a href="https://experience.adobe.com/#/downloads/content/software-distribution/fr/aem.html?package=/content/software-distribution/en/details.html/content/dam/aem/public/adobe/packages/cq650/servicepack/fd/aemforms-6-5-0-115/websphere/adobe-aem-forms-jee-service-pack-6.5.24.0-linux-websphere.gz">Correctif pour AEM Service Pack 6.5.24.0 sur Linux pour le serveur WebSphere JEE</a></li>
     </ul>
     </td>
     <td>
     <ul>
-    <li><b>FORMS-23491</b> atténue la vulnérabilité CVE-2025-64775 (vulnérabilité de déni de service Apache Struts dans le traitement multipartie des requêtes) en mettant à niveau Struts vers une version qui résout le problème.</li>
+    <li><b>FORMS-23491</b> Atténue la vulnérabilité CVE-2025-64775 (vulnérabilité de déni de service Apache Struts dans le traitement multipartie des requêtes) en mettant à niveau Struts vers une version qui résout le problème.</li>
     </ul>
     </td>
   </tr>
   <tr>
     <td>
-      <strong>14 octobre 2025</strong><br>
-      <em>Application :</em> échec d’ImgToPdf avec AEM Forms SP23 Jboss<br>
+      <strong>14 Oct 2025</strong><br>
+      <em>Application :</em> ImgToPdf échoue avec AEM Forms SP23 Jboss<br>
     </td>
     <td>
-    <ul> Pour toute résolution, contactez l’assistance technique d’Adobe Experience Manager Forms <a href="https://business.adobe.com/in/support/main.html"></a>
+    <ul> Pour toute résolution, contactez <a href="https://business.adobe.com/in/support/main.html">l’assistance Adobe Experience Manager Forms</a>
     </ul>
     </td>
     <td>
@@ -151,33 +151,33 @@ Cet article s’applique à AEM 6.5 Forms (non-LTS). Pour les déploiements LTS 
   </tr>
   <tr>
     <td>
-      <strong>23 septembre 2025</strong><br>
+      <strong>23 Septembre 2025</strong><br>
     </td>
     <td>
     <ul>
-    <strong>Jboss:</strong>
+    <strong>Jboss :</strong>
     <li>Windows - <a href="https://experience.adobe.com/#/downloads/content/software-distribution/en/aem.html?package=/content/software-distribution/en/details.html/content/dam/aem/public/adobe/packages/cq650/hotfix/aem-6-5-23-0-hotfix-3/jboss/adobe-aem-forms-jee-hotfix3-6.5.23.0-win-jboss.zip">Correctif pour le pack de services AEM 6.5.23.0 sur Windows pour le serveur JBoss JEE</a></li>
     <li>Linux - <a href="https://experience.adobe.com/#/downloads/content/software-distribution/en/aem.html?package=/content/software-distribution/en/details.html/content/dam/aem/public/adobe/packages/cq650/hotfix/aem-6-5-23-0-hotfix-3/jboss/adobe-aem-forms-jee-hotfix3-6.5.23.0-linux-jboss.tar.gz">Correctif pour le pack de services AEM 6.5.23.0 sur Linux pour le serveur JBoss JEE</a></li>
     <strong>Weblogic:</strong>
     <li>Windows - <a href="https://experience.adobe.com/#/downloads/content/software-distribution/en/aem.html?package=/content/software-distribution/en/details.html/content/dam/aem/public/adobe/packages/cq650/hotfix/aem-6-5-23-0-hotfix-3/weblogic/adobe-aem-forms-jee-hotfix3-6.5.23.0-win-weblogic.zip">Correctif pour le pack de services AEM 6.5.23.0 sur Windows pour le serveur WebLogic JEE</a></li>
     <li>Linux - <a href="https://experience.adobe.com/#/downloads/content/software-distribution/en/aem.html?package=/content/software-distribution/en/details.html/content/dam/aem/public/adobe/packages/cq650/hotfix/aem-6-5-23-0-hotfix-3/weblogic/adobe-aem-forms-jee-hotfix3-6.5.23.0-linux-weblogic.tar.gz">Correctif pour le pack de services AEM 6.5.23.0 sur Linux pour le serveur WebLogic JEE</a></li>
     <strong>Websphere:</strong>
-    <li>Windows : <a href="https://experience.adobe.com/#/downloads/content/software-distribution/en/aem.html?package=/content/software-distribution/en/details.html/content/dam/aem/public/adobe/packages/cq650/hotfix/aem-6-5-23-0-hotfix-3/websphere/adobe-aem-forms-jee-hotfix3-6.5.23.0-win-websphere.zip">correctif pour AEM Service Pack 6.5.23.0 sur Windows pour le serveur WebSphere JEE</a></li>
-    <li>Linux : <a href="https://experience.adobe.com/#/downloads/content/software-distribution/en/aem.html?package=/content/software-distribution/en/details.html/content/dam/aem/public/adobe/packages/cq650/hotfix/aem-6-5-23-0-hotfix-3/websphere/adobe-aem-forms-jee-hotfix3-6.5.23.0-linux-websphere.tar.gz">correctif pour AEM Service Pack 6.5.23.0 sous Linux pour le serveur WebSphere JEE</a></li>
+    <li>Windows - <a href="https://experience.adobe.com/#/downloads/content/software-distribution/en/aem.html?package=/content/software-distribution/en/details.html/content/dam/aem/public/adobe/packages/cq650/hotfix/aem-6-5-23-0-hotfix-3/websphere/adobe-aem-forms-jee-hotfix3-6.5.23.0-win-websphere.zip">Correctif pour le pack de services AEM 6.5.23.0 sous Windows pour le serveur WebSphere JEE</a></li>
+    <li>Linux- <a href="https://experience.adobe.com/#/downloads/content/software-distribution/en/aem.html?package=/content/software-distribution/en/details.html/content/dam/aem/public/adobe/packages/cq650/hotfix/aem-6-5-23-0-hotfix-3/websphere/adobe-aem-forms-jee-hotfix3-6.5.23.0-linux-websphere.tar.gz">Correctif pour AEM Service Pack 6.5.23.0 sur Linux pour le serveur WebSphere JEE</a></li>
     </ul>
     </td>
     <td>
     <ul>
     <strong>Ce correctif corrige les problèmes suivants :</strong> 
-   <li> <b>(FORMS-21721) :</b> amélioration d’un problème en raison duquel les conversions PS vers PDF et HTML vers PDF (WebKit) échouent après le déploiement du correctif (publié le 5 <b> août 2025</b>) pour 6.5.23.0. 
+   <li> <b>(FORMS-21721) :</b> amélioration d’un problème en raison duquel les conversions PS vers PDF et HTML vers PDF (WebKit) échouent après le déploiement du correctif (publié le <b>5 août 2025</b>) pour 6.5.23.0. 
     </li>
     </ul>
     </td>    
   </tr>
   <tr>
     <td>
-      <strong>5 août 2025</strong><br>
-      <em>S’applique à :</em> AEM 6.5 Forms Service Pack 23<br>
+      <strong>5 Août 2025</strong><br>
+      <em>Application :</em> AEM 6.5 Forms Service Pack 23<br>
       <em>Instructions de configuration :</em>
       <a href="/help/forms/using/mitigating-xxe-and-configuration-vulnerabilities-for-experience-manager-forms-jee.md#option-1-for-users-on-version-65230-install-latest-hotfix">
         Réduire les vulnérabilités XXE, de configuration et d’exécution de code à distance (CVE-2025-49533) pour AEM Forms sur JEE
@@ -192,8 +192,8 @@ Cet article s’applique à AEM 6.5 Forms (non-LTS). Pour les déploiements LTS 
     <li>Windows - <a href="https://experience.adobe.com/#/downloads/content/software-distribution/en/aem.html?package=/content/software-distribution/en/details.html/content/dam/aem/public/adobe/packages/cq650/hotfix/aem-6-5-0-hotfix-02/weblogic/adobe-aem-forms-jee-hotfix2-6.5.23.0-win-weblogic.zip">Correctif pour le pack de services AEM 6.5.23.0 sur Windows pour le serveur WebLogic JEE</a></li>
     <li>Linux - <a href="https://experience.adobe.com/#/downloads/content/software-distribution/en/aem.html?package=/content/software-distribution/en/details.html/content/dam/aem/public/adobe/packages/cq650/hotfix/aem-6-5-0-hotfix-02/weblogic/adobe-aem-forms-jee-hotfix2-6.5.23.0-linux-weblogic.tar.gz">Correctif pour le pack de services AEM 6.5.23.0 sur Linux pour le serveur WebLogic JEE</a></li>
     <li><strong>Websphere :</strong></li>
-    <li>Windows : <a href="https://experience.adobe.com/#/downloads/content/software-distribution/en/aem.html?package=/content/software-distribution/en/details.html/content/dam/aem/public/adobe/packages/cq650/hotfix/aem-6-5-0-hotfix-02/websphere/adobe-aem-forms-jee-hotfix2-6.5.23.0-win-websphere.zip">correctif pour AEM Service Pack 6.5.23.0 sur Windows pour le serveur WebSphere JEE</a></li>
-    <li>Linux : <a href="https://experience.adobe.com/#/downloads/content/software-distribution/en/aem.html?package=/content/software-distribution/en/details.html/content/dam/aem/public/adobe/packages/cq650/hotfix/aem-6-5-0-hotfix-02/websphere/adobe-aem-forms-jee-hotfix2-6.5.23.0-linux-websphere.zip">correctif pour AEM Service Pack 6.5.23.0 sous Linux pour le serveur WebSphere JEE</a></li>
+    <li>Windows - <a href="https://experience.adobe.com/#/downloads/content/software-distribution/en/aem.html?package=/content/software-distribution/en/details.html/content/dam/aem/public/adobe/packages/cq650/hotfix/aem-6-5-0-hotfix-02/websphere/adobe-aem-forms-jee-hotfix2-6.5.23.0-win-websphere.zip">Correctif pour le pack de services AEM 6.5.23.0 sous Windows pour le serveur WebSphere JEE</a></li>
+    <li>Linux- <a href="https://experience.adobe.com/#/downloads/content/software-distribution/en/aem.html?package=/content/software-distribution/en/details.html/content/dam/aem/public/adobe/packages/cq650/hotfix/aem-6-5-0-hotfix-02/websphere/adobe-aem-forms-jee-hotfix2-6.5.23.0-linux-websphere.zip">Correctif pour AEM Service Pack 6.5.23.0 sur Linux pour le serveur WebSphere JEE</a></li>
     </ul>
     </td>
     <td>
@@ -210,8 +210,8 @@ Cet article s’applique à AEM 6.5 Forms (non-LTS). Pour les déploiements LTS 
   </tr>
   <tr>
     <td>
-      <strong>5 août 2025</strong><br>
-      <em>S’applique à :</em> AEM 6.5 Forms Service Pack 18 - 22<br>
+      <strong>5 Août 2025</strong><br>
+      <em>Application :</em> AEM 6.5 Forms Service Pack 18 - 22<br>
       <em>Instructions de configuration :</em>
       <a href="/help/forms/using/mitigating-xxe-and-configuration-vulnerabilities-for-experience-manager-forms-jee.md#option-2-for-users-on-65180---65220-manual-hotfix-installation">
         Installation manuelle du correctif pour les packs de services 18-22
@@ -256,7 +256,7 @@ Cet article s’applique à AEM 6.5 Forms (non-LTS). Pour les déploiements LTS 
         <li><strong>FORMS-20533 :</strong> AEM Forms comprend désormais une mise à niveau de Struts, de la version 2.5.33 vers la version 6.x, pour le composant de formulaire. Cela permet d’obtenir les modifications apportées à Struts et précédemment manquées qui n’étaient pas incluses dans SP23. La prise en charge a été ajoutée via un correctif que vous pouvez télécharger et installer. La dernière version de Struts est alors prise en charge.</li>
         <li><strong>FORMS-20532 :</strong> AEM Forms comprend désormais une mise à niveau de la version Struts, de 2.5.33 vers 6.x, pour le composant de sortie. Cela permet d’obtenir les modifications apportées à Struts et précédemment manquées qui n’étaient pas incluses dans SP23. La prise en charge a été ajoutée via un correctif que vous pouvez télécharger et installer. La dernière version de Struts est alors prise en charge.</li>
         <li><strong>FORMS-20203 :</strong> lorsqu’un utilisateur ou une utilisatrice met à niveau Struts du pack de services AEM 2.5.x vers le pack de services AEM Forms 6.x, l’interface d’utilisation des politiques n’affiche pas toutes les configurations, telles que l’option d’ajout d’un filigrane. Pour résoudre ce problème, vous pouvez télécharger et installer le correctif.</li>
-        <li><strong>FORMS-20360 :</strong> après la mise à niveau vers le pack de services AEM Forms 6.5.23.0, le service de conversion ImageToPDF échoue avec l’erreur :<br>
+        <li><strong>FORMS-20360:</strong> Après la mise à niveau vers le pack de services AEM Forms 6.5.23.0, le service de conversion ImageToPDF échoue avec l’erreur :<br>
         <code>17:15:44,468 ERROR [com.adobe.pdfg.GeneratePDFImpl] (default task-49) ALC-PDG-001-000-ALC-PDG-011-028-Error occurred while converting the input image file to PDF. com/adobe/internal/pdftoolkit/core/encryption/EncryptionImp</code><br>
         Vous pouvez télécharger et installer le correctif pour résoudre ce problème.</li>
       </ul>
@@ -287,7 +287,7 @@ Cet article s’applique à AEM 6.5 Forms (non-LTS). Pour les déploiements LTS 
      <td>
      <ul>
      <li><a href="https://experience.adobe.com/#/downloads/content/software-distribution/en/aem.html?package=/content/software-distribution/en/details.html/content/dam/aem/public/adobe/packages/cq650/servicepack/fd/aemforms-6-5-0-0089/jboss/win/adobe-aem-forms-jee-service-pack-6.5.21.0-hotfix-windows-jboss.zip.zip">Correctif pour le pack de services AEM 6.5.21.0 sur Windows pour le serveur JBoss JEE </a> </li>
-      <li><a href="https://experience.adobe.com/#/downloads/content/software-distribution/en/aem.html?package=/content/software-distribution/en/details.html/content/dam/aem/public/adobe/packages/cq650/servicepack/fd/aemforms-6-5-0-0089/jboss/linux/adobe-aem-forms-jee-service-pack-6.5.21.0-hotfix-linux-jboss.tar.gz">Correctif pour AEM Service Pack 6.5.21.0 sur Linux pour JBoss JEE server </a> </li>
+      <li><a href="https://experience.adobe.com/#/downloads/content/software-distribution/en/aem.html?package=/content/software-distribution/en/details.html/content/dam/aem/public/adobe/packages/cq650/servicepack/fd/aemforms-6-5-0-0089/jboss/linux/adobe-aem-forms-jee-service-pack-6.5.21.0-hotfix-linux-jboss.tar.gz">Correctif pour AEM Service Pack 6.5.21.0 sous Linux pour le serveur JBoss JEE </a> </li>
        <li><a href="https://experience.adobe.com/#/downloads/content/software-distribution/en/aem.html?package=/content/software-distribution/en/details.html/content/dam/aem/public/adobe/packages/cq650/servicepack/fd/aemforms-6-5-0-0089/websphere/win/adobe-aem-forms-jee-service-pack-6.5.21.0-hotfix-windows-websphere.zip.zip">Correctif pour le pack de services AEM 6.5.21.0 sur Windows pour le serveur Webshpere JEE </a> </li>
         <li><a href="https://experience.adobe.com/#/downloads/content/software-distribution/en/aem.html?package=/content/software-distribution/en/details.html/content/dam/aem/public/adobe/packages/cq650/servicepack/fd/aemforms-6-5-0-0089/websphere/linux/adobe-aem-forms-jee-service-pack-6.5.21.0-hotfix-linux-websphere.tar.gz">Correctif pour le pack de services AEM 6.5.21.0 sur Linux pour le serveur WebSphere JEE </a> </li>
         <li><a href="https://experience.adobe.com/#/downloads/content/software-distribution/en/aem.html?package=/content/software-distribution/en/details.html/content/dam/aem/public/adobe/packages/cq650/servicepack/fd/aemforms-6-5-0-0089/weblogic/win/adobe-aem-forms-jee-service-pack-6.5.21.0-hotfix-windows-weblogic.zip.zip">Correctif pour le pack de services AEM 6.5.21.0 sur Windows pour le serveur WebLogic JEE </a> </li>
@@ -311,7 +311,7 @@ Cet article s’applique à AEM 6.5 Forms (non-LTS). Pour les déploiements LTS 
      </td>
     <td>
     <ul>
-    <li> Après la mise à niveau vers AEM Forms Service Pack 6.5.21.0 ou AEM Forms Service Pack 6.5.22.0, le service PaperCapture ne parvient pas à effectuer des opérations OCR (reconnaissance optique de caractères) sur les fichiers PDF. Pour obtenir des instructions d’installation, reportez-vous à l’article <a href="/help/forms/using/papercapture-service-resolution.md"> dépannage </a> (CQDOC-21680). </li>
+    <li> Après la mise à niveau vers AEM Forms Service Pack 6.5.21.0 ou AEM Forms Service Pack 6.5.22.0, le service PaperCapture ne parvient pas à effectuer des opérations OCR (reconnaissance optique de caractères) sur les fichiers PDF. Pour obtenir des instructions d'installation, reportez-vous à l'article de dépannage <a href="/help/forms/using/papercapture-service-resolution.md"></a>.(CQDOC-21680) </li>
     </ul>
     </td>    
   </tr>
@@ -388,11 +388,11 @@ Cet article s’applique à AEM 6.5 Forms (non-LTS). Pour les déploiements LTS 
 Effectuez les étapes suivantes pour télécharger et installer le correctif :
 
 1. Téléchargez le [correctif](#hotfix-for-adaptive-forms) à partir du lien Distribution logicielle.
-1. Procédez à l’extraction du fichier d’archive Hotfix pour obtenir un package Experience Manager (.zip) et des fichiers de bundle (.jar).
-1. Chargez et installez le package (.zip) via le [gestionnaire de modules](https://experienceleague.adobe.com/fr/docs/experience-manager-65/content/sites/administering/contentmanagement/package-manager#accessing).
-1. Ouvrez les bundles Configuration Manager `https://server:host/system/console/bundles`, chargez et installez le bundle (.jar). Le correctif est installé.
+1. Pour obtenir les fichiers de package Experience Manager (.zip) et de lot (.jar), extrayez le fichier d’archive du correctif.
+1. Téléchargez et installez le package (.zip) à l’aide du [gestionnaire de packages](https://experienceleague.adobe.com/fr/docs/experience-manager-65/content/sites/administering/contentmanagement/package-manager#accessing).
+1. Accédez aux lots du gestionnaire de configuration à l’adresse `https://server:host/system/console/bundles`, puis chargez et installez le lot (.jar). Le correctif est installé.
 
-## Installer un correctif JEE {#download-install-jee-patch}
+## Installer un correctif JEE {#download-install-jee-patch}
 
 Pour obtenir des instructions sur l’installation d’un correctif JEE, consultez la [documentation du programme d’installation du correctif JEE d’AEM Forms](/help/release-notes/jee-patch-installer-65.md).
 
