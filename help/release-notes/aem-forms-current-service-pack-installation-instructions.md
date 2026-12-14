@@ -1,6 +1,6 @@
 ---
-title: Instructions d’installation du correctif AEM Forms pour AEM Forms
-description: Instructions d’installation du pack de services AEM Forms pour l’environnement OSGi et JEE
+title: Instructions d’installation du correctif AEM Forms
+description: Instructions d’installation du pack de services AEM Forms pour l’environnement OSGi et JEE.
 solution: Experience Manager
 feature: Release Information
 role: User,Admin,Developer
@@ -21,17 +21,18 @@ role_v2:
     internal-label: Admin
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
-source-git-commit: 7d781d6f338b6f06230cf712b84080b92f600875
+source-git-commit: 24e0a5b3ec2d9d63a10e8e155788c1c8dfd6b9d4
 workflow-type: tm+mt
-source-wordcount: '2296'
-ht-degree: 58%
+source-wordcount: '2291'
+ht-degree: 57%
 ---
-# Instructions d’installation pour le pack de services AEM 6.5 Forms {#aem-form-patch-installation-instructions}
+# Instructions d’installation du correctif AEM Forms {#aem-forms-patch-installation-instructions}
+
 
 ## Informations sur la version
 
 | Produit | d’Adobe Experience Manager Forms 6.5 |
-|---|---|
+| --- | --- |
 | Version | 6.5.25.0 |
 | Type | Mise à jour du pack de services |
 | Date | 10 Juin 2026 |
@@ -72,7 +73,7 @@ From AEM Service Pack 6.5.19.0 and onwards, XMLFM (XML output) will be available
 
 +++&#x200B;1. Effectuer une sauvegarde de votre environnement existant
 
-1. Sauvegardez votre [référentiel Adobe CRX, le schéma de base de données et le répertoire de stockage global de documents (GDS)](https://experienceleague.adobe.com/fr/docs/experience-manager-65/content/forms/administrator-help/aem-forms-backup-recovery/backing-aem-forms-data).
+1. Sauvegardez votre [référentiel Adobe CRX, le schéma de base de données et le répertoire de stockage global de documents (GDS)](https://experienceleague.adobe.com/en/docs/experience-manager-65/content/forms/administrator-help/aem-forms-backup-recovery/backing-aem-forms-data).
 1. Sauvegardez le dossier &lt;*AEM_forms_root*>/deploy.
 
 >[!NOTE]
@@ -126,7 +127,7 @@ From AEM Service Pack 6.5.19.0 and onwards, XMLFM (XML output) will be available
 1. Lisez les informations récapitulatives du pack de services, puis cliquez sur **[!UICONTROL Suivant]**.
 1. Lisez le résumé relatif à la pré-installation, puis cliquez sur **[!UICONTROL Installer]**.
 1. Lorsque l’installation est terminée, cliquez sur **[!UICONTROL Suivant]** pour appliquer les mises à jour du Quick Fix à vos fichiers installés.
-1. **[Pour Windows uniquement] :** Effectuez l&#39;une des étapes suivantes :
+1. **Pour Windows uniquement :** Effectuez l&#39;une des étapes suivantes :
 
    * Désélectionnez l’option **Démarrer le Configuration Manager** avant de cliquer sur **[!UICONTROL Terminé]**. Exécutez **Configuration Manager** en utilisant le fichier **ConfigurationManager.bat** situé dans `[aem-forms root]\configurationManager\bin`.
 
@@ -136,13 +137,13 @@ From AEM Service Pack 6.5.19.0 and onwards, XMLFM (XML output) will be available
      >
      >* La mise à jour ou le remplacement du fichier **ConfigurationManager.bat** vous permet d’éviter de mettre à jour manuellement le nom des fichiers .lax.
 
-1. **[Pour les systèmes Unix uniquement] :** Le système coche par défaut la case **Démarrer Configuration Manager**. Cliquez sur **[!UICONTROL Terminé]** pour exécuter Configuration Manager instantanément ou pour exécuter **Configuration Manager** plus tard, désélectionnez l’option **Démarrer Configuration Manager** avant de cliquer sur **[!UICONTROL Terminé]**. Vous pourrez démarrer **Configuration Manager** ultérieurement à l’aide du script approprié dans le répertoire `[AEM_forms_root]/configurationManager/bin`.
+1. **Pour les systèmes Unix uniquement :** Le système coche par défaut la case **Démarrer Configuration Manager**. Cliquez sur **[!UICONTROL Terminé]** pour exécuter Configuration Manager instantanément ou pour exécuter **Configuration Manager** plus tard, désélectionnez l’option **Démarrer Configuration Manager** avant de cliquer sur **[!UICONTROL Terminé]**. Vous pourrez démarrer **Configuration Manager** ultérieurement à l’aide du script approprié dans le répertoire `[AEM_forms_root]/configurationManager/bin`.
 
 1. En fonction de votre serveur d’applications, sélectionnez l’un des documents suivants et suivez les instructions de la section *Configuration et déploiement d’AEM Forms*.
 
-   * [Installation et déploiement d’AEM Forms pour JBoss®](https://helpx.adobe.com/content/dam/help/fr/experience-manager/6-5/forms/pdf/install-single-server-jboss.pdf)
-   * [Installation et déploiement d’AEM Forms pour WebSphere®](https://helpx.adobe.com/content/dam/help/fr/experience-manager/6-5/forms/pdf/install-single-server-websphere.pdf)
-   * [Installation et déploiement d’AEM Forms pour WebLogic](https://helpx.adobe.com/content/dam/help/fr/experience-manager/6-5/forms/pdf/install-single-server-weblogic.pdf)
+   * [Installation et déploiement d’AEM Forms pour JBoss®](https://helpx.adobe.com/content/dam/help/en/experience-manager/6-5/forms/pdf/install-single-server-jboss.pdf)
+   * [Installation et déploiement d’AEM Forms pour WebSphere®](https://helpx.adobe.com/content/dam/help/en/experience-manager/6-5/forms/pdf/install-single-server-websphere.pdf)
+   * [Installation et déploiement d’AEM Forms pour WebLogic](https://helpx.adobe.com/content/dam/help/en/experience-manager/6-5/forms/pdf/install-single-server-weblogic.pdf)
    * [Installation et déploiement d’AEM Forms pour le cluster JBoss®](https://helpx.adobe.com/content/dam/help/fr/experience-manager/6-5/forms/pdf/install-cluster-jboss.pdf)
    * [Installation et déploiement d’AEM Forms pour le cluster WebSphere®](https://helpx.adobe.com/content/dam/help/fr/experience-manager/6-5/forms/pdf/install-cluster-websphere.pdf)
    * [Installation et déploiement d’AEM Forms pour le cluster WebLogic](https://helpx.adobe.com/content/dam/help/fr/experience-manager/6-5/forms/pdf/install-cluster-weblogic.pdf)
@@ -237,7 +238,7 @@ Le package est automatiquement installé.
 
 +++&#x200B;1. Effectuer une sauvegarde de votre environnement existant
 
-1. Sauvegardez votre [référentiel Adobe CRX et votre schéma de base de données](https://experienceleague.adobe.com/fr/docs/experience-manager-65/content/forms/administrator-help/aem-forms-backup-recovery/backing-aem-forms-data).
+1. Sauvegardez votre [référentiel Adobe CRX et votre schéma de base de données](https://experienceleague.adobe.com/en/docs/experience-manager-65/content/forms/administrator-help/aem-forms-backup-recovery/backing-aem-forms-data).
 
 >[!NOTE]
 >
