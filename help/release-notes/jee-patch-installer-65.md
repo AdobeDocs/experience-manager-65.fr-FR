@@ -23,16 +23,16 @@ role_v2:
     internal-label: Admin
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
-source-git-commit: 1880cdd6fa659c17e8efb3854b9b9441ff22c2b2
+source-git-commit: 095cb8e03dc9de007ce81380c8688150d4ec94cb
 workflow-type: tm+mt
-source-wordcount: '593'
-ht-degree: 91%
+source-wordcount: '594'
+ht-degree: 69%
 ---
 # Programme d’installation du correctif JEE AEM Forms {#aem-forms-jee-patch-installer}
 
 >[!NOTE]
 >
->[Contactez l’assistance technique](https://experienceleague.adobe.com/fr?support-solution=General&lang=fr&support-tab=home#support) pour plus d’informations ou pour obtenir le correctif.
+>[Contactez l’assistance technique](https://experienceleague.adobe.com/?support-solution=General&lang=fr&support-tab=home#support) pour plus d’informations ou pour obtenir le correctif.
 
 ## À propos du programme d’installation du correctif {#about-the-patch-installer}
 
@@ -80,9 +80,9 @@ Le programme d’installation du correctif AEM 6.5 Forms JEE comprend tous les 
 
 1. **[Pour les systèmes Unix uniquement] :**
 
-   * La case à cocher **Démarrer Configuration Manager** est sélectionnée par défaut. Cliquez sur **[!UICONTROL Terminé]** pour exécuter Configuration Manager instantanément ou pour exécuter **Configuration Manager** plus tard, désélectionnez l’option **Démarrer Configuration Manager** avant de cliquer sur **[!UICONTROL Terminé]**. Vous pourrez démarrer **Configuration Manager** ultérieurement à l’aide du script approprié dans le répertoire `[AEM_forms_root]/configurationManager/bin`.
+   * Par défaut, le système active la case à cocher **Démarrer Configuration Manager**. Cliquez sur **[!UICONTROL Terminé]** pour exécuter Configuration Manager instantanément ou pour exécuter **Configuration Manager** plus tard, désélectionnez l’option **Démarrer Configuration Manager** avant de cliquer sur **[!UICONTROL Terminé]**. Vous pourrez démarrer **Configuration Manager** ultérieurement à l’aide du script approprié dans le répertoire `[AEM_forms_root]/configurationManager/bin`.
 
-1. En fonction de votre serveur d’applications, sélectionnez l’un des documents suivants et suivez les instructions de la section *Configuration et déploiement d’AEM Forms*.
+1. En fonction de votre serveur d’applications, sélectionnez l’un des documents suivants et suivez les instructions de la section *Configuration et déploiement d’AEM Forms*.
 
    * [Installation et déploiement d’AEM Forms pour JBoss®](https://www.adobe.com/go/learn_aemforms_installJBoss_65_fr)
    * [Installation et déploiement d’AEM Forms pour WebSphere®](https://www.adobe.com/go/learn_aemforms_installWebSphere_65_fr)
@@ -93,7 +93,7 @@ Le programme d’installation du correctif AEM 6.5 Forms JEE comprend tous les 
 
 ### Configurations SAML {#saml-configurations}
 
-Si l’authentification SAML est configurée et que vous rencontrez des problèmes avec des métadonnées IDP volumineuses, procédez comme suit après l’installation du correctif :
+Si l’authentification SAML est configurée et que vous rencontrez des problèmes avec des métadonnées IDP volumineuses, procédez comme suit après l’installation du correctif :
 
 1. Définissez la propriété système suivante dans votre serveur d’applications :\
    `um.saml.enable.large.xml=true`
@@ -102,12 +102,12 @@ Si l’authentification SAML est configurée et que vous rencontrez des problèm
 
 >[!NOTE]
 >
-> Il est recommandé d’utiliser la commande « Ctrl + C » pour redémarrer le SDK. Le redémarrage du SDK AEM à l’aide de méthodes alternatives, par exemple l’arrêt des processus Java, peut entraîner des incohérences dans l’environnement de développement AEM.
+> Il est recommandé d’utiliser le raccourci clavier « Ctrl + C » pour arrêter le SDK. Le redémarrage d’AEM SDK à l’aide d’autres méthodes, par exemple l’arrêt des processus Java, entraîne des incohérences dans l’environnement de développement AEM.
 
-## Modules touchés {#impacted-modules}
+## Modules impactés {#impacted-modules}
 
 * Document Services
 * Document Security
 * Foundation JEE
 
-[Contacter le support technique](https://experienceleague.adobe.com/fr?support-solution=General&lang=fr&support-tab=home#support)
+[Contacter le support technique](https://experienceleague.adobe.com/?support-solution=General&lang=fr&support-tab=home#support)
