@@ -21,10 +21,10 @@ role_v2:
     internal-label: Admin
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
-source-git-commit: efd3c8e390cdbb5b5cc526906f7a2d756a978c21
+source-git-commit: c4ebc0b7aff095df852f918b1323a66412b19eb1
 workflow-type: tm+mt
-source-wordcount: '1909'
-ht-degree: 92%
+source-wordcount: '1902'
+ht-degree: 89%
 ---
 # Fonctionnalités obsolètes et supprimées {#deprecated-and-removed-features}
 
@@ -33,20 +33,20 @@ Search&Promote is end-of-life September 1, 2022 | Assets | If a user does not ha
 |Adobe Search & Promote|The integration with Adobe Search & Promote is deprecated. Adobe does not plan to make further enhancements to the Search & Promote integration. Adobe Search & Promote integration remains fully supported while being deprecated.|||
 -->
 
-Adobe étudie constamment les fonctionnalités du produit de façon à les réinventer au fil du temps ou à remplacer les fonctions plus anciennes par des variantes plus modernes, pour améliorer la valeur client globale, le tout en faisant toujours preuve d’une grande considération pour la compatibilité ascendante.
+Adobe évalue les fonctionnalités du produit pour mettre à jour ou remplacer les anciennes fonctionnalités par des alternatives modernes afin d’améliorer la valeur client, tout en tenant compte de la compatibilité avec les versions précédentes.
 
 Pour communiquer la suppression ou le remplacement imminents de fonctionnalités d’Adobe Experience Manager (AEM), les règles suivantes s’appliquent :
 
 1. L’annonce de la suppression arrive en premier. Bien qu’elles soient obsolètes, les fonctionnalités sont toujours disponibles, mais ne sont pas améliorées.
-1. La suppression des fonctionnalités obsolètes se produit au plus tôt dans la version majeure suivante. La date précise de suppression sera annoncée plus tard.
+1. La suppression des fonctionnalités obsolètes se produit au plus tôt dans la version majeure suivante. La date cible réelle de suppression est annoncée ultérieurement.
 
 Ce processus donne aux clients et clientes au moins un cycle de publication de la version pour adapter leur mise en œuvre à une nouvelle version ou à un produit de remplacement pour une fonctionnalité obsolète, avant que la suppression ne soit effective.
 
 ## Fonctionnalités obsolètes {#deprecated-features}
 
-Cette section répertorie les fonctionnalités qui ont été marquées comme obsolètes dans AEM 6.5. En règle générale, les fonctionnalités dont la suppression est prévue dans une version ultérieure sont d’abord définies comme obsolètes, et une alternative est fournie.
+Cette section répertorie les fonctionnalités qui ont été marquées comme obsolètes dans AEM 6.5. Les fonctionnalités qui seront supprimées dans une prochaine version sont d’abord définies comme obsolètes, et une alternative est fournie.
 
-Il est conseillé aux clients de réfléchir à leur utilisation de la fonctionnalité dans leur déploiement actuel et de prévoir la modification de leur mise en œuvre de façon à utiliser l’alternative proposée.
+Il est conseillé aux clients de vérifier s’ils utilisent la fonctionnalité dans leur déploiement actuel. Ils devraient prévoir de modifier leur mise en œuvre afin d’utiliser l’alternative proposée.
 
 | Domaine | Fonctionnalité | Remplacement | Version (SP) |
 |---|---|---|---|

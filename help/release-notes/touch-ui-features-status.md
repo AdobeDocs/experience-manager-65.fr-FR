@@ -1,6 +1,6 @@
 ---
 title: Statut des fonctionnalités de l’IU tactile
-description: Notes de mise à jour spécifiques à [!DNL Adobe Experience Manager]’IU tactile d’
+description: Notes de mise à jour spécifiques à l’IU tactile [!DNL Adobe Experience Manager].
 exl-id: 7b71e8db-e8c6-4470-bc22-db3d4600b7fc
 solution: Experience Manager
 feature: Release Information
@@ -21,16 +21,16 @@ role_v2:
     internal-label: Admin
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
-source-git-commit: 751e1826ed53df7522418e50a206f0fe622256a4
+source-git-commit: 0ebbe05729efef4b6dab6b77f7176ca7566a352d
 workflow-type: tm+mt
-source-wordcount: '1137'
-ht-degree: 97%
+source-wordcount: '1144'
+ht-degree: 77%
 ---
-# Statut des fonctionnalités de l’IU tactile {#touch-ui-feature-status}
+# Statut des fonctionnalités de l’interface d’utilisation tactile {#touch-ui-feature-status}
 
-L’interface utilisateur classique d’Adobe Experience Manager (AEM) 6.4 et versions ultérieures [est obsolète.](../release-notes/deprecated-removed-features.md) Adobe n’apporte pas d’autres améliorations à l’interface utilisateur classique et recommande d’utiliser les nouvelles fonctionnalités puissantes disponibles dans l’interface utilisateur tactile.
+L’interface utilisateur classique d’Adobe Experience Manager (AEM) 6.4 et versions ultérieures [est obsolète.](../release-notes/deprecated-removed-features.md) Adobe n’apporte pas d’autres améliorations à l’interface utilisateur classique et nous recommandons aux utilisateurs d’utiliser les nouvelles fonctionnalités disponibles dans l’interface utilisateur tactile.
 
-Depuis la version 6.0, AEM est doté d’une nouvelle interface appelée Interface utilisateur optimisée pour les écrans tactiles (ou IU tactile) qui s’aligne sur [!DNL Adobe Experience Cloud] et sur les instructions générales concernant les interfaces utilisateur Adobe. Avec la mise en œuvre quasi totale de la parité des fonctionnalités, cette interface est devenue l’interface utilisateur standard d’AEM. L’ancienne interface orientée bureau est dénommée « IU classique ».
+À partir de la version 6.0, AEM a introduit une nouvelle interface utilisateur appelée « IU optimisée pour les écrans tactiles » (ou « IU tactile ») qui est alignée sur [!DNL Adobe Experience Cloud] et sur les directives générales concernant les interfaces utilisateur Adobe. Avec la quasi-parité des fonctionnalités atteinte, cette interface utilisateur est devenue l’interface utilisateur standard d’AEM. L’ancienne interface orientée bureau est appelée « IU classique ».
 
 Bien que la plupart des fonctionnalités soient déjà présentes dans l’interface utilisateur optimisée pour les écrans tactiles, il en reste certaines à intégrer, qui le seront dans les prochaines mises à jour.
 
@@ -44,7 +44,7 @@ Pour obtenir des recommandations destinées aux utilisateurs qui effectuent une 
 
 >[!NOTE]
 >
->Cette liste a pour objectif d’être la plus complète possible, mais ne doit pas être considérée comme exhaustive.
+>Cette liste est censée être complète, mais elle n’est pas exhaustive.
 
 ## Légende {#legend}
 
@@ -52,11 +52,11 @@ Pour obtenir des recommandations destinées aux utilisateurs qui effectuent une 
 * **Principalement** : la fonctionnalité est principalement disponible dans l’IU optimisée pour les écrans tactiles.
 * **Absente** : la fonctionnalité n’est pas présente dans l’IU tactile. L’IU classique doit être utilisée pour effectuer cette action.
 * **Remplacée** : la fonctionnalité a été remplacée par une nouvelle implémentation qui fonctionne différemment.
-* **Supprimée :** la fonctionnalité n’existe plus dans l’IU optimisée pour les écrans tactiles et elle ne sera pas remplacée.
+* **Supprimé** : la fonctionnalité n’existe plus dans l’IU tactile et n’est pas remplacée.
 
-## Statut des fonctionnalités : administration de sites {#feature-status-sites-admin}
+## Statut des fonctionnalités : administrateur de sites {#feature-status-sites-admin}
 
-Vous trouverez ci-dessous la liste des fonctionnalités de l’Administration de sites de l’IU classique (`/siteadmin`) et leur statut dans l’IU optimisée pour les écrans tactiles (`/sites.html`).
+Cette liste résume les fonctionnalités de l’Administration de sites de l’IU classique (`/siteadmin`) et son statut dans l’IU optimisée pour les écrans tactiles (`/sites.html`).
 
 | Fonctionnalité | Statut | Commentaire |
 |--- |--- |--- |
@@ -92,9 +92,9 @@ Vous trouverez ci-dessous la liste des fonctionnalités de l’Administration de
 | Boîte de réception des notifications (événements JCR) | Absente | Utiliser l’IU classique. Remplacée par une autre implémentation à venir. |
 | Références | Complète | Affichage des liens de page entrants ajoutés à AEM 6.5. Seuls les liens directs vers la page s’affichent pour des raisons de performances. |
 
-## Statut des fonctionnalités : éditeur de page {#feature-status-page-editor}
+## Statut des fonctionnalités : éditeur de page {#feature-status-page-editor}
 
-Vous trouverez ci-dessous la liste des fonctionnalités de l’éditeur de page de l’interface utilisateur classique (`/cf#`) et leur statut dans l’IU optimisée pour les écrans tactiles (`/editor.html`).
+Cette liste résume les fonctionnalités de l’éditeur de page de l’interface utilisateur classique (`/cf#`) et le statut dans l’interface utilisateur tactile (`/editor.html`).
 
 | Fonctionnalité | Statut | Commentaire |
 |--- |--- |--- |
@@ -139,12 +139,12 @@ Vous trouverez ci-dessous la liste des fonctionnalités de l’éditeur de page 
 | Glisser du contenu dans un espace réservé aux composants | Complète |  |
 | Avec la création automatique de composants, faites glisser le contenu directement dans l’espace réservé de parsys. | Complète |  |
 
-## Statut des fonctionnalités : éditeurs de texte, d’image et de tableau {#feature-status-text-table-and-image-editors}
+## Statut des fonctionnalités : éditeur de texte, d’image et de tableau {#feature-status-text-table-and-image-editors}
 
-Vous trouverez ci-dessous la liste des fonctionnalités des éditeurs de texte, d’image et de tableau de l’interface utilisateur classique et leur statut dans l’IU optimisée pour les écrans tactiles.
+Cette liste résume les fonctionnalités des éditeurs de texte, d’image et de tableau de l’IU classique et leur statut dans l’IU tactile.
 
 | Fonctionnalité | Statut | Commentaire |
-|--- |--- |--- |
+| --- | --- | --- |
 | Éditeur de texte enrichi | Complète | Utilisable sur place, dans une boîte de dialogue et en plein écran. |
 | Activation/désactivation des modules externes de l’éditeur de texte enrichi | Complète | Cette opération peut être effectuée à l’aide de l’[Éditeur de modèles](/help/sites-authoring/templates.md). |
 | Utilisation de l’éditeur de texte enrichi pour le texte brut | Complète |  |
@@ -175,9 +175,9 @@ Vous trouverez ci-dessous la liste des fonctionnalités des éditeurs de texte, 
 | Module externe IPE : rotation | Complète |  |
 | Module externe IPE : zoom | Complète |  |
 
-## Statut des fonctionnalités : outils {#feature-status-tools}
+## Statut des fonctionnalités : outils {#feature-status-tools}
 
-Vous trouverez ci-dessous la liste des divers outils de l’IU classique et leur statut dans l’IU tactile.
+Cette liste résume les différents outils inclus dans l’IU classique et le statut dans l’IU tactile.
 
 | Fonctionnalité | Statut | Commentaire |
 |--- |--- |--- |
