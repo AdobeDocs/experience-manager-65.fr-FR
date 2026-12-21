@@ -635,7 +635,7 @@ La liste comprend plusieurs paramètres de ligne de commande, comme décrit ci-d
 
 * **-Dtar.PersistCompactionMap.** Définissez ce paramètre sur true pour utiliser l’espace disque plutôt que la mémoire disponible pour la persistance du plan de compression. Nécessite l’outil oak-run **1.4** ou une version ultérieure. Pour plus de détails, reportez-vous à la question 3 dans la section [FAQ sur le nettoyage des révisions hors ligne](/help/sites-deploying/revision-cleanup.md#offline-revision-cleanup-frequently-asked-questions). **Ce paramètre a été supprimé dans Oak version 1.6 et est sans effet.**
 
-* **—force.** Force la compression et ignore une version d’entrepôt de segments sans correspondance.
+* **—forcer.** Force la compression et ignore une version d’entrepôt de segments sans correspondance.
 
 >[!CAUTION]
 >
@@ -651,7 +651,7 @@ java -Dupdate.limit=10000 -Dcompaction-progress-log=150000 -Dlogback.configurati
 
 Outre les méthodes présentées ci-dessus, vous pouvez déclencher le mécanisme de nettoyage des révisions à l’aide de la console JMX comme suit :
 
-1. Ouvrez la console JMX en accédant à [&#128279;](http://localhost:4502/system/console/jmx)
+1. Ouvrez la console JMX en accédant à [http://localhost:4502/system/console/jmx](http://localhost:4502/system/console/jmx)
 1. Cliquez sur le MBean **RevisionGarbageCollection**.
 1. Dans la fenêtre suivante, cliquez sur **startRevisionGC()**, puis sur **Appeler** pour démarrer la tâche de récupération de l’espace mémoire.
 
