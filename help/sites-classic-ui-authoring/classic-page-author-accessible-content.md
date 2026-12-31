@@ -335,7 +335,7 @@ Ce critère de réussite est identique aux [Sous-titres (pré-enregistrés)](#ca
 
 #### Comment procéder – Sous-titres (en direct) (1.2.4) {#how-to-meet-captions-live}
 
-Suivez les instructions de la section [Sous-titres (pré-enregistrés)](#captions-pre-recorded) ci-dessus. Toutefois, en raison de la nature du média (en direct), les sous-titres doivent être créés aussi rapidement que possible et en fonction de ce qui se passe dans la vidéo. Par conséquent, vous devez envisager d’utiliser des outils de sous-titrage en temps réel ou de transcription audio en texte.
+Suivez les instructions de la section [Légendes (pré-enregistrées)](#captions-pre-recorded) ci-dessus. Toutefois, en raison de la nature du média (en direct), les sous-titres doivent être créés aussi rapidement que possible et en fonction de ce qui se passe dans la vidéo. Par conséquent, vous devez envisager d’utiliser des outils de sous-titrage en temps réel ou de transcription audio en texte.
 
 Des instructions détaillées dépassent le cadre de ce document, mais la ressource suivante fournit des informations utiles :
 
@@ -407,7 +407,7 @@ Veillez à ce que vos pages web aient la structure appropriée comme suit :
 
 * **Texte mis en évidence** :
 
-  Utilisez la balise &lt;strong> ou &lt;em> element to indicate emphasis. N’utilisez pas d’en-têtes pour mettre le texte en évidence au sein des paragraphes.
+  Utiliser &lt;strong> ou &lt;em> element to indicate emphasis. N’utilisez pas d’en-têtes pour mettre le texte en évidence au sein des paragraphes.
 
   * Surlignez le texte à mettre en évidence.
   * Cliquez sur l’icône **B** (pour &lt;strong>) ou **I** (pour &lt;em>) du panneau **Propriétés** (HTML doit être sélectionné).
@@ -943,7 +943,7 @@ Dans AEM, un libellé par défaut est ajouté lorsque vous ajoutez à la page un
 
 ![Onglet Titre et Texte (boîte de dialogue de modification) ; le titre « Description » a été ajouté.](assets/chlimage_1-22a.png)
 
-Ce champ **Titre** doit être utilisé pour les éléments de champ, car il fournit un libellé accessible par les technologies d’assistance. Le simple fait d’écrire un libellé dans le texte en regard du champ ne suffit pas.
+Ce champ **Titre** doit être utilisé pour les éléments de champ, car il fournit un libellé disponible pour les technologies d’assistance. Le simple fait d’écrire un libellé dans le texte en regard du champ ne suffit pas.
 
 Pour certains composants de formulaire, il est également possible de masquer visuellement les libellés à l’aide de la case à cocher **Masquer le titre**. Les libellés masqués de cette manière sont toujours disponibles pour les dispositifs d’assistance, mais ne s’affichent pas à l’écran. Bien qu’il s’agisse d’une bonne approche dans certains cas, il est préférable d’inclure, dans la mesure du possible, un libellé visuel. Certaines personnes ne regardent qu’une petite partie de l’écran (un champ à la fois) et ont besoin des libellés pour identifier correctement le champ.
 
