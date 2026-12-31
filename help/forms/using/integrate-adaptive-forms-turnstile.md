@@ -68,7 +68,7 @@ Pour intégrer le service Turnstile à AEM Forms, procédez comme suit :
       ![Configuration de Turnstile](assets/config-hcaptcha.png)
    1. Spécifiez le **[!UICONTROL Type de widget]** comme managé, non interactif ou invisible.
    1. Fournissez d’autres détails tels que le **[!UICONTROL Titre]** et le **[!UICONTROL Nom]**.
-   1. Spécifiez la **[!UICONTROL clé de site]** et la **[!UICONTROL clé secrète]** pour le service Turnstile [ obtenues précédemment](#prerequisite).
+   1. Spécifiez la **[!UICONTROL clé de site]** et la **[!UICONTROL clé secrète]** pour le service Turnstile [&#x200B; obtenues précédemment](#prerequisite).
    1. Cliquez sur **[!UICONTROL Créer]**.
 
       ![Configurer le service cloud pour connecter votre environnement AEM Forms à Turnstile](assets/config-turntstile.png)
